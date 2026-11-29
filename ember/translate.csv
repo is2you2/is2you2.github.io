@@ -622,6 +622,9 @@ DescTurnMaker,카드와 단계를 조립해 규칙을 설계하고 핫시트 시
 TitleVideoEditor,비디오 편집기,Video Editor
 TagVideoEditor,미디어 타임라인 편집기,Media timeline editor
 DescVideoEditor,이미지와 영상 및 오디오를 트랙에 배치하고 컷과 Razor 도구로 편집하세요.,Arrange images videos and audio on tracks then edit with cuts and the Razor tool.
+TitleModelEditor,간단한 모델 편집기,Simple model editor
+TagModelEditor,큐브와 방 구조,Blocks and room plans
+DescModelEditor,큐브 솔리드와 하나의 방 객체로 묶인 바닥 및 벽을 편집하세요.,Edit cube solids and floors and walls grouped as one room object.
 ## VideoEditor
 Untitled,새 비디오 프로젝트,Untitled video project
 ShortName,영상,Clip
@@ -663,6 +666,72 @@ UnsupportedMedia,지원하지 않는 미디어 형식입니다.,Unsupported medi
 InvalidMediaLink,올바른 미디어 URL을 입력하세요.,Enter a valid media URL.
 HttpMediaOnly,HTTP 또는 HTTPS 미디어 링크만 지원합니다.,Only HTTP or HTTPS media links are supported.
 UnsupportedLink,지원되는 미디어 파일을 가리키는 링크가 아닙니다.,The link does not point to a supported media file.
+## ModelEditor
+Title,모델 편집기,Model editor
+ShortName,모델,Model
+Select,선택,Select
+AddCube,큐브 추가,Add cube
+DrawRoom,바닥과 벽 그리기,Draw floor and walls
+WallHeight,벽 높이,Wall height
+FinishRoom,방 마무리,Finish room
+GridSnap,격자 스냅,Grid snap
+Lock,개체 고정,Lock object
+Unlock,고정 해제,Unlock object
+CollisionOn,충돌 감지 켜기,Enable collisions
+CollisionOff,충돌 무시하기,Ignore collisions
+ResizePanel,보조 패널 크기 조정,Resize side panel
+Move,이동,Move
+Rotate,회전,Rotate
+Scale,크기,Scale
+SaveBundle,ZIP과 GLB 저장,Save ZIP and GLB
+RoomNeedThree,방을 만들려면 유효한 점을 세 개 이상 추가하세요.,Add at least three valid points to make a room.
+RoomPoints,바닥 평면 점,Floor plan points
+RoomOriginHint,각 점은 직전 점에서의 상대 좌표를 사용합니다. 첫 점은 원점에서 시작합니다.,Each point uses an offset from the previous point. The first point starts at the origin.
+AddPoint,점 추가,Add point
+RemovePoint,점 제거,Remove point
+CloseOutline,외곽선 맺기,Close outline
+CreateRoom,바닥과 벽 만들기,Create floor and walls
+Cancel,취소,Cancel
+Room,방,Room
+Floor,바닥,Floor
+Walls,벽,Walls
+SelectTwo,불리언 작업을 위해 큐브 두 개를 선택하세요.,Select two cubes for a Boolean operation.
+BooleanResult,결과,result
+BooleanFailed,불리언 작업에 실패했습니다. 큐브가 겹치는 정도를 조정해보세요.,Boolean operation failed. Try cubes with a clear overlap.
+Cube,큐브,Cube
+Copy,복사,copy
+Objects,개체,Objects
+Empty,큐브를 추가하거나 방을 그려 시작하세요.,Add a cube or draw a room to begin.
+Name,이름,Name
+Color,색상,Color
+Texture,텍스처,Texture
+AddTexture,256 × 256 텍스처 추가,Add 256 × 256 texture
+RemoveTexture,텍스처 제거,Remove texture
+BrushColor,브러시 색상,Brush color
+BrushSize,브러시 크기,Brush size
+BrushSizeModes,뷰포트는 화면 픽셀을 사용하고 UV는 텍스처 픽셀을 사용합니다.,Viewport size uses screen pixels. UV size uses texture pixels.
+DrawOnModel,뷰포트에 그리기,Draw on model
+StopDrawing,그리기 종료,Stop drawing
+PreviousPage,이전 페이지,Previous page
+NextPage,다음 페이지,Next page
+PaintTexture,개체 텍스처 그리기,Draw on the object texture
+CubeAtlasHint,큐브마다 6개 면 영역을 사용하고 두 큐브가 256 × 256 아틀라스를 공유합니다.,Six isolated face areas per cube. Two cubes share one 256 × 256 atlas.
+SurfaceAtlasHint,바닥과 벽 영역이 이 개체의 텍스처를 함께 사용합니다.,The floor and wall areas share this object's texture.
+Position,위치,Position
+Rotation,회전,Rotation
+Scale,크기,Scale
+Duplicate,복제,Duplicate
+Delete,삭제,Delete
+Boolean,불리언,Boolean
+ChooseSecond,두 번째 큐브 선택,Choose second cube
+Union,합집합,Union
+Subtract,빼기,Subtract
+Intersect,교집합,Intersect
+SurfaceNote,방 바닥과 벽은 열린 표면으로 유지되며 불리언 대상에서 제외됩니다.,Room floors and walls remain open surfaces and are excluded from Boolean operations.
+RoomHint,원점 기준 X와 Y 좌표를 입력하고 외곽선을 맺으세요.,Enter X and Y coordinates from the origin then close the outline.
+UnsupportedModel,이 편집기에서 저장한 모델 프로젝트 ZIP을 여세요.,Open a model project ZIP created by this editor.
+LoadFailed,모델 프로젝트를 불러올 수 없습니다.,Could not load this model project.
+SaveFailed,모델 묶음을 만들 수 없습니다.,Could not create the model bundle.
 ## Feed
 ModeRelated,추천 피드,Recommended
 ModeTimeline,팔로잉 피드,Following
