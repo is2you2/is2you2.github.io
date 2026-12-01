@@ -701,6 +701,7 @@ BooleanFailed,불리언 작업에 실패했습니다. 큐브가 겹치는 정도
 Cube,큐브,Cube
 Copy,복사,copy
 Objects,개체,Objects
+ShowObjectNames,뷰포트에 개체 이름 표시,Show object names in viewport
 Empty,큐브를 추가하거나 방을 그려 시작하세요.,Add a cube or draw a room to begin.
 Name,이름,Name
 Color,색상,Color
