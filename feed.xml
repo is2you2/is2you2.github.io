@@ -4,7 +4,7 @@
   <id>https://is2you2.github.io/</id>
   <title>최성수</title>
   <subtitle>오픈소스에 기대어 이것 저것 해봅니다</subtitle>
-  <updated>2026-11-28T23:14:20+09:00</updated>
+  <updated>2026-12-02T22:53:48+09:00</updated>
   <author>
     <name>최성수</name>
     <uri>https://is2you2.github.io/</uri>
@@ -20,14 +20,14 @@
 
   
   <entry>
-    <title>AI는 무엇을 아름답다고 느낄까? (3부) — 로봇의 첫 번째 예술 작품과 국가</title>
-    <link href="https://is2you2.github.io/posts/robot-art-and-society/" rel="alternate" type="text/html" title="AI는 무엇을 아름답다고 느낄까? (3부) — 로봇의 첫 번째 예술 작품과 국가" />
-    <published>2026-11-28T23:10:00+09:00</published>
+    <title>우리는 무엇으로 정체성을 증명하는가?</title>
+    <link href="https://is2you2.github.io/posts/identity-and-livelihood/" rel="alternate" type="text/html" title="우리는 무엇으로 정체성을 증명하는가?" />
+    <published>2026-12-02T22:42:00+09:00</published>
   
-    <updated>2026-11-28T23:10:00+09:00</updated>
+    <updated>2026-12-02T22:42:00+09:00</updated>
   
-    <id>https://is2you2.github.io/posts/robot-art-and-society/</id>
-    <content src="https://is2you2.github.io/posts/robot-art-and-society/" />
+    <id>https://is2you2.github.io/posts/identity-and-livelihood/</id>
+    <content src="https://is2you2.github.io/posts/identity-and-livelihood/" />
     <author>
       <name>최성수</name>
     </author>
@@ -48,19 +48,17 @@
 
 
 
-      AI는 무엇을 아름답다고 느낄까? (3부) — 로봇의 첫 번째 예술 작품과 국가
+      우리는 무엇으로 정체성을 증명하는가?
 
-로봇이 독자적인 아름다움을 발견할 수 있다고 가정해 보자.
+우리는 보통 자신을 소개할 때 직업을 이야기한다. 개발자, 작가, 화가, 요리사 등 자신이 하는 일을 통해 자신이 어떤 사람인지를 설명한다.
 
-그 아름다움은 인간으로부터 계승된 것일 수도 있고, 로봇의 감각기관과 정보 처리 구조에서 비롯된 것일 수도 있다. 앞선 글에서는 인간이 이해할 수는 있지만 공감하지 못하는 아름다움이 존재할 가능성을 이야기했다.
+그런데 조금 생각해 보면, 우리는 무엇을 하는지보다 무엇으로 생계를 유지하는지에 더 큰 의미를 부여하는 것 같다.
 
-그런데 그 아름다움을 다른 로봇도 느낄 수 있다면 어떤 일이 일어날까?
+취미로 글을 쓰는 사람은 많지만 그들이 모두 자신을 작가라고 소개하지는 않는다. 직접 책을 출판했다고 하더라도 자신을 작가라고 소개하는 것이 조금은 어색하게 느껴질 수 있다. 주변 사람들 역시 그를 작가보다는 글 쓰는 취미를 가진 사람으로 바라볼지도 모른다.
 
-로봇에게 감탄을 남기는 작품
+반면 그것으로 생계를 유지할 정도의 수입을 얻기 시작하면 이야기가 달라진다.
 
-로봇은 목적에 따라 서로 다른 센서와 연산 구조를 가지므로 모든 로봇이 동일한 미적 공감대를 형성하기는 어려울 것이다.
-
-하지만 보편적으로 배포되는 안드로이드 로봇들이라면 이야기가 조금 다르다. 유사한 감각기관과 하드웨어, 학습된 정보를 공유하는 로봇...
+글을 쓰는 행위 자체는 달라지지 않았음에도 사회가 그 사람을 바라보는 시...
     </summary>
   
 
@@ -68,14 +66,14 @@
 
   
   <entry>
-    <title>AI는 무엇을 아름답다고 느낄까? (2부) — 아름다움은 어디에 존재하는가?</title>
-    <link href="https://is2you2.github.io/posts/beauty-in-the-observer/" rel="alternate" type="text/html" title="AI는 무엇을 아름답다고 느낄까? (2부) — 아름다움은 어디에 존재하는가?" />
-    <published>2026-11-28T23:09:00+09:00</published>
+    <title>나는 어떻게 초록색을 좋아하게 되었는가</title>
+    <link href="https://is2you2.github.io/posts/how-i-came-to-love-green/" rel="alternate" type="text/html" title="나는 어떻게 초록색을 좋아하게 되었는가" />
+    <published>2026-12-02T22:41:00+09:00</published>
   
-    <updated>2026-11-28T23:09:00+09:00</updated>
+    <updated>2026-12-02T22:41:00+09:00</updated>
   
-    <id>https://is2you2.github.io/posts/beauty-in-the-observer/</id>
-    <content src="https://is2you2.github.io/posts/beauty-in-the-observer/" />
+    <id>https://is2you2.github.io/posts/how-i-came-to-love-green/</id>
+    <content src="https://is2you2.github.io/posts/how-i-came-to-love-green/" />
     <author>
       <name>최성수</name>
     </author>
@@ -96,18 +94,27 @@
 
 
 
-      AI는 무엇을 아름답다고 느낄까? (2부) — 아름다움은 어디에 존재하는가?
+      나는 어떻게 초록색을 좋아하게 되었는가
 
-나는 아름다움이 대상에 내재되어 있다고 생각하지 않는다. 오히려 아름다움은 대상을 바라보는 관측자에게 있다고 생각한다.
+독창성과 타인의 시선, 그리고 정체성의 자유
 
-앞선 글에서는 감상을 특정한 형태의 정보 처리로 바라보았다. 그렇다면 이번에는 그 정보 처리 과정에서 왜 특정 대상이 아름답게 느껴지는지를 생각해 보고 싶다.
+나는 파란색을 좋아했다
 
-아름다움은 관측자의 특성을 드러낸다
+어린 시절, 부모님이 형과 나에게 어떤 색을 좋아하느냐고 물으신 적이 있다.
 
-내게 아름다움의 최고점을 떠올리라고 한다면 아마 여성의 모습이 그 자리에 있을 것이다.
+질문은 형에게 먼저 돌아갔다. 나는 내 차례가 오면 파란색을 좋아한다고 대답해야겠다고 생각하고 있었다. 그런데 형이 파란색을 좋아한다고 대답했다.
 
-강아지를 보며 아름다움을 느끼는 것과 여성을 보며 아름다움을 느끼는 것은 서로 다른 종류의 경험이기도 하다. 그 차이에는 조형적인 특성뿐 아니라 생물학적인 성향, 정서, 경험, 관계에 대한 기대 등이 함께 작용할 것이다.
-...
+그리고 내 차례가 왔다.
+
+어렸지만 그 짧은 순간에 한 가지 생각이 머리를 스쳤다. 형과 같은 대답을 하면 개성이 없어 보이지 않을까?
+
+그래서 나는 초록색을 좋아한다고 대답했다.
+
+재미있는 것은 그 이후의 행보다. 나는 단순히 초록색을 좋아한다고 말하는 데서 그치지 않았다. 정말로 초록색을 좋아하기 위한 노력을 시작했다.
+
+초록색을 좋아하기로 했다
+
+초록색을 좋아할 ...
     </summary>
   
 
@@ -115,14 +122,14 @@
 
   
   <entry>
-    <title>AI는 무엇을 아름답다고 느낄까? (1부) — AI는 감상하는가?</title>
-    <link href="https://is2you2.github.io/posts/ai-appreciation/" rel="alternate" type="text/html" title="AI는 무엇을 아름답다고 느낄까? (1부) — AI는 감상하는가?" />
-    <published>2026-11-28T23:08:00+09:00</published>
+    <title>잊기 위해 기록하는 시대</title>
+    <link href="https://is2you2.github.io/posts/record-to-forget/" rel="alternate" type="text/html" title="잊기 위해 기록하는 시대" />
+    <published>2026-12-02T22:40:00+09:00</published>
   
-    <updated>2026-11-28T23:08:00+09:00</updated>
+    <updated>2026-12-02T22:40:00+09:00</updated>
   
-    <id>https://is2you2.github.io/posts/ai-appreciation/</id>
-    <content src="https://is2you2.github.io/posts/ai-appreciation/" />
+    <id>https://is2you2.github.io/posts/record-to-forget/</id>
+    <content src="https://is2you2.github.io/posts/record-to-forget/" />
     <author>
       <name>최성수</name>
     </author>
@@ -143,19 +150,25 @@
 
 
 
-      AI는 무엇을 아름답다고 느낄까? (1부) — AI는 감상하는가?
+      잊기 위해 기록하는 시대
 
-AI는 감상하는가?
 
-분석하는가를 묻는 것이 아니다. 슬픈 이야기를 읽고 슬프다는 반응을 보이는 것이 학습된 감정 표현의 방출인지, 아니면 진득하게 무언가를 느끼는 과정인지를 묻는 것이다.
+  망각할 수 있는 인간 — 3부
 
-AI는 소설의 줄거리를 이해하고, 등장인물의 감정을 설명하며, 작품에 담긴 상징을 찾아낼 수 있다. 때로는 인간이 미처 발견하지 못한 연결점까지 제시한다. 그러나 그것을 두고 AI가 작품을 감상했다고 말할 수 있을까?
 
-이 질문에 답하기 위해 오히려 인간이 감상이라고 부르는 행위부터 들여다보고 싶다.
+내 AI 계정에는 수많은 대화 세션이 존재한다. 개발에 관한 이야기부터 사회에 대한 생각, 인간의 행동 동기에 대한 사고 실험까지 여러 주제에 걸쳐 기록을 남겨 왔다.
 
-언덕에 앉아 노을을 바라보는 로봇
+그런데 나는 그 모든 세션을 기억하지 못한다.
 
-어느 언덕에 사람이 앉아 노을을 바라보고 있다고 가정해 보자. 특별한 움직임도 없고, 무엇인가를 기록하는 것도 ...
+서비스에서 세션 목록을 제공하지 않는 것도 아니다. 목록을 살펴보고 예전에 무슨 이야기를 했는지 확인할 수도 있다. 하지만 나는 보통 그렇게 하지 않는다. 새로운 세션을 열고 질문한다.
+
+
+  제가 이전 세션에서 이러한 주제를 이야기한 적이 있나요?
+
+
+이번 기억과 망각에 대한 대화에서도 실제로 이 질문을 던졌다. AI는 과거에 기억의 양보다 패턴과 의미가 중요하다는 주제로 유사한 대화를 나눈 적이 있다고 답했다.
+
+그 답...
     </summary>
   
 
@@ -163,14 +176,14 @@ AI는 소설의 줄거리를 이해하고, 등장인물의 감정을 설명하�
 
   
   <entry>
-    <title>무단 학습이 사라져도 창작자의 희소성은 돌아오지 않을 수 있다</title>
-    <link href="https://is2you2.github.io/posts/ai-learning-and-scarcity/" rel="alternate" type="text/html" title="무단 학습이 사라져도 창작자의 희소성은 돌아오지 않을 수 있다" />
-    <published>2026-11-28T21:04:00+09:00</published>
+    <title>인간의 기억에도 비용이 존재한다</title>
+    <link href="https://is2you2.github.io/posts/cost-of-memory/" rel="alternate" type="text/html" title="인간의 기억에도 비용이 존재한다" />
+    <published>2026-12-02T22:39:00+09:00</published>
   
-    <updated>2026-11-28T21:04:00+09:00</updated>
+    <updated>2026-12-02T22:39:00+09:00</updated>
   
-    <id>https://is2you2.github.io/posts/ai-learning-and-scarcity/</id>
-    <content src="https://is2you2.github.io/posts/ai-learning-and-scarcity/" />
+    <id>https://is2you2.github.io/posts/cost-of-memory/</id>
+    <content src="https://is2you2.github.io/posts/cost-of-memory/" />
     <author>
       <name>최성수</name>
     </author>
@@ -191,23 +204,19 @@ AI는 소설의 줄거리를 이해하고, 등장인물의 감정을 설명하�
 
 
 
-      무단 학습이 사라져도 창작자의 희소성은 돌아오지 않을 수 있다
+      인간의 기억에도 비용이 존재한다
 
 
-  AI의 정상적인 사용이 만들어 내는 역설
+  망각할 수 있는 인간 — 2부
 
 
-AI가 창작자의 작품을 무단으로 학습했다는 주장은 오늘날 AI에 대한 반감의 주요 원인 중 하나다.
+기억력을 늘리는 방법 중에는 기억하고자 하는 내용을 외부의 도움 없이 스스로 떠올려 보는 방식이 있다.
 
-그렇다면 해당 문제가 완전히 해결된 세상을 상상해 보자. 모든 AI 업체가 정당한 이용 권한을 확보한 데이터만으로 AI를 학습시키고, 데이터 제공자에게 합당한 대가까지 지급했다고 가정하는 것이다.
+이를테면 무언가가 생각나지 않을 때 메모장을 펼쳐 확인하는 대신, 시간이 조금 걸리더라도 머릿속에서 그 기억을 찾아내는 것이다. 실제로 학습한 정보를 스스로 인출하는 연습은 해당 정보를 장기적으로 기억하는 데 도움이 될 수 있다. 인출 연습(retrieval practice)이나 시험 효과(testing effect)라는 이름으로 연구되는 방법이다.
 
-이러한 세상에서는 창작자가 느끼는 경제적 위협이나 자신의 재능에 관한 허탈감도 함께 사라질까?
+물론 이런 방식이 인간의 전체 기억 용량을 늘린다고 단정할 수는 없다. 그래도 기억하고자 하는 내용을 다시 떠올리는 능력을 훈련할 수 있다는 점은 충분히 의미가 있다.
 
-어쩌면 두 문제는 우리가 생각했던 것만큼 긴밀하게 연결되어 있지 않을지도 모른다.
-
-정당한 데이터로만 학습한 AI
-
-미야자키 하야오 감독의 작품을 떠올리게 하는 화풍의 프로필 이미지가 AI를 통해 유...
+문제는 ...
     </summary>
   
 
@@ -215,14 +224,14 @@ AI가 창작자의 작품을 무단으로 학습했다는 주장은 오늘날 AI
 
   
   <entry>
-    <title>AI에 대한 거부감은 왜 오래가지 않을 수 있는가</title>
-    <link href="https://is2you2.github.io/posts/ai-resistance-and-solidarity/" rel="alternate" type="text/html" title="AI에 대한 거부감은 왜 오래가지 않을 수 있는가" />
-    <published>2026-11-28T21:03:00+09:00</published>
+    <title>망각은 정말 능력의 부족인가?</title>
+    <link href="https://is2you2.github.io/posts/forgetting/" rel="alternate" type="text/html" title="망각은 정말 능력의 부족인가?" />
+    <published>2026-12-02T22:38:00+09:00</published>
   
-    <updated>2026-11-28T21:03:00+09:00</updated>
+    <updated>2026-12-02T22:38:00+09:00</updated>
   
-    <id>https://is2you2.github.io/posts/ai-resistance-and-solidarity/</id>
-    <content src="https://is2you2.github.io/posts/ai-resistance-and-solidarity/" />
+    <id>https://is2you2.github.io/posts/forgetting/</id>
+    <content src="https://is2you2.github.io/posts/forgetting/" />
     <author>
       <name>최성수</name>
     </author>
@@ -243,21 +252,19 @@ AI가 창작자의 작품을 무단으로 학습했다는 주장은 오늘날 AI
 
 
 
-      AI에 대한 거부감은 왜 오래가지 않을 수 있는가
+      망각은 정말 능력의 부족인가?
 
 
-  피해자의 보편화와 선택적 연대의 한계
+  망각할 수 있는 인간 — 1부
 
 
-AI에 대한 거부감은 생각보다 오래가지 않을지도 모른다.
+나는 문득 치매라는 현상을 컴퓨터의 메모리 부족에 빗대어 생각해 보았다. 될 수 있는 대로 많은 기억을 쥐고 살아가는 동안 어느 순간 기억을 관리할 수 있는 능력의 한계에 도달하는 것은 아닐까? 혹은 기억의 양은 그대로인데 노화나 질병으로 인해 가용 능력이 줄어드는 것은 아닐까?
 
-그것은 사람들이 AI의 발전을 긍정적으로 바라보게 되거나, AI가 만들어 낸 결과물에 익숙해지기 때문만은 아니다. 오히려 AI로 인해 피해를 입은 사람들 스스로가 AI를 필요로 하게 되기 때문일 수 있다.
+물론 이것은 의학적인 치매 발병 가설이라기보다는 사고 실험에 가깝다. 치매에는 여러 원인이 있으며, 대표적으로 알츠하이머병에서는 기억에 관여하는 신경세포와 연결이 손상된다. 기억을 많이 보유하거나 기억하려 노력하는 것이 치매를 일으킨다는 근거는 없다.
 
-지금까지 AI에 관한 논쟁에서는 인간의 노력과 재능, 창작물의 가치, 노동자의 생존권 등이 주요 명분으로 등장했다. 충분히 존중받아야 하는 문제들이다. 그러나 AI의 영향이 일부 직군을 넘어 사회 전반으로 확대된다면, 이러한 명분이 어떤 범위까지 적용되는가에 관한 질문 역시 피하기 어려워질 것이다.
+다만 이 생각은 치매라는 질병 자체와 별개로 한 가지 질문을 남긴다.
 
-피해자가 AI의 사용자가 되는 사회
-
-개발자...
+우리는 인간의 기억이 불완전하다...
     </summary>
   
 
