@@ -855,6 +855,16 @@ ReactionLike,좋아요,Like
 ReactionCreative,독창적이에요,Creative
 ReactionTerrible,끔찍해요,Terrible
 ReactionSoSo,무난해요,So-so
+## IframeView
+Title,모듈,Module
+SwitchToIframe,모듈 보기,View module
+Address,주소,Address
+AddressPlaceholder,웹 주소를 입력하세요,Enter a web address
+Open,열기,Go
+InvalidAddress,HTTP 또는 HTTPS 주소를 입력해주세요,Enter an HTTP or HTTPS address
+NoPage,표시할 웹 주소를 입력하세요,Enter a web address to display
+RemoveAddress,저장한 웹 주소 삭제,Remove saved web address
+QuickLinkDesc,링크에 지정된 모듈을 엽니다,Open the module specified in this link
 ## TurnMaker
 PhaseNamePlaceholder,단계 이름을 입력하세요 (예: 준비 단계),Enter a phase name (for example: Setup)
 PhaseDescriptionPlaceholder,단계 설명을 입력하세요...,Enter a phase description...
