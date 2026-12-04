@@ -103,6 +103,32 @@ CHANNEL_JOIN_REQUEST,채널 가입 수락 요청,Channel Join Acceptance Request
 CHANNEL_JOIN_SUCC,채널 가입 승인됨,Channel membership approved
 KICKED_FROM_CHANNEL,채널에서 강제 퇴장되었습니다,You have been forcibly removed from the channel
 FORBIDDEN_PATH,잘못된 경로 접근입니다.,Invalid path access.
+ADMIN,관리자 권한이 변경되었습니다,Administrator access changed
+CANNOT_FOLLOW_SELF,자신은 팔로우할 수 없습니다,You cannot follow yourself
+CHANNEL_ID_CONFLICT,대화 채널 정보를 확인할 수 없습니다,Could not verify the conversation channel
+CHANNEL_NOT_APPROVED,채널 가입 승인이 필요합니다,Channel membership approval is required
+COMMENT_NOT_FOUND,댓글을 찾을 수 없습니다,Comment not found
+CONTENT_REQUIRED,내용을 입력해주세요,Please enter some content
+EMPTY_ALIAS,별명을 비워둘 수 없습니다,Alias cannot be empty
+FEED_NOT_FOUND,피드를 찾을 수 없습니다,Feed not found
+FORBIDDEN,요청을 수행할 권한이 없습니다,You are not allowed to perform this action
+FORBIDDEN_DELETE,다른 사용자의 파일을 삭제할 권한이 없습니다,You cannot delete another user's file
+FORBIDDEN_UPLOAD,다른 사용자의 폴더에 접근할 권한이 없습니다,You cannot access another user's folder
+INVALID_CHANNEL_ID,채널 ID가 올바르지 않습니다,Invalid channel ID
+INVALID_INPUT,입력 정보가 올바르지 않습니다,Invalid input
+INVALID_KICK_TARGET,추방할 사용자 ID가 올바르지 않습니다,Invalid user ID to kick
+INVALID_MAIL_ID,알림 ID가 올바르지 않습니다,Invalid notification ID
+INVALID_PARENT_COMMENT,답글 대상 댓글을 찾을 수 없습니다,Parent comment not found
+INVALID_SCOPE,공개 범위가 올바르지 않습니다,Invalid visibility scope
+INVALID_TARGET_USER,대화 대상이 올바르지 않습니다,Invalid conversation target
+INVALID_USER_ID,사용자 ID가 올바르지 않습니다,Invalid user ID
+MEMBER_NOT_FOUND,채널에서 사용자를 찾을 수 없습니다,Channel member not found
+NO_CHANNEL_ID,채널 ID 정보가 누락되었습니다,Missing channel ID
+NO_TARGET_ID,대상 사용자 ID가 누락되었습니다,Missing target user ID
+POST_PRIVATE,게시물을 볼 권한이 없습니다,You do not have permission to view this post
+SIGNUP_REQUIRED,가입이 필요합니다,Sign-up is required
+USER_NOT_FOUND,사용자를 찾을 수 없습니다,User not found
+VAPID_KEY_NOT_FOUND,푸시 알림 공개 키를 찾을 수 없습니다,Push notification public key not found
 ## Main
 Title,활동,Activity
 CreateNew,새 메모 생성,Create new memo
@@ -171,6 +197,7 @@ Creator,제작자,Creator
 QRcodeInvite,QRCode 초대,QR Code Invitation
 Sponsor,후원,Sponsorship
 CustomLangPack,사용자 지정 언어팩,Custom language packs
+CustomStyle,사용자 지정 스타일,Custom styles
 DBSettings,DB 서버 설정,DB Server Settings
 QRCodeScan,QR코드 스캐너,QRCode scanner
 ServerSettings,서버 설정,Server settings
@@ -345,6 +372,44 @@ Apply01,커스텀 파일 적용,Apply custom files
 Apply02,클릭/드래그/또는 우클릭(링크 붙여넣기),Click/Drag/or Right-click (Paste Link)
 Dragging,언어팩(.csv) 파일을 이곳에 놓아주세요,Please place the language pack (.csv) file here.
 NeedCsvOnly,CSV 형식의 언어팩 파일만 적용할 수 있습니다.,Only language pack files in CSV format can be applied.
+OpenLiveEditor,실시간 언어 편집기,Live language editor
+OpenLiveEditorDesc,현재 화면에 표시되는 문구를 바로 편집합니다,Edit the text shown in the current view
+LiveEditor,언어 편집,Language editor
+LivePreview,값을 바꾸면 화면 문구에 바로 반영됩니다,Changes appear in the interface immediately
+ChooseLanguage,편집할 언어 선택,Choose a language to edit
+AddLanguage,언어 열 추가,Add language column
+DeleteLanguage,선택한 언어 열 삭제,Delete selected language column
+LanguageName,새 언어 이름,New language name
+NoKeys,현재 화면에 해당하는 번역 문구가 없습니다,No translation strings are used in this view
+CloseToSave,닫으면 편집값을 초안으로 저장합니다,Closing saves these edits as a draft
+SavedDraft,저장된 언어 편집 초안,Saved language editor draft
+SavedDraftDescription,클릭하여 translate.csv 다운로드. 우클릭하여 초안 삭제,Click to download translate.csv. Right-click to delete the draft
+DraftDeleted,언어 편집기 초안을 삭제했습니다,Deleted the language editor draft
+## CustomStyle
+Description,app.css 테마 변수를 편집해 앱 색상을 바꿉니다,Edit app.css theme variables to change app colors
+SafeValues,허용 목록의 고정 색상값과 밝기 숫자만 적용됩니다. URL import var 및 그 외 규칙은 무시됩니다,Only fixed colors and brightness values from the allowlist are applied. URL import var and other rules are ignored
+DownloadTemplate,기본 스타일 템플릿 다운로드,Download default style template
+DownloadDescription,허용된 테마 변수가 담긴 app.css 파일,An app.css file with supported theme variables
+ApplyStyle,사용자 지정 스타일 적용,Apply custom style
+ApplyDescription,CSS 파일을 선택하거나 이곳에 놓으세요. 우클릭으로 링크에서 가져올 수 있습니다,Choose or drop a CSS file. Right-click to fetch a link
+RemoveStyle,사용자 지정 스타일 제거,Remove custom style
+RemoveDescription,저장된 app.css 파일을 삭제하고 기본 스타일 사용,Delete saved app.css and restore default style
+DropCss,CSS 파일을 놓아주세요,Drop a CSS file here
+CssOnly,CSS 스타일 파일만 적용할 수 있습니다,Only CSS style files can be applied
+TemplateDownloaded,app.css 템플릿 다운로드를 시작합니다,Downloading the app.css template
+Applied,사용자 지정 스타일이 적용되었습니다,Custom style applied
+NoSafeValues,안전하게 적용할 수 있는 테마값을 찾지 못했습니다,No safe supported theme values were found
+Restored,기본 스타일로 복원되었습니다,Default style restored
+OpenLiveEditor,실시간 스타일 편집기,Live style editor
+OpenLiveEditorDesc,현재 화면에서 사용 중인 변수를 즉시 조정합니다,Adjust variables used by the current view
+LiveEditor,스타일 조정,Style editor
+LivePreview,값을 바꾸면 화면에 바로 반영됩니다,Changes appear on screen immediately
+NoVariables,현재 화면에서 조정할 수 있는 변수가 없습니다,No editable variables are used in this view
+CloseToRestore,닫으면 미리보기 변경값이 복구됩니다,Close to discard preview changes
+SavedDraft,저장된 편집 스타일,Saved editor style
+SavedDraftDescription,클릭하여 app.css 다운로드. 우클릭하여 저장 파일 삭제,Click to download app.css. Right-click to delete the saved style
+DraftDownloaded,저장된 스타일 파일 다운로드를 시작합니다,Downloading the saved style file
+DraftDeleted,스타일 편집기 저장값을 삭제했습니다,Deleted saved style editor values
 ## ChatRoom
 Edited,편집됨,Edited
 ReadHere,여기까지 읽음,Read up to here
