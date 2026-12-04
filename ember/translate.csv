@@ -39,6 +39,7 @@ AlreadyRecording,이미 녹음중,Already recording
 Empty,목록이 없습니다.,There is no list.
 WaitingServerAct,서버 연결 시도중...,Attempting to connect to the server...
 OK,확인,OK
+VersionMismatch,온라인 앱 버전이 다릅니다,The online app version differs
 ## Server
 SIGNUP_BLOCKED,더 이상 가입할 수 없습니다,Sign-up is currently blocked
 ALREADY_SIGNUP,이미 존재하거나 승인 대기 중인 아이디입니다,ID already exists or is pending approval
