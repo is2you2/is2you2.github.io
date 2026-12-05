@@ -921,6 +921,10 @@ ReactionLike,좋아요,Like
 ReactionCreative,독창적이에요,Creative
 ReactionTerrible,끔찍해요,Terrible
 ReactionSoSo,무난해요,So-so
+## RemotePlay
+System,시스템,System
+Joined,입장,joined
+Left,퇴장,left
 ## IframeView
 Title,모듈,Module
 SwitchToIframe,모듈 보기,View module
