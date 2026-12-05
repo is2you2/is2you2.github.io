@@ -4,7 +4,7 @@
   <id>https://is2you2.github.io/</id>
   <title>최성수</title>
   <subtitle>오픈소스에 기대어 이것 저것 해봅니다</subtitle>
-  <updated>2026-12-04T06:39:34+09:00</updated>
+  <updated>2026-12-06T01:22:57+09:00</updated>
   <author>
     <name>최성수</name>
     <uri>https://is2you2.github.io/</uri>
@@ -17,6 +17,116 @@
   <icon>/assets/img/favicons/favicon.ico</icon>
   <logo>/assets/img/favicons/favicon-96x96.png</logo>
 
+
+  
+  <entry>
+    <title>마찰력을 잃어버린 생산성</title>
+    <link href="https://is2you2.github.io/posts/productivity-without-friction/" rel="alternate" type="text/html" title="마찰력을 잃어버린 생산성" />
+    <published>2026-12-05T20:54:00+09:00</published>
+  
+    <updated>2026-12-05T20:54:00+09:00</updated>
+  
+    <id>https://is2you2.github.io/posts/productivity-without-friction/</id>
+    <content src="https://is2you2.github.io/posts/productivity-without-friction/" />
+    <author>
+      <name>최성수</name>
+    </author>
+
+  
+    
+    <category term="일상" />
+    
+    <category term="중얼중얼" />
+    
+  
+
+  
+    <summary>
+      
+
+
+
+
+
+      마찰력을 잃어버린 생산성
+
+
+  AI 시대, 의도적인 비효율이 필요한 이유
+
+
+최근 몸에 이상 신호가 있어 AI와 건강에 관한 이야기를 나누었다. 여러 가능성 중 하나로 수면 부족에 대한 이야기가 나왔고, 자연스럽게 요즘의 생활 패턴을 돌아보게 되었다.
+
+그러다가 AI를 활용하는 나의 작업 방식에 문제가 있을지도 모른다는 생각에 도달했다.
+
+재미있게도 그 이야기를 나누던 도중 나는 또 하나의 아이디어를 떠올렸다.
+
+‘이거, 블로그 글로 쓸 만한 주제 아닌가?’
+
+어쩌면 이 글의 존재 자체가 지금부터 이야기할 문제를 가장 잘 보여주는 사례일지도 모르겠다.
+
+최적화를 추구해 온 개발자
+
+나는 그동안 작업을 시작하기까지 필요한 비용을 줄이는 데 많은 관심을 기울여 왔다.
+
+좋은 아이디어가 떠올랐을 때 그것을...
+    </summary>
+  
+
+  </entry>
+
+  
+  <entry>
+    <title>유통망의 다음 단계는 신뢰인가</title>
+    <link href="https://is2you2.github.io/posts/trust-as-the-next-step-in-distribution/" rel="alternate" type="text/html" title="유통망의 다음 단계는 신뢰인가" />
+    <published>2026-12-05T09:26:00+09:00</published>
+  
+    <updated>2026-12-05T09:26:00+09:00</updated>
+  
+    <id>https://is2you2.github.io/posts/trust-as-the-next-step-in-distribution/</id>
+    <content src="https://is2you2.github.io/posts/trust-as-the-next-step-in-distribution/" />
+    <author>
+      <name>최성수</name>
+    </author>
+
+  
+    
+    <category term="일상" />
+    
+    <category term="중얼중얼" />
+    
+  
+
+  
+    <summary>
+      
+
+
+
+
+
+      유통망의 다음 단계는 신뢰인가
+
+AI의 발전으로 생산 비용이 0에 가까워진다면, 상대적으로 유통과 홍보의 가치가 높아질 것이라 생각했다.
+
+누구나 게임을 만들 수 있고, 누구나 글을 쓰거나 영상을 제작할 수 있다면 결과물을 만드는 것보다 그것을 사람들에게 전달하는 일이 중요해질 것이기 때문이다.
+
+그런데 최근 자신의 게임을 홍보하기 위해 게임 홍보 플랫폼까지 직접 만들었다는 글이 하나둘 눈에 들어오기 시작했다.
+
+유통망의 생산 비용마저 낮아지는 시대가 온 것이다.
+
+홍보 플랫폼을 홍보하다
+
+새로운 유통망에 대한 수요가 증가한다면 새로운 플랫폼에도 기회가 생길 것이라 생각했다.
+
+그러나 막상 그러한 플랫폼이 등장하니 예상과는 조금 다른 감상이 들었다.
+
+‘거기에 내 게임을 올리면 누가 봐줄까?’
+
+게임을...
+    </summary>
+  
+
+  </entry>
 
   
   <entry>
@@ -168,110 +278,6 @@ AI가 생성한 그림을 밑에 두고 사람이 트레이싱했다면 그것�
 불꽃 모양의 아이콘을 하나 만든다고 가정해 보자.
 
 사람이 벡터 편집기로 직접 그릴 수도 있고, AI가 만든 이미지를 참고해 그릴 수도 있다. A...
-    </summary>
-  
-
-  </entry>
-
-  
-  <entry>
-    <title>무엇을 원하는지 알기 위해 공부한다</title>
-    <link href="https://is2you2.github.io/posts/learning-to-know-what-we-want/" rel="alternate" type="text/html" title="무엇을 원하는지 알기 위해 공부한다" />
-    <published>2026-12-04T04:24:00+09:00</published>
-  
-    <updated>2026-12-04T04:24:00+09:00</updated>
-  
-    <id>https://is2you2.github.io/posts/learning-to-know-what-we-want/</id>
-    <content src="https://is2you2.github.io/posts/learning-to-know-what-we-want/" />
-    <author>
-      <name>최성수</name>
-    </author>
-
-  
-    
-    <category term="일상" />
-    
-    <category term="중얼중얼" />
-    
-  
-
-  
-    <summary>
-      
-
-
-
-
-
-      무엇을 원하는지 알기 위해 공부한다
-
-
-  공부의 도돌이표 — AI 시대의 지식과 생산성 (3/3)
-
-
-수학을 공부할 때 우리는 계산하는 방법을 배운다. 공식이 무엇인지, 어떻게 적용하는지, 그 결과를 어떻게 구하는지 학습한다.
-
-하지만 수학적 지식을 실제로 사용하기 위해 반드시 그 모든 과정을 직접 수행해야 할까?
-
-계산기가 등장하면서 인간이 직접 계산해야 하는 일의 상당 부분을 도구에 맡길 수 있게 되었다. 프로그래밍을 활용하면 공식을 코드로 표현해 반복적으로 계산하는 일도 자동화할 수 있다.
-
-그런데 AI는 그보다 한 단계 앞의 작업까지 맡길 수 있는 환경을 제공한다.
-
-공식 대신 그래프를 전달한다
-
-게임에서 시간이 흐를수록 물체의 이동 속도가 더 빠르게 증가하도록 만들고 싶다고 가정해 보자.
-
-...
-    </summary>
-  
-
-  </entry>
-
-  
-  <entry>
-    <title>코드를 작성하지 않는 개발자</title>
-    <link href="https://is2you2.github.io/posts/developer-without-writing-code/" rel="alternate" type="text/html" title="코드를 작성하지 않는 개발자" />
-    <published>2026-12-04T04:23:00+09:00</published>
-  
-    <updated>2026-12-04T04:23:00+09:00</updated>
-  
-    <id>https://is2you2.github.io/posts/developer-without-writing-code/</id>
-    <content src="https://is2you2.github.io/posts/developer-without-writing-code/" />
-    <author>
-      <name>최성수</name>
-    </author>
-
-  
-    
-    <category term="일상" />
-    
-    <category term="중얼중얼" />
-    
-  
-
-  
-    <summary>
-      
-
-
-
-
-
-      코드를 작성하지 않는 개발자
-
-
-  공부의 도돌이표 — AI 시대의 지식과 생산성 (2/3)
-
-
-최근 Polytris라는 게임을 개발했다. 이 프로젝트를 진행한 목적 중 하나는 바이브 코딩을 직접 경험해 보는 것이었다.
-
-평소 작업하는 Ember에서는 내가 직접 코드를 읽으며 개발을 진행한다. 반면 Polytris에서는 코드를 직접 작성하지 않았고, 오류를 수정하는 과정에서도 코드를 들여다보지 않았다.
-
-그렇다고 모든 것을 AI에게 맡긴 것은 아니었다. 독특한 게임 구조를 추구하다 보니 구체적인 설계는 결국 내가 담당했다. 내가 원하는 구조를 설명하고 AI가 그것을 구현하는 형태로 작업이 진행되었다.
-
-그러던 중 한 가지 재미있는 사실을 발견했다.
-
-코드를 보지 않더라도 개발 지식은 계속 사용되고 있었...
     </summary>
   
 
