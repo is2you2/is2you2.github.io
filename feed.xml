@@ -4,7 +4,7 @@
   <id>https://is2you2.github.io/</id>
   <title>최성수</title>
   <subtitle>오픈소스에 기대어 이것 저것 해봅니다</subtitle>
-  <updated>2026-12-06T03:50:06+09:00</updated>
+  <updated>2026-12-06T11:58:11+09:00</updated>
   <author>
     <name>최성수</name>
     <uri>https://is2you2.github.io/</uri>
@@ -17,6 +17,58 @@
   <icon>/assets/img/favicons/favicon.ico</icon>
   <logo>/assets/img/favicons/favicon-96x96.png</logo>
 
+
+  
+  <entry>
+    <title>실패하지 않은 사람의 실패</title>
+    <link href="https://is2you2.github.io/posts/the-failure-of-not-failing/" rel="alternate" type="text/html" title="실패하지 않은 사람의 실패" />
+    <published>2026-12-06T11:52:00+09:00</published>
+  
+    <updated>2026-12-06T11:52:00+09:00</updated>
+  
+    <id>https://is2you2.github.io/posts/the-failure-of-not-failing/</id>
+    <content src="https://is2you2.github.io/posts/the-failure-of-not-failing/" />
+    <author>
+      <name>최성수</name>
+    </author>
+
+  
+    
+    <category term="일상" />
+    
+    <category term="중얼중얼" />
+    
+  
+
+  
+    <summary>
+      
+
+
+
+
+
+      실패하지 않은 사람의 실패
+
+파산과 회생이라는 제도가 있다.
+
+경제활동 과정에서 감당할 수 없는 채무가 발생한 사람에게 다시 시작할 기회를 제공하는 제도다. 개인의 경제적 실패가 영구적인 사회적 탈락으로 이어지는 것을 방지한다는 점에서 의미가 있다.
+
+그런데 이 제도를 바라보다 보면 한 가지 재미있는 의문이 생긴다.
+
+기록되지 않는 판단
+
+두 사람이 있다고 가정해 보자.
+
+한 사람은 돈을 빌려 사업을 시작했으나 실패했다. 다른 사람은 사업성을 검토한 끝에 사업을 시작하지 않았고, 가진 돈으로 생활하다가 경제적 어려움에 처했다.
+
+전자는 실패한 기록이 있다. 후자는 실패를 예방하기 위해 내린 판단이 있다.
+
+파산과 회생은 채무를 정리하는 제도이므로 후자가 그 대상이 되지 않는 것은 당연하다. 채무가 없는...
+    </summary>
+  
+
+  </entry>
 
   
   <entry>
@@ -228,56 +280,6 @@ AI 창작물에 권리를 주어도, 주지 않아도
 우리는 AI를 도구라고 표현한다. 나 역시 생산 활동에 AI를 활용할 때 AI를 도구로 바라본다.
 
 그런데 다른 도구와 달리 AI에...
-    </summary>
-  
-
-  </entry>
-
-  
-  <entry>
-    <title>AI 시대, 저작권은 무엇을 보호해야 하는가 (1)</title>
-    <link href="https://is2you2.github.io/posts/human-authorship/" rel="alternate" type="text/html" title="AI 시대, 저작권은 무엇을 보호해야 하는가 (1)" />
-    <published>2026-12-04T05:43:00+09:00</published>
-  
-    <updated>2026-12-04T05:43:00+09:00</updated>
-  
-    <id>https://is2you2.github.io/posts/human-authorship/</id>
-    <content src="https://is2you2.github.io/posts/human-authorship/" />
-    <author>
-      <name>최성수</name>
-    </author>
-
-  
-    
-    <category term="일상" />
-    
-    <category term="중얼중얼" />
-    
-  
-
-  
-    <summary>
-      
-
-
-
-
-
-      AI 시대, 저작권은 무엇을 보호해야 하는가 (1)
-
-인간이 만들었다는 것을 증명할 수 있는가
-
-나는 엠버(Ember)라는 앱을 개발하고 있다. 앱 아이콘의 초안을 만들 때는 AI의 도움을 받기도 한다. 원하는 방향을 설명하고, 결과물을 받아본 뒤, 실제로 사용할 수 있도록 직접 수정하는 방식이다.
-
-그러던 중 문득 의문이 들었다.
-
-AI가 생성한 그림을 밑에 두고 사람이 트레이싱했다면 그것은 AI를 활용한 작업이다. 그렇다면 아이콘이나 로고, BI, CI처럼 표현을 의도적으로 단순화하는 작업은 어떻게 구분할 수 있을까?
-
-단순한 결과물, 복잡한 제작 과정
-
-불꽃 모양의 아이콘을 하나 만든다고 가정해 보자.
-
-사람이 벡터 편집기로 직접 그릴 수도 있고, AI가 만든 이미지를 참고해 그릴 수도 있다. A...
     </summary>
   
 
