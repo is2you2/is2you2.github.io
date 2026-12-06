@@ -191,6 +191,7 @@ Licenses,라이선스 고지,License Notice
 ResetAll,모든 데이터 초기화,Reset All Data
 LangSet,언어 설정,Language settings
 LangName,한국어,English
+AutoLanguage,자동 ({language}),Automatic ({language})
 ShowHint,단축키 힌트 표시,Show shortcut hints
 DefaultHint,단축키 힌트 기본값으로 설정됨,Shortcut hint set to default
 SetDefaultHit,우클릭하여 기기 기본값 설정,Right-click to set device defaults
@@ -925,6 +926,7 @@ ReactionSoSo,무난해요,So-so
 System,시스템,System
 Joined,입장,joined
 Left,퇴장,left
+ResetInputs,입력 기본값 복원,Reset inputs
 ## IframeView
 Title,모듈,Module
 SwitchToIframe,모듈 보기,View module
