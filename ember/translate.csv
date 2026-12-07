@@ -710,6 +710,9 @@ RemoveMedia,미디어 제거,Remove media
 EmptyMedia,미디어를 불러오거나 첨부파일을 선택하세요.,Import media or choose an attachment.
 Play,재생,Play
 Pause,일시정지,Pause
+PictureInPicture,화면 속 화면,Picture in Picture
+PipUnavailable,이 브라우저에서는 화면 속 화면을 사용할 수 없습니다.,Picture in Picture is not available in this browser.
+PipAutoRequiresGesture,브라우저가 화면 속 화면 자동 진입을 차단했습니다. PiP 버튼을 눌러 열어주세요.,The browser blocked automatic Picture in Picture. Use the PiP button to open it.
 Width,가로,Width
 Height,세로,Height
 FPS,FPS,FPS
@@ -717,6 +720,7 @@ Timeline,타임라인,Timeline
 VideoTrack,비디오 트랙,Video track
 AudioTrack,오디오 트랙,Audio track
 Razor,Razor 자르기,Razor
+RemoveGap,빈 공간 제거,Remove gap
 DuplicateClip,클립 복제,Duplicate clip
 DeleteClip,클립 삭제,Delete clip
 Zoom,확대,Zoom
@@ -741,6 +745,8 @@ UnsupportedLink,지원되는 미디어 파일을 가리키는 링크가 아닙�
 ## ModelEditor
 Title,모델 편집기,Model editor
 ShortName,모델,Model
+FocusObject,개체 보기,View object
+CreateFocusAction,개체 보기 추가,Add object view
 Select,선택,Select
 AddCube,큐브 추가,Add cube
 DrawRoom,바닥과 벽 그리기,Draw floor and walls
