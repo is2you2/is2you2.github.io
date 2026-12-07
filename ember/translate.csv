@@ -733,6 +733,7 @@ NoTimelineForGif,GIF로 내보낼 클립을 타임라인에 배치하세요.,Pla
 ResizeMediaPanel,미디어 패널 크기 조정,Resize media panel
 ResizeTimeline,타임라인 크기 조정,Resize timeline
 ScrubPlayhead,드래그하여 재생 위치 이동,Drag to seek
+PreparingWaveform,오디오 파형 준비 중,Preparing audio waveform
 UnsupportedMedia,지원하지 않는 미디어 형식입니다.,Unsupported media type.
 InvalidMediaLink,올바른 미디어 URL을 입력하세요.,Enter a valid media URL.
 HttpMediaOnly,HTTP 또는 HTTPS 미디어 링크만 지원합니다.,Only HTTP or HTTPS media links are supported.
