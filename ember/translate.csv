@@ -436,10 +436,17 @@ SetActInfo,좌클릭: 탐색기 / 우클릭: 클립보드 첨부,Left-click: Exp
 NewText,새 문서,Doc.
 NewVoice,새 녹음,Rec.
 NewDraw,새 그림,Draw
+EditCharacterTextureHint,우클릭하여 캐릭터 텍스처 편집,Right-click to edit the character texture
+ResetAvatarTexture,캐릭터 텍스처 초기화,Reset character texture
+TempAvatarSavedLocally,텍스처를 이 기기에 저장했습니다. 다시 연결하면 공유됩니다.,Texture saved on this device. It will be shared after reconnecting.
 NewVector,새 벡터,Vector
 NewStory,설계나무,NodeTree
 NewSound,소리초안,Sound
 NewGame,게임논리,Logics
+ShareTurnMakerHint,우클릭하여 주소 또는 파일로 함께 게임하기,Right-click to start a shared game from a link or file
+InvalidTurnMaker,올바른 턴 메이커 파일이 아닙니다,This is not a valid turnmaker file
+TurnMakerTooLarge,턴 메이커 파일이 너무 커서 공유할 수 없습니다,Turnmaker file is too large to share
+AvatarTextureTooLarge,캐릭터 텍스처가 너무 커서 공유할 수 없습니다,Character texture is too large to share
 ScrReader,읽어주기,Reader
 SetLimit,기한설정,Limit
 Migration,내용복제,Copy
@@ -478,6 +485,9 @@ FileViewerAppendModeOn,클릭한 파일만 뷰어 목록에 추가,Append only t
 ExpiredDeadline,설정된 기한이 만료되었습니다,The set deadline has expired
 ToggleServer,해당 서버 토글,Toggle the server
 TempChat,모닥불 채팅,Bonfire Chat
+ParticipantCount,참여 {total}명,{total} participants
+LoadingCampfire,모닥불 공간 불러오는 중...,Loading campfire...
+CampfireModelFailed,모닥불 공간을 불러오지 못했습니다,Could not load the campfire scene
 Join,입장,Joined
 Leave,퇴장,Leaved
 InvitationLink,초대 링크,Invitation link
@@ -525,6 +535,13 @@ GatheringDrawMode,모아 보내기 모드 (나에게만 보임),Collect and send
 SendGatherings,모아진 그리기 발송,Send collected drawings
 SendingGathers,모아진 그리기 발송중 (캔버스 잠김),Sending collected drawings (Canvas locked)
 BlendMode,블렌드 모드,Blend Mode
+PixelArt,픽셀 아트 편집,Pixel art
+EnablePixelArt,픽셀 아트 모드,Pixel art mode
+PixelGridSize,격자 크기,Grid size
+PixelInterpolation,보간 간격,Interpolation step
+PixelSaveResolution,저장 해상도,Save resolution
+PixelSaveCanvas,캔버스 해상도 유지,Keep canvas resolution
+PixelSaveCells,격자 칸을 픽셀로 저장,Save one pixel per grid cell
 ## VectorDraw
 PlaneTrans,면 투명도,Face Transparency
 StrokeTrans,선 투명도,Line transparency
@@ -544,6 +561,18 @@ EndCall,연결 종료됨,Connection closed
 FailedDevChange,장치 전환에 실패했습니다,Failed to switch devices
 ConnectLost,참가자와의 연결이 끊어졌습니다,The connection with the participant has been lost
 voiceOnly,음성 전용 모드,Voice Only Mode
+## EditorCollab
+Share,공유 작업,Shared editing
+ShareThis,이 편집기 공유,Share this editor
+SharedEditor,공유 편집기,Shared editor
+HostEnded,호스트가 공유 작업을 종료해 연결이 끊어졌습니다,The host ended the shared session and disconnected you
+CopyInvite,초대 링크 복사,Copy invite link
+Connected,연결됨,Connected
+Connecting,연결 중...,Connecting...
+Syncing,편집 내용 동기화 중입니다,Syncing editor data
+SyncComplete,편집 내용 동기화가 완료되었습니다,Editor synchronization complete
+Leave,공유 작업 나가기,Leave shared editing
+NeedServer,공유하려면 온라인 서버에 연결해야 합니다.,Connect to an online server to share this editor.
 ## InstantCall
 Title,즉석 통화,Instant call
 OpenCam,카메라 켜기,Turn on camera
@@ -704,6 +733,10 @@ ImportHint,좌클릭으로 파일을 불러오고 우클릭으로 클립보드 �
 Media,미디어,Media
 Import,불러오기,Import
 Paste,붙여넣기,Paste
+DrawOnFrame,현재 프레임에 그리기,Draw on current frame
+FrameOverlay,프레임 그림 레이어,Frame drawing layer
+SaveDrawing,그림 저장,Save drawing
+Cancel,취소,Cancel
 AvailableAttachments,사용 가능한 첨부파일,Available attachments
 AddToTrack,선택된 트랙에 추가,Add to selected track
 RemoveMedia,미디어 제거,Remove media
@@ -731,6 +764,7 @@ RemoveTrack,트랙 제거,Remove track
 MissingMedia,누락된 미디어,Missing media
 PackagingProject,비디오 프로젝트를 묶는 중입니다.,Packaging video project.
 ExportGif,GIF 내보내기,Export GIF
+GifOutputFps,GIF 초당 프레임 수,GIF frames per second
 PreparingGif,GIF 생성 중...,Creating GIF...
 GifExportComplete,GIF 내보내기가 완료되었습니다.,GIF export complete.
 NoTimelineForGif,GIF로 내보낼 클립을 타임라인에 배치하세요.,Place clips on the timeline before exporting a GIF.
