@@ -551,6 +551,48 @@ LineStyle,선 및 끝 모양 스타일,Line and End Shape Styles
 LineCap,선 끝 모양,Line End Shape
 SelectObj,개체 목록,List of Entities
 All,전체,All
+## IntegratedWorkspace
+Title,통합 작업 공간,Integrated workspace
+Tagline,여러 편집기를 함께 사용합니다,Use multiple editors together
+Description,파일을 모아 관리하고 공유 연결을 유지하며 편집기를 오갈 수 있습니다,Manage files together and switch editors while keeping one shared session
+FileList,파일 목록,File list
+ImportFile,파일 불러오기,Import files
+Drawing,그림판,Drawing
+Vector,벡터 편집기,Vector editor
+Story,스토리 메이커,Story maker
+Sound,소리 초안,Sound draft
+Turn,턴 메이커,Turn maker
+Video,비디오 편집기,Video editor
+Model,모델 편집기,Model editor
+Close,닫기,Close
+ShareStart,공유 시작,Start sharing
+InviteLink,초대 링크,Invite link
+LeaveShare,공유 나가기,Leave shared workspace
+Finish,완료 · 파일 목록으로,Finish · return files to list
+Empty,편집기를 선택해 새 파일을 만들거나 파일을 불러오세요,Choose an editor to create a file or import files
+Saved,저장됨: {name},Saved: {name}
+Status,통합 작업 공간,Integrated workspace
+Sharing,공유 중,Sharing
+WorkspaceConnecting,연결 중…,Connecting…
+WorkspaceConnected,공유 작업에 연결됨,Connected to shared workspace
+ConnectPrompt,서버에 연결 중,Connecting to a server
+Online,온라인,Online
+Offline,오프라인,Offline
+InviteQr,작업 공간 초대 QR 코드,Workspace invitation QR code
+CopyInvite,초대 링크 복사,Copy invite link
+InviteTitle,공유 작업 초대,Invite collaborators
+InviteDescription,QR 코드를 스캔하거나 주소를 복사해 작업 공간에 참여하세요,Scan the QR code or copy the address to join this workspace
+PeopleWorking,참여자와 현재 작업,Participants and current work
+Me,나,Me
+Choosing,편집기 선택 중,Choosing an editor
+LocalWork,로컬에서 작업 중,Working locally
+ChooseEditor,편집기 선택,Choose an editor
+ChooseEditorDesc,새 파일을 만들거나 목록에서 파일을 이어서 작업하세요,Create a file or continue a file from the list
+BackToWorkspace,작업 공간,Workspace
+SaveFile,저장,Save
+AutoSaveFailed,전환 전에 현재 파일을 저장하지 못했습니다,Could not save the current file before switching
+Connecting,연결 대기 중,Waiting for participants
+Remove,파일 제거,Remove file
 Selected,선택됨,Selected
 Path,경로,Path
 NoPath,표시할 개체가 없습니다.,There are no objects to display.
