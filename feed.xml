@@ -1,17 +1,17 @@
 
 
 <feed xmlns="http://www.w3.org/2005/Atom">
-  <id>http://0.0.0.0:4000/</id>
+  <id>https://is2you2.github.io/</id>
   <title>최성수</title>
   <subtitle>오픈소스에 기대어 이것 저것 해봅니다</subtitle>
-  <updated>2026-12-10T00:55:16+09:00</updated>
+  <updated>2026-12-10T16:03:41+09:00</updated>
   <author>
     <name>최성수</name>
-    <uri>http://0.0.0.0:4000/</uri>
+    <uri>https://is2you2.github.io/</uri>
   </author>
-  <link rel="self" type="application/atom+xml" href="http://0.0.0.0:4000/feed.xml"/>
+  <link rel="self" type="application/atom+xml" href="https://is2you2.github.io/feed.xml"/>
   <link rel="alternate" type="text/html" hreflang="ko"
-    href="http://0.0.0.0:4000/"/>
+    href="https://is2you2.github.io/"/>
   <generator uri="https://jekyllrb.com/" version="4.4.1">Jekyll</generator>
   <rights> © 2026 최성수 </rights>
   <icon>/assets/img/favicons/favicon.ico</icon>
@@ -21,13 +21,13 @@
   
   <entry>
     <title>법과 문화의 태극문양 — 두 가지 사회 질서에 관하여</title>
-    <link href="http://0.0.0.0:4000/posts/law-and-culture/" rel="alternate" type="text/html" title="법과 문화의 태극문양 — 두 가지 사회 질서에 관하여" />
+    <link href="https://is2you2.github.io/posts/law-and-culture/" rel="alternate" type="text/html" title="법과 문화의 태극문양 — 두 가지 사회 질서에 관하여" />
     <published>2026-12-09T08:29:00+09:00</published>
   
     <updated>2026-12-09T08:29:00+09:00</updated>
   
-    <id>http://0.0.0.0:4000/posts/law-and-culture/</id>
-    <content src="http://0.0.0.0:4000/posts/law-and-culture/" />
+    <id>https://is2you2.github.io/posts/law-and-culture/</id>
+    <content src="https://is2you2.github.io/posts/law-and-culture/" />
     <author>
       <name>최성수</name>
     </author>
@@ -65,13 +65,13 @@
   
   <entry>
     <title>문명은 다시 자연이 된다</title>
-    <link href="http://0.0.0.0:4000/posts/civilization-becomes-nature/" rel="alternate" type="text/html" title="문명은 다시 자연이 된다" />
+    <link href="https://is2you2.github.io/posts/civilization-becomes-nature/" rel="alternate" type="text/html" title="문명은 다시 자연이 된다" />
     <published>2026-12-09T05:17:00+09:00</published>
   
     <updated>2026-12-09T05:17:00+09:00</updated>
   
-    <id>http://0.0.0.0:4000/posts/civilization-becomes-nature/</id>
-    <content src="http://0.0.0.0:4000/posts/civilization-becomes-nature/" />
+    <id>https://is2you2.github.io/posts/civilization-becomes-nature/</id>
+    <content src="https://is2you2.github.io/posts/civilization-becomes-nature/" />
     <author>
       <name>최성수</name>
     </author>
@@ -117,13 +117,13 @@ AI와 로봇이 자원을 채굴하고, 제품을 생산하고, 도시를 청소
   
   <entry>
     <title>책임을 묻지 않는 사회</title>
-    <link href="http://0.0.0.0:4000/posts/responsibility-without-blame/" rel="alternate" type="text/html" title="책임을 묻지 않는 사회" />
+    <link href="https://is2you2.github.io/posts/responsibility-without-blame/" rel="alternate" type="text/html" title="책임을 묻지 않는 사회" />
     <published>2026-12-09T05:16:00+09:00</published>
   
     <updated>2026-12-09T05:16:00+09:00</updated>
   
-    <id>http://0.0.0.0:4000/posts/responsibility-without-blame/</id>
-    <content src="http://0.0.0.0:4000/posts/responsibility-without-blame/" />
+    <id>https://is2you2.github.io/posts/responsibility-without-blame/</id>
+    <content src="https://is2you2.github.io/posts/responsibility-without-blame/" />
     <author>
       <name>최성수</name>
     </author>
@@ -171,13 +171,13 @@ AI와 로봇이 문명을 유지하고, 그 과정에서 필요한 전문 지식
   
   <entry>
     <title>교양이 될 수 있다는 것은 특권이다</title>
-    <link href="http://0.0.0.0:4000/posts/knowledge-as-culture/" rel="alternate" type="text/html" title="교양이 될 수 있다는 것은 특권이다" />
+    <link href="https://is2you2.github.io/posts/knowledge-as-culture/" rel="alternate" type="text/html" title="교양이 될 수 있다는 것은 특권이다" />
     <published>2026-12-09T05:15:00+09:00</published>
   
     <updated>2026-12-09T05:15:00+09:00</updated>
   
-    <id>http://0.0.0.0:4000/posts/knowledge-as-culture/</id>
-    <content src="http://0.0.0.0:4000/posts/knowledge-as-culture/" />
+    <id>https://is2you2.github.io/posts/knowledge-as-culture/</id>
+    <content src="https://is2you2.github.io/posts/knowledge-as-culture/" />
     <author>
       <name>최성수</name>
     </author>
@@ -221,13 +221,13 @@ AI와 로봇이 문명을 유지하고, 그 과정에서 필요한 전문 지식
   
   <entry>
     <title>인간에게는 생산 비용의 하한선이 있다</title>
-    <link href="http://0.0.0.0:4000/posts/ai-labor-and-survival/" rel="alternate" type="text/html" title="인간에게는 생산 비용의 하한선이 있다" />
+    <link href="https://is2you2.github.io/posts/ai-labor-and-survival/" rel="alternate" type="text/html" title="인간에게는 생산 비용의 하한선이 있다" />
     <published>2026-12-09T05:14:00+09:00</published>
   
     <updated>2026-12-09T05:14:00+09:00</updated>
   
-    <id>http://0.0.0.0:4000/posts/ai-labor-and-survival/</id>
-    <content src="http://0.0.0.0:4000/posts/ai-labor-and-survival/" />
+    <id>https://is2you2.github.io/posts/ai-labor-and-survival/</id>
+    <content src="https://is2you2.github.io/posts/ai-labor-and-survival/" />
     <author>
       <name>최성수</name>
     </author>

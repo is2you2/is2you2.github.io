@@ -1,0 +1,1 @@
+import"../chunks/BdzV6LwG.js";import{t as e}from"../chunks/Ck8XRLtw.js";function t(t){e(t,{kind:`piano`})}export{t as component};
