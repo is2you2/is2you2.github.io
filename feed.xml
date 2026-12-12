@@ -4,7 +4,7 @@
   <id>https://is2you2.github.io/</id>
   <title>최성수</title>
   <subtitle>오픈소스에 기대어 이것 저것 해봅니다</subtitle>
-  <updated>2026-12-11T03:23:50+09:00</updated>
+  <updated>2026-12-12T09:49:05+09:00</updated>
   <author>
     <name>최성수</name>
     <uri>https://is2you2.github.io/</uri>
@@ -17,6 +17,54 @@
   <icon>/assets/img/favicons/favicon.ico</icon>
   <logo>/assets/img/favicons/favicon-96x96.png</logo>
 
+
+  
+  <entry>
+    <title>우리는 같은 것을 사랑하고 있었을까?</title>
+    <link href="https://is2you2.github.io/posts/did-we-love-the-same-thing/" rel="alternate" type="text/html" title="우리는 같은 것을 사랑하고 있었을까?" />
+    <published>2026-12-12T08:27:00+09:00</published>
+  
+    <updated>2026-12-12T08:27:00+09:00</updated>
+  
+    <id>https://is2you2.github.io/posts/did-we-love-the-same-thing/</id>
+    <content src="https://is2you2.github.io/posts/did-we-love-the-same-thing/" />
+    <author>
+      <name>최성수</name>
+    </author>
+
+  
+    
+    <category term="일상" />
+    
+    <category term="중얼중얼" />
+    
+  
+
+  
+    <summary>
+      
+
+
+
+
+
+      우리는 같은 것을 사랑하고 있었을까?
+
+최근 바이브 코딩을 통해 게임을 제작하고, 그 경험을 담은 영상을 개발자 커뮤니티에 공유했다. 그 과정에서 바이브 코딩에 대한 부정적인 반응도 마주했다.
+
+처음에는 그저 AI에 대한 거부감이라고 생각했으나, 조금 더 생각해 보니 나와 그들이 코딩을 바라보는 관점부터 달랐을 가능성이 있겠다는 생각이 들었다.
+
+수단으로서의 기술, 목적으로서의 기술
+
+나는 꽤 오랜 시간 개발자로 살아왔다. 그런데 AI가 코드 작성을 대신하는 모습을 보면서 그동안의 인생을 부정당한다는 느낌보다는, 오히려 할 수 있는 일이 많아졌다는 즐거움을 느꼈다.
+
+어쩌면 나는 처음부터 코딩을 목적이 아닌 수단으로 사용해 왔던 것인지도 모르겠다.
+
+내가 만들고 싶은 것이 있었고, 그것을 실현하기 위해...
+    </summary>
+  
+
+  </entry>
 
   
   <entry>
@@ -209,50 +257,6 @@ AI 시대의 생계와 인간의 가능성 — 1부
 나는 AI의 피해자이면서 동시에 AI의 수혜자다.
 
 직업을 잃는 것과 좋아하는 일을 잃...
-    </summary>
-  
-
-  </entry>
-
-  
-  <entry>
-    <title>법과 문화의 태극문양 — 두 가지 사회 질서에 관하여</title>
-    <link href="https://is2you2.github.io/posts/law-and-culture/" rel="alternate" type="text/html" title="법과 문화의 태극문양 — 두 가지 사회 질서에 관하여" />
-    <published>2026-12-09T08:29:00+09:00</published>
-  
-    <updated>2026-12-09T08:29:00+09:00</updated>
-  
-    <id>https://is2you2.github.io/posts/law-and-culture/</id>
-    <content src="https://is2you2.github.io/posts/law-and-culture/" />
-    <author>
-      <name>최성수</name>
-    </author>
-
-  
-    
-    <category term="일상" />
-    
-    <category term="중얼중얼" />
-    
-  
-
-  
-    <summary>
-      
-
-
-
-
-
-      법과 문화의 태극문양 — 두 가지 사회 질서에 관하여
-
-법과 문화는 물과 기름처럼 서로 다른 방식으로 사회를 다룬다. 그런데 둘의 관계를 가만히 들여다보면, 완전히 분리된 두 층이라기보다는 서로 맞물려 있는 태극문양에 가깝다는 생각이 든다.
-
-법은 명시적인 규칙을 통해 질서를 형성하고, 문화는 사람들의 반복적인 행동과 암묵적인 합의를 통해 질서를 형성한다. 두 체계는 서로 다른 방식으로 움직이지만, 어느 한쪽도 다른 쪽의 영향을 완전히 벗어날 수는 없다.
-
-법적 권리와 문화적 권위
-
-최근 인터넷에서 오랫동안 사용되어 온 워잭(Wojak)이라는 밈을 둘러싼 권리 논쟁에 관한 이야기를 접했다. 나는 해당 캐릭터의 얼굴을 이미 알고 있었지만, 정작 그것이 워잭이라는 이름을 가지고 있다는 사실은 알지 못했다....
     </summary>
   
 
