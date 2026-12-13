@@ -4,7 +4,7 @@
   <id>https://is2you2.github.io/</id>
   <title>최성수</title>
   <subtitle>오픈소스에 기대어 이것 저것 해봅니다</subtitle>
-  <updated>2026-12-13T23:56:07+09:00</updated>
+  <updated>2026-12-14T00:45:58+09:00</updated>
   <author>
     <name>최성수</name>
     <uri>https://is2you2.github.io/</uri>
@@ -17,6 +17,56 @@
   <icon>/assets/img/favicons/favicon.ico</icon>
   <logo>/assets/img/favicons/favicon-96x96.png</logo>
 
+
+  
+  <entry>
+    <title>어차피 도래할 미래, AI라는 이름으로 도착하다</title>
+    <link href="https://is2you2.github.io/posts/ai-the-future-we-were-building/" rel="alternate" type="text/html" title="어차피 도래할 미래, AI라는 이름으로 도착하다" />
+    <published>2026-12-14T00:42:00+09:00</published>
+  
+    <updated>2026-12-14T00:42:00+09:00</updated>
+  
+    <id>https://is2you2.github.io/posts/ai-the-future-we-were-building/</id>
+    <content src="https://is2you2.github.io/posts/ai-the-future-we-were-building/" />
+    <author>
+      <name>최성수</name>
+    </author>
+
+  
+    
+    <category term="일상" />
+    
+    <category term="중얼중얼" />
+    
+  
+
+  
+    <summary>
+      
+
+
+
+
+
+      어차피 도래할 미래, AI라는 이름으로 도착하다
+
+얼마 전 TUNIC이라는 게임의 개발 과정에 대해 생각해 보았다.
+
+개인 개발로 시작한 게임이지만, 완성된 게임의 모든 구성 요소를 한 사람이 직접 제작한 것은 아니다. 게임 개발자는 필요에 따라 외부의 전문성을 활용하기도 하고, 이미 만들어진 자산을 구매하기도 한다.
+
+그렇다면 구독료를 지불하고 AI의 생산 능력을 활용하는 개인 개발자는 기존의 개인 개발자와 얼마나 다른 것일까?
+
+그런 생각을 하다가 조금 재미있는 가정에 도달했다.
+
+AI가 아닌 그림 생성기
+
+어떤 개발자가 새로운 그림 편집기를 만들었다고 가정해 보자.
+
+처음에는 단순한 브러시였다. 선을 그으면 주변에 작은 선과 입자를 흩뿌려 복잡한 질감을 만들어 주었다. 이후에는 선의 방향에 따라 ...
+    </summary>
+  
+
+  </entry>
 
   
   <entry>
@@ -211,56 +261,6 @@ AI에 관한 여러 갈등을 지켜보다 보면 이것이 큰 그림에서 결
 과정이 비용인 사람과 과정이 상품인 사람
 
 대부분의 생산 활동에서 과정은 결과물을 얻기 ...
-    </summary>
-  
-
-  </entry>
-
-  
-  <entry>
-    <title>Human Slop — AI가 없었더라도 우리는 양산했을 것이다</title>
-    <link href="https://is2you2.github.io/posts/human-slop/" rel="alternate" type="text/html" title="Human Slop — AI가 없었더라도 우리는 양산했을 것이다" />
-    <published>2026-12-13T23:46:00+09:00</published>
-  
-    <updated>2026-12-13T23:46:00+09:00</updated>
-  
-    <id>https://is2you2.github.io/posts/human-slop/</id>
-    <content src="https://is2you2.github.io/posts/human-slop/" />
-    <author>
-      <name>최성수</name>
-    </author>
-
-  
-    
-    <category term="일상" />
-    
-    <category term="중얼중얼" />
-    
-  
-
-  
-    <summary>
-      
-
-
-
-
-
-      Human Slop — AI가 없었더라도 우리는 양산했을 것이다
-
-
-  AI 시대의 생산과 가치, 그리고 기회 (1/3)
-
-
-AI Slop이라는 표현을 접할 때마다 한 가지 의문이 든다. 우리가 정말 질책하고 있는 것은 결과물의 품질일까, 아니면 그것을 생산한 수단일까?
-
-생각해 보면 AI가 등장하기 전에도 우리는 비슷한 결과물을 반복해서 생산하는 사람들에게 불만을 표하곤 했다. 업데이트 주기를 맞추기 위한 옆그레이드, 판에 박힌 비트에 가사와 분위기만 바꾼 음악, 기존 시스템에 새로운 캐릭터와 텍스처를 입힌 게임. 새로운 것을 기대했던 소비자라면 한 번쯤 마주했을 법한 생산물들이다.
-
-그러한 결과물에 Human Slop이라는 이름을 붙여 보면 어떨까?
-
-인간에게는 생산해야 할 이유가 있었다
-
-물론 기...
     </summary>
   
 
