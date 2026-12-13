@@ -4,7 +4,7 @@
   <id>https://is2you2.github.io/</id>
   <title>최성수</title>
   <subtitle>오픈소스에 기대어 이것 저것 해봅니다</subtitle>
-  <updated>2026-12-12T09:49:05+09:00</updated>
+  <updated>2026-12-13T12:25:51+09:00</updated>
   <author>
     <name>최성수</name>
     <uri>https://is2you2.github.io/</uri>
@@ -17,6 +17,104 @@
   <icon>/assets/img/favicons/favicon.ico</icon>
   <logo>/assets/img/favicons/favicon-96x96.png</logo>
 
+
+  
+  <entry>
+    <title>AI는 과정의 가치를 없애는가, 강제성을 없애는가</title>
+    <link href="https://is2you2.github.io/posts/ai-and-the-freedom-of-process/" rel="alternate" type="text/html" title="AI는 과정의 가치를 없애는가, 강제성을 없애는가" />
+    <published>2026-12-13T12:22:00+09:00</published>
+  
+    <updated>2026-12-13T12:22:00+09:00</updated>
+  
+    <id>https://is2you2.github.io/posts/ai-and-the-freedom-of-process/</id>
+    <content src="https://is2you2.github.io/posts/ai-and-the-freedom-of-process/" />
+    <author>
+      <name>최성수</name>
+    </author>
+
+  
+    
+    <category term="일상" />
+    
+    <category term="중얼중얼" />
+    
+  
+
+  
+    <summary>
+      
+
+
+
+
+
+      AI는 과정의 가치를 없애는가, 강제성을 없애는가
+
+
+  생산성에서 교양으로 돌아가는 인간의 행위
+
+
+앞선 글에서는 AI에 대한 저항을 통해 우리 사회가 무엇을 예술로 대우해 왔는지 추측해 보았다.
+
+산업의 관점에서 제작 과정은 원하는 결과물을 얻기 위해 필요한 비용이지만, 예술의 관점에서는 그 과정 자체가 가치의 일부가 될 수 있다는 이야기였다.
+
+그런데 이 관점을 적용할 수 있는 분야가 하나 더 있는 것 같다. 바로 학습이다.
+
+학습은 수단인가, 목적인가
+
+우리는 공부하는 과정에서 새로운 사실을 깨닫는 즐거움이 있다고 이야기한다. 어렵게만 느껴졌던 문제가 풀리거나, 서로 무관해 보였던 개념이 연결되는 순간에는 실제로 상당한 즐거움이 있다.
+
+그런데 모든 사람이 그러한 즐거움을 위해 공부하는 것은 아...
+    </summary>
+  
+
+  </entry>
+
+  
+  <entry>
+    <title>AI에 대한 저항으로 예술의 분포를 읽다</title>
+    <link href="https://is2you2.github.io/posts/ai-and-the-distribution-of-art/" rel="alternate" type="text/html" title="AI에 대한 저항으로 예술의 분포를 읽다" />
+    <published>2026-12-13T12:21:00+09:00</published>
+  
+    <updated>2026-12-13T12:21:00+09:00</updated>
+  
+    <id>https://is2you2.github.io/posts/ai-and-the-distribution-of-art/</id>
+    <content src="https://is2you2.github.io/posts/ai-and-the-distribution-of-art/" />
+    <author>
+      <name>최성수</name>
+    </author>
+
+  
+    
+    <category term="일상" />
+    
+    <category term="중얼중얼" />
+    
+  
+
+  
+    <summary>
+      
+
+
+
+
+
+      AI에 대한 저항으로 예술의 분포를 읽다
+
+
+  우리는 무엇을 예술로 대우해 왔는가
+
+
+AI에 대한 거부감을 이야기하다 보면 흔히 밥그릇을 지키기 위한 행위라는 해석에 도달한다. 자신이 하던 일을 AI가 대신하게 되면 수입이 줄어들 수 있으니, 그 기술에 반대하는 것은 자연스러운 일이라는 것이다.
+
+하지만 모든 저항을 그렇게 해석하기에는 부족한 부분이 있다. 자신의 생계와 무관한 분야에서도 AI에 거부감을 느끼는 사람이 있고, 반대로 자신의 직업이 위협받고 있음에도 AI를 적극적으로 활용하는 사람이 있기 때문이다.
+
+나 역시 개발자로서 AI의 등장에 따른 직업적 위협을 느끼면서도, 동시에 AI가 가져다준 생산성의 수혜를 받고 있다. 그런데 코드를 직접 작성하는 일이 줄어든다고 해서 내 인생이 부정당하는...
+    </summary>
+  
+
+  </entry>
 
   
   <entry>
@@ -159,104 +257,6 @@ AI가 인간의 일을 대신하는 것에 반대한다고 가정해 보자. 그
 웹툰의 이야기 전개가 막히면 글 작가에게 상담을 요청할까? 작품을 해외에 공개할 때는 번역가에게 번역을 의뢰할까? 콘텐츠가 흥해서 미니게임을 만들게 되면 개발자와 협업할까?
 
 아니면 AI에게 이야기를 들려주고, 번역을 부탁하고,...
-    </summary>
-  
-
-  </entry>
-
-  
-  <entry>
-    <title>계단 옆의 비탈길을 철거해야 하는가</title>
-    <link href="https://is2you2.github.io/posts/ramp-beside-the-stairs/" rel="alternate" type="text/html" title="계단 옆의 비탈길을 철거해야 하는가" />
-    <published>2026-12-11T03:08:00+09:00</published>
-  
-    <updated>2026-12-11T03:08:00+09:00</updated>
-  
-    <id>https://is2you2.github.io/posts/ramp-beside-the-stairs/</id>
-    <content src="https://is2you2.github.io/posts/ramp-beside-the-stairs/" />
-    <author>
-      <name>최성수</name>
-    </author>
-
-  
-    
-    <category term="일상" />
-    
-    <category term="중얼중얼" />
-    
-  
-
-  
-    <summary>
-      
-
-
-
-
-
-      계단 옆의 비탈길을 철거해야 하는가
-
-AI 시대의 생계와 인간의 가능성 — 2부
-
-AI를 그림을 그리지 않아도 되게 해주는 도구라고 생각하는 사람이 있다.
-
-그러나 누군가에게 AI는 다시 그림을 그릴 수 있게 해주는 도구일 수도 있다.
-
-그림을 그리고 싶지만 손이 뜻대로 움직이지 않는 사람
-
-가상의 인물을 생각해 보자. 평생 그림을 좋아했던 사람이 파킨슨병으로 인해 손이 떨리고 세밀하게 움직이는 일이 어려워졌다고 가정해 보자.
-
-머릿속에는 여전히 표현하고 싶은 풍경이 있다. 예전처럼 붓을 움직이는 것은 어렵지만, 자신의 생각을 설명하고 결과물을 살펴보고 마음에 들지 않는 부분을 수정할 수는 있다.
-
-그 사람이 AI라는 새로운 도구의 사용법을 익혔다. 떨리는 손으로 20분을 투자해 프롬프트를 작성하고, ...
-    </summary>
-  
-
-  </entry>
-
-  
-  <entry>
-    <title>나는 AI에게 직업을 빼앗겼지만, 인생을 돌려받았다</title>
-    <link href="https://is2you2.github.io/posts/ai-and-my-life/" rel="alternate" type="text/html" title="나는 AI에게 직업을 빼앗겼지만, 인생을 돌려받았다" />
-    <published>2026-12-11T03:07:00+09:00</published>
-  
-    <updated>2026-12-11T03:07:00+09:00</updated>
-  
-    <id>https://is2you2.github.io/posts/ai-and-my-life/</id>
-    <content src="https://is2you2.github.io/posts/ai-and-my-life/" />
-    <author>
-      <name>최성수</name>
-    </author>
-
-  
-    
-    <category term="일상" />
-    
-    <category term="중얼중얼" />
-    
-  
-
-  
-    <summary>
-      
-
-
-
-
-
-      나는 AI에게 직업을 빼앗겼지만, 인생을 돌려받았다
-
-AI 시대의 생계와 인간의 가능성 — 1부
-
-나는 개발자다. 그리고 AI의 등장으로 직업을 잃은 사람이기도 하다.
-
-그런데 희한하게도 나는 AI에게 무언가를 빼앗겼다는 감각만을 가지고 살아가지는 않는다. 여전히 개발을 하고 있고, 그 과정에서 누구보다 적극적으로 AI를 사용하고 있기 때문이다.
-
-직장을 잃은 것은 슬픈 일이다. 앞으로의 생계가 걱정되지 않는 것도 아니다. 그런데 개발을 시작하면 또 다른 감정이 든다. 예전 같았으면 몇 년에 걸쳐 완성했을 일을 이제는 며칠 만에 완성하고는 한다. 시간과 비용 때문에 뒤로 미루었던 아이디어가 하나씩 눈앞에 나타난다.
-
-나는 AI의 피해자이면서 동시에 AI의 수혜자다.
-
-직업을 잃는 것과 좋아하는 일을 잃...
     </summary>
   
 
