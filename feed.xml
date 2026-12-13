@@ -4,7 +4,7 @@
   <id>https://is2you2.github.io/</id>
   <title>최성수</title>
   <subtitle>오픈소스에 기대어 이것 저것 해봅니다</subtitle>
-  <updated>2026-12-14T00:45:58+09:00</updated>
+  <updated>2026-12-14T00:51:27+09:00</updated>
   <author>
     <name>최성수</name>
     <uri>https://is2you2.github.io/</uri>
@@ -24,7 +24,7 @@
     <link href="https://is2you2.github.io/posts/ai-the-future-we-were-building/" rel="alternate" type="text/html" title="어차피 도래할 미래, AI라는 이름으로 도착하다" />
     <published>2026-12-14T00:42:00+09:00</published>
   
-    <updated>2026-12-14T00:42:00+09:00</updated>
+    <updated>2026-12-14T00:51:23+09:00</updated>
   
     <id>https://is2you2.github.io/posts/ai-the-future-we-were-building/</id>
     <content src="https://is2you2.github.io/posts/ai-the-future-we-were-building/" />
@@ -50,7 +50,7 @@
 
       어차피 도래할 미래, AI라는 이름으로 도착하다
 
-얼마 전 TUNIC이라는 게임의 개발 과정에 대해 생각해 보았다.
+TUNIC이라는 게임의 개발 과정에 대해 생각해 보았다.
 
 개인 개발로 시작한 게임이지만, 완성된 게임의 모든 구성 요소를 한 사람이 직접 제작한 것은 아니다. 게임 개발자는 필요에 따라 외부의 전문성을 활용하기도 하고, 이미 만들어진 자산을 구매하기도 한다.
 
@@ -62,7 +62,7 @@ AI가 아닌 그림 생성기
 
 어떤 개발자가 새로운 그림 편집기를 만들었다고 가정해 보자.
 
-처음에는 단순한 브러시였다. 선을 그으면 주변에 작은 선과 입자를 흩뿌려 복잡한 질감을 만들어 주었다. 이후에는 선의 방향에 따라 ...
+처음에는 단순한 브러시였다. 선을 그으면 주변에 작은 선과 입자를 흩뿌려 복잡한 질감을 만들어 주었다. 이후에는 선의 방향에 따라 머리카락을...
     </summary>
   
 
