@@ -188,6 +188,7 @@ iceServer,ICE 서버 관리,ICE Server Management
 DisplayName,표시명,Display name
 AppInfo,앱 정보,App Information
 Licenses,라이선스 고지,License Notice
+UserGuide,사용 설명서,User guide
 ResetAll,모든 데이터 초기화,Reset All Data
 LangSet,언어 설정,Language settings
 LangName,한국어,English
@@ -310,6 +311,16 @@ NotificationHistory,알림 기록,Notification history
 NoNotificationHistory,아직 알림 기록이 없습니다,There are no notifications yet
 LocalSource,로컬,Local
 ## ServerSettings
+ServerInit,서버 초기화,Server initialization
+Port,포트,Port
+ListenAddress,접근 대기 주소,Listen address
+UseCustomListen,직접 지정한 주소 사용,Use a custom address
+AdminEmail,관리자 이메일,Administrator email
+ExternalAddress,외부 주소,External address
+OpenCors,CORS 개방,Open CORS
+AutoOpen,시작 시 브라우저 열기,Open browser at startup
+ApplyConfig,설정 적용,Apply settings
+ConfigRestartRequired,설정이 저장되었습니다. 변경사항을 적용하려면 서버를 직접 재시작해야 합니다.,Settings saved. Restart the server manually to apply these changes.
 AdminResetPassword,다음 사용자의 비밀번호 재설정 처리,Processing password reset for the following user
 AdminResetPwApply,사용자에게 비밀번호 재설정 링크를 공유하세요,Share the password reset link with the user.
 AdminKickUser,다음 사용자에 대해 서버에서 퇴출,Remove the following users from the server
