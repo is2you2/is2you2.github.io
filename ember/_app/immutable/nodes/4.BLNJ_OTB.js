@@ -1,4 +1,4 @@
-import{A as e,B as t,F as n,I as r,J as i,K as a,L as o,N as s,P as c,Q as l,V as u,W as d,Y as f,_t as p,at as m,c as h,ct as g,et as _,f as v,it as ee,j as y,k as te,m as b,mt as ne,nt as x,ot as S,p as re,pt as ie,r as ae,rt as C,tt as w,vt as T,w as oe,x as E,xt as se}from"../chunks/BKDQd1AP.js";import{a as ce,o as le}from"../chunks/BGvR5vQE.js";import"../chunks/xihTtKlq.js";import{d as ue,r as de}from"../chunks/BYo652HB.js";import{t as fe}from"../chunks/CxZf-bWQ.js";var D=Object.assign({"./audio.en.md":`# Audio viewer
+import{A as e,B as t,F as n,I as r,J as i,K as a,L as o,N as s,P as c,Q as l,V as u,W as d,Y as f,_t as p,at as m,c as h,ct as g,et as _,f as v,it as ee,j as y,k as te,m as b,mt as ne,nt as x,ot as S,p as re,pt as ie,r as ae,rt as C,tt as w,vt as T,w as oe,x as E,xt as se}from"../chunks/BKDQd1AP.js";import{a as ce,o as le}from"../chunks/D4jR5WoV.js";import"../chunks/xihTtKlq.js";import{d as ue,r as de}from"../chunks/Dqd7zYnd.js";import{t as fe}from"../chunks/CxZf-bWQ.js";var D=Object.assign({"./audio.en.md":`# Audio viewer
 
 Play recordings and music to find a passage.
 
