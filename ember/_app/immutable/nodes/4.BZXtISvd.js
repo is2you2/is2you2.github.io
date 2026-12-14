@@ -1,4 +1,4 @@
-import{A as e,B as t,F as n,I as r,J as i,K as a,L as o,N as s,P as c,Q as l,V as u,W as d,Y as f,_t as p,at as m,c as h,ct as g,et as _,f as v,it as ee,j as y,k as te,m as b,mt as ne,nt as x,ot as S,p as re,pt as ie,r as ae,rt as C,tt as w,vt as T,w as oe,x as E,xt as se}from"../chunks/BKDQd1AP.js";import{a as ce,o as le}from"../chunks/D4jR5WoV.js";import"../chunks/xihTtKlq.js";import{d as ue,r as de}from"../chunks/Dqd7zYnd.js";import{t as fe}from"../chunks/CxZf-bWQ.js";var D=Object.assign({"./audio.en.md":`# Audio viewer
+import{A as e,B as t,F as n,I as r,J as i,K as a,L as o,N as s,P as c,Q as l,V as u,W as d,Y as f,_t as p,at as m,c as h,ct as g,et as _,f as ee,it as te,j as v,k as ne,m as y,mt as re,nt as b,ot as ie,p as ae,pt as oe,r as se,rt as x,tt as S,vt as C,w as ce,x as w,xt as le}from"../chunks/BKDQd1AP.js";import{a as ue,o as de}from"../chunks/BZg0YACZ.js";import"../chunks/xihTtKlq.js";import{d as fe,r as pe}from"../chunks/C4voN_3J.js";import{t as me}from"../chunks/CxZf-bWQ.js";var T=`# Audio viewer
 
 Play recordings and music to find a passage.
 
@@ -9,7 +9,7 @@ Start playback and seek to the passage you want. A time button in a post takes y
 ## Reuse audio {#reuse}
 
 Load a sample in [Sound Draft](#sound) to play it as an instrument. To time a cut, add it to an audio track in [Video Editor](#video-editor) and inspect its waveform.
-`,"./audio.ko.md":`# 오디오 뷰어
+`,E=`# 오디오 뷰어
 
 녹음과 음악을 재생해 필요한 구간을 찾습니다.
 
@@ -20,7 +20,7 @@ Load a sample in [Sound Draft](#sound) to play it as an instrument. To time a cu
 ## 작업에 사용하기 {#reuse}
 
 소리를 악기처럼 쓰려면 [소리 초안](#sound)에 샘플로 넣습니다. 영상에 맞춰 자르려면 [영상 편집기](#video-editor)에서 오디오 트랙에 놓고 파형을 확인합니다.
-`,"./avatar.en.md":`# Avatar painting
+`,D=`# Avatar painting
 
 Paint your character in campfire chat.
 
@@ -31,7 +31,7 @@ Right-click :icon[voidDraw]Draw in the expanded campfire menu. Drag outside to o
 ## Apply or reset {#save}
 
 Select :icon[save]Save in the header to apply. The device reuses your painting next time. To start over, reset the texture in settings, check the result and save.
-`,"./avatar.ko.md":`# 캐릭터 그림판
+`,O=`# 캐릭터 그림판
 
 모닥불에서 나를 나타내는 캐릭터 표면에 직접 그립니다.
 
@@ -42,7 +42,7 @@ Select :icon[save]Save in the header to apply. The device reuses your painting n
 ## 적용과 초기화 {#save}
 
 헤더의 :icon[save]저장 버튼으로 적용합니다. 다음 접속에도 기기에 저장된 그림을 사용합니다. 처음부터 시작하려면 설정에서 텍스처 초기화를 누르고 결과를 확인한 뒤 저장합니다.
-`,"./calendar.en.md":`# Memo deadlines and calendar
+`,k=`# Memo deadlines and calendar
 
 Use deadlines to organize memos by date. Try setting the event date on a planning memo.
 
@@ -53,7 +53,7 @@ Open the expanded chat menu and choose the :icon[timer]deadline control. Select 
 ## Find a memo by date {#find}
 
 Open the :icon[calendar]calendar from [Pins](#pins-calendar), move to the date and select the memo. On mobile, vertical swipes also work in horizontal navigation mode. Go back to return to the selected work area.
-`,"./calendar.ko.md":`# 메모 기한과 달력
+`,A=`# 메모 기한과 달력
 
 마감일이 있는 일을 메모 단위로 정리합니다. 예를 들어 모임 준비 메모에 행사 날짜를 지정하세요.
 
@@ -64,7 +64,7 @@ Open the :icon[calendar]calendar from [Pins](#pins-calendar), move to the date a
 ## 날짜로 메모 열기 {#find}
 
 [핀 화면](#pins-calendar)에서 :icon[calendar]달력을 열고 날짜를 넘겨 해당 메모를 선택합니다. 좌우 전환 방식에서도 모바일에서는 위아래로 쓸어 넘길 수 있습니다. 뒤로 가면 선택했던 작업 화면으로 돌아갑니다.
-`,"./calls.en.md":`# Instant calls
+`,j=`# Instant calls
 
 Continue a memo conversation with voice or video.
 
@@ -75,7 +75,7 @@ Start a :icon[instc]call from chat, choose audio or video and allow the required
 ## Share and leave {#screen}
 
 Switch modes to enable or disable video. Where screen sharing is supported, select a window and stop sharing after your explanation. Use the hang-up button to leave.
-`,"./calls.ko.md":`# 즉석 통화
+`,M=`# 즉석 통화
 
 대화하던 메모에서 음성이나 영상으로 설명을 이어갑니다.
 
@@ -86,7 +86,7 @@ Switch modes to enable or disable video. Where screen sharing is supported, sele
 ## 화면 공유와 종료 {#screen}
 
 통화 중 모드 전환 버튼으로 영상을 켜거나 끕니다. 화면 공유를 지원하는 환경에서는 공유할 창을 고르고 설명이 끝나면 공유를 중지합니다. 전화 끊기 버튼으로 통화를 마칩니다.
-`,"./campfire.en.md":`# Campfire chat
+`,N=`# Campfire chat
 
 Gather in a temporary room. When the host ends it, participants disconnect.
 
@@ -97,7 +97,7 @@ Connect to a server and open the :icon[bonfire]campfire menu. Share the [QR code
 ## Character and games {#tools}
 
 Right-click :icon[voidDraw]Draw in the expanded menu to [paint your avatar](#avatar). Right-click :icon[game]Turn Maker to use a copied game address or select a game file. Download files you want to keep before leaving.
-`,"./campfire.ko.md":`# 모닥불 채팅
+`,P=`# 모닥불 채팅
 
 잠시 모여 대화할 때 여는 임시 방입니다. 방장이 종료하면 참여자 연결도 끝납니다.
 
@@ -108,7 +108,7 @@ Right-click :icon[voidDraw]Draw in the expanded menu to [paint your avatar](#ava
 ## 캐릭터와 게임 {#tools}
 
 확장 메뉴에서 :icon[voidDraw]그림판을 우클릭해 [캐릭터에 그립니다](#avatar). :icon[game]턴 메이커를 우클릭하면 복사해 둔 게임 주소나 선택한 파일로 함께 게임을 시작할 수 있습니다. 남길 첨부파일은 종료 전에 내려받으세요.
-`,"./channels.en.md":`# Create a memo and invite people
+`,he=`# Create a memo and invite people
 
 A memo keeps messages and files about one topic in chronological order. You might start with a packing list and later invite friends to plan the trip. A memo saved on a server can serve as a **chat channel**. Some invitation screens call this shared memo a channel.
 
@@ -134,7 +134,7 @@ For a local memo, copy it to a server first. Invite people from the server copy 
 ## Make a quick memo {#quick}
 
 Right-click :icon[add] to open a new local memo immediately. Quick memos are included in list cleanup. Check for anything you need to keep before cleaning up.
-`,"./channels.ko.md":`# 메모 만들기와 초대
+`,ge=`# 메모 만들기와 초대
 
 메모는 한 주제에 관한 글과 파일을 시간순으로 모으는 공간입니다. 혼자 여행 준비물을 적다가 친구와 일정을 함께 정하고 싶다면 서버에 저장한 메모에 친구를 초대하세요. 같은 메모에서 메시지와 파일을 주고받으며 **대화 채널처럼** 사용할 수 있습니다. 초대 화면에서 ‘채널’이라고 표시되는 곳도 함께 쓰는 메모를 가리킵니다.
 
@@ -160,7 +160,7 @@ Right-click :icon[add] to open a new local memo immediately. Quick memos are inc
 ## 빠른 메모 만들기 {#quick}
 
 목록의 :icon[add] 버튼을 우클릭하면 설정 화면을 건너뛰고 이 기기에 새 메모를 엽니다. 빠른 메모는 목록 정리 대상에 포함되므로 정리 전에 보관할 내용을 확인하세요.
-`,"./chat.en.md":`# Messages and attachments
+`,F=`# Messages and attachments
 
 [Invite people to a memo](#channels/invite) to exchange messages and files. You can also attach a short note to an individual message.
 
@@ -190,7 +190,7 @@ Expand the menu beside the input. Click :icon[attachments]Attach for a file pick
 ## Find links and files {#links}
 
 Right-click a web address to open it in the viewer. Use the :icon[fileviewer]file list shortcut to browse from the last file. Include [object focus](#model/focus) to explain a model.
-`,"./chat.ko.md":`# 메시지와 첨부
+`,I=`# 메시지와 첨부
 
 [메모에 사람을 초대](#channels/invite)하면 같은 화면에서 대화와 자료를 주고받습니다. 메시지 한 건에 덧붙이는 짧은 메모도 있습니다.
 
@@ -220,7 +220,7 @@ Right-click a web address to open it in the viewer. Use the :icon[fileviewer]fil
 ## 링크와 파일 찾기 {#links}
 
 일반 웹 주소를 우클릭해 파일 뷰어에서 엽니다. :icon[fileviewer]파일 목록 버튼에 표시된 단축키로 메모의 마지막 파일부터 살펴봅니다. 모델을 설명하려면 [개체 포커스](#model/focus)를 메시지에 넣습니다.
-`,"./draw.en.md":`# Drawing canvas
+`,L=`# Drawing canvas
 
 Mark up a photo or make pixel art.
 
@@ -237,7 +237,7 @@ Enable pixel art with 12 px cells. A step of 1 moves by 12 px and 0.5 moves by 6
 ## Crop and save {#save}
 
 Choose :icon[crop]Crop, adjust the area and apply it. Then select :icon[save]Save. [Shared drawing](#sharing) also shares grid settings.
-`,"./draw.ko.md":`# 간이 그림판
+`,_e=`# 간이 그림판
 
 사진에 표시를 남기거나 작은 픽셀 그림을 만듭니다.
 
@@ -254,7 +254,7 @@ Choose :icon[crop]Crop, adjust the area and apply it. Then select :icon[save]Sav
 ## 자르기와 저장 {#save}
 
 :icon[crop]자르기를 열고 원하는 범위를 지정해 적용합니다. 자르기가 끝나면 :icon[save]저장을 누르세요. [공유 그림판](#sharing)에서는 격자 설정도 전달됩니다.
-`,"./feeds.en.md":`# Feeds
+`,R=`# Feeds
 
 Share updates or files and find posts that drew reactions over a period.
 
@@ -269,7 +269,7 @@ Enter days in Recent. Switch to reactions and choose the total or one emoji. Try
 ## Reactions and replies {#comments}
 
 Select an emoji to reveal its label briefly. Jump from the featured comment to its thread and reply with text or files. Check [link access](#qr/access) before sharing.
-`,"./feeds.ko.md":`# 피드
+`,z=`# 피드
 
 짧은 소식이나 파일을 올리고 기간 안에 어떤 글에 반응이 많았는지 살펴봅니다.
 
@@ -284,7 +284,7 @@ Select an emoji to reveal its label briefly. Jump from the featured comment to i
 ## 반응과 답글 {#comments}
 
 이모지를 누르면 이름이 잠시 표시됩니다. 주요 댓글을 눌러 대화 위치로 이동하고 답글을 선택해 파일이나 내용을 추가합니다. 글을 직접 공유할 때는 [링크 열람](#qr/access)도 고려하세요.
-`,"./files.en.md":`# Choose a viewer or editor
+`,ve=`# Choose a viewer or editor
 
 Select an attachment to start there. To compare files, toggle the :icon[fileviewer]file list button in a memo or post and select files in succession. Closing the viewer resets append mode.
 
@@ -301,7 +301,7 @@ Select an attachment to start there. To compare files, toggle the :icon[fileview
 Use Previous and Next to switch files. Use the header to locate the source or :icon[download]download the original. If you started from an attachment menu, check the saved result in the composer before sending.
 
 Use the :icon[play]playback button to play or pause audio and video. Enable autoplay to continue to the next file.
-`,"./files.ko.md":`# 파일 뷰어와 편집기 선택
+`,ye=`# 파일 뷰어와 편집기 선택
 
 첨부파일을 누르면 선택한 파일부터 열립니다. 여러 자료를 비교할 때는 메모나 게시물에서 :icon[fileviewer]파일 목록 버튼을 켜고 다른 자료를 차례로 누르세요. 뷰어를 닫으면 이어서 추가 모드가 해제됩니다.
 
@@ -318,7 +318,7 @@ Use the :icon[play]playback button to play or pause audio and video. Enable auto
 이전·다음 버튼으로 파일을 넘깁니다. 상단에서 원래 위치 찾기를 누르면 해당 메시지나 게시물로 돌아갑니다. 원본이 필요하면 :icon[download]다운로드를 누르세요. 첨부 메뉴에서 편집을 시작했다면 저장 후 입력칸에서 결과를 확인하고 전송합니다.
 
 오디오와 영상은 :icon[play]재생 버튼으로 재생하거나 일시 정지합니다. 다음 파일까지 이어서 보려면 자동 재생을 켜세요.
-`,"./images.en.md":`# Image viewer
+`,be=`# Image viewer
 
 View photos, animated GIFs and SVG. Stay in viewing mode to watch GIF motion.
 
@@ -329,7 +329,7 @@ Zoom with the wheel or two fingers. Middle-click to fit the image.
 ## Annotate {#edit}
 
 Choose :icon[edit]Edit to [draw on a photo](#draw) or [edit SVG paths](#vector). To trim animation, import the GIF into a [video project](#video-editor).
-`,"./images.ko.md":`# 이미지 뷰어
+`,xe=`# 이미지 뷰어
 
 사진과 움직이는 GIF, SVG를 확인합니다. GIF의 움직임을 보려면 열람 상태에서 확인하세요.
 
@@ -340,7 +340,7 @@ Choose :icon[edit]Edit to [draw on a photo](#draw) or [edit SVG paths](#vector).
 ## 주석 넣기 {#edit}
 
 :icon[edit]편집을 눌러 사진에 [선을 그리거나](#draw) SVG의 [경로를 수정](#vector)합니다. 움직임을 잘라낼 때는 GIF를 [영상 프로젝트](#video-editor)에 넣습니다.
-`,"./intro.en.md":`# Ember documentation
+`,Se=`# Ember documentation
 
 Ember is a place to talk, share files, and keep working together. You can gather with people nearby for a short session or connect to a server you run for a lasting space. When you are away from your computer, you can capture an idea or do a small task on your phone.
 
@@ -374,7 +374,7 @@ Choose a topic from the guide list below or the left navigation. The right colum
 The guide list includes memos, feeds, editors, server settings, and more. Use the language button at the top to switch between Korean and English.
 
 On PC, press the key shown on a button to use it. See [common controls](#shortcuts) for numbered lists, key combinations and mobile gestures.
-`,"./intro.ko.md":`# Ember 문서
+`,B=`# Ember 문서
 
 Ember는 사람들과 공간을 만들고, 대화하고, 파일과 작업을 함께 이어갈 수 있는 앱입니다. 가까운 사람들과 잠시 모일 수도 있고, 직접 연 서버에 연결해 더 오래 함께할 수도 있습니다. 컴퓨터 앞에 있지 않을 때에도 모바일에서 생각을 기록하거나 간단한 작업을 이어갈 수 있습니다.
 
@@ -408,7 +408,7 @@ Ember는 사람들과 공간을 만들고, 대화하고, 파일과 작업을 함
 문서 목록에는 메모, 피드, 편집기, 서버 설정 등 기능별 안내가 있습니다. 문서 상단의 언어 버튼으로 한국어와 영어를 바꿀 수 있습니다.
 
 PC에서는 버튼에 표시된 키를 누르면 해당 기능을 실행할 수 있습니다. 목록의 숫자와 조합 키, 모바일 손가락 개수에 따른 동작은 [공통 조작법](#shortcuts)을 참고하세요.
-`,"./language.en.md":`# Custom language packs
+`,V=`# Custom language packs
 
 Change interface labels and messages. The guide uses separate language files.
 
@@ -425,7 +425,7 @@ Close the editor to save a draft. Click its card to download translate.csv. Keep
 ## Select and restore {#restore}
 
 Cycle Language in Settings to the new column. Right-click to reverse. Restore defaults to remove the applied pack. Right-click the saved draft to delete the draft.
-`,"./language.ko.md":`# 사용자 지정 언어팩
+`,H=`# 사용자 지정 언어팩
 
 앱의 버튼과 안내 문구를 바꿉니다. 설명서 본문은 별도 언어 파일을 사용합니다.
 
@@ -442,7 +442,7 @@ Cycle Language in Settings to the new column. Right-click to reverse. Restore de
 ## 선택과 복원 {#restore}
 
 설정의 언어 설정을 클릭해 새 언어를 찾습니다. 우클릭은 역순입니다. 기본팩 복원은 적용을 해제하고 저장된 초안 카드 우클릭은 초안을 삭제합니다.
-`,"./model.en.md":`# Model Editor
+`,Ce=`# Model Editor
 
 Plan measured layouts such as rooms and furniture. Enable editing after opening a project.
 
@@ -461,7 +461,7 @@ Add a texture under Color. Set brush size and color and enable painting. Paint i
 ## Focus and save {#focus}
 
 Save from the header and retain the \`.modeldraft.zip\`. In chat or a post open an attached project, select an object and insert its focus reference into the draft. Readers can press the button to center the view on it.
-`,"./model.ko.md":`# 모델 편집기
+`,we=`# 모델 편집기
 
 방과 가구처럼 치수가 필요한 배치를 만듭니다. 프로젝트를 열었다면 편집 모드를 켜세요.
 
@@ -480,7 +480,7 @@ Save from the header and retain the \`.modeldraft.zip\`. In chat or a post open 
 ## 개체 안내와 저장 {#focus}
 
 헤더에서 프로젝트를 저장하고 \`.modeldraft.zip\`을 보관합니다. 채팅이나 게시물에서 이미 첨부한 모델을 열어 개체를 선택하고 개체 보기 정보를 작성 중인 내용에 넣습니다. 읽는 사람이 버튼을 누르면 해당 개체로 시점이 이동합니다.
-`,"./modules.en.md":`# Modules
+`,Te='# 엠버 모듈 API 레퍼런스 — 리모트 플레이 v1\n\n리모트 플레이를 사용하면 한 사람이 엠버의 모듈 탭에서 프로그램을 실행하고, 다른 사람들은 초대 링크로 화면을 보며 조작에 참여할 수 있습니다. 이 문서는 로컬 조작 설정부터 방 생성, 화면·소리 전송, 입력과 채팅까지 설명합니다. 엠버 소스 코드가 없어도 예제를 실행할 수 있습니다.\n\n## AI와 함께 개발하기 {#instructions-for-a-coding-assistant}\n\n위에서 영문 문서를 내려받아 AI에 첨부하고, **참여자가 무엇을 보고 어떤 조작을 할 수 있어야 하는지** 알려 주세요. 기존 프로그램을 확장한다면 혼자 사용하는 기능도 그대로 유지해 달라고 요청하세요. 실행할 파일, 폴더 구조, 배포 방법, 두 기기로 확인하는 절차까지 함께 요청하면 좋습니다.\n\n만들려는 기능에 따라 필요한 연동 범위가 달라집니다.\n\n- **웹 페이지 열기**는 엠버 안에서 열 수 있는 주소만 있으면 됩니다. SDK를 설치할 필요가 없습니다.\n- **키보드와 게임패드 설정**은 SDK로 엠버에 한 번 연결하고 `describe`를 호출하면 됩니다. 오프라인에서도 사용할 수 있습니다.\n- **여럿이 함께 플레이**할 때는 모듈을 실행한 기기가 호스트가 됩니다. 호스트가 게임 상태를 관리하고 캔버스에 화면을 그리며 참여자의 입력을 처리합니다. 엠버는 모듈과의 통신, 임시 방, 초대 주소, 익명 연결 중계, 참여자용 수신 화면을 제공합니다. 모듈에서 WebRTC 연결을 제안하고 영상과 소리를 전송해야 합니다. 참여자는 초대 주소를 열면 되며 게임 웹사이트를 따로 불러오지 않습니다.\n\nAI가 코드를 작성할 때는 아래 SDK 메서드와 메시지 형식을 그대로 사용하게 하세요. 엠버 계정 정보나 게임 사이트의 별도 WebSocket 주소를 요구할 필요가 없습니다. 이 API로 엠버의 파일, 계정, 데이터베이스를 임의로 조회할 수는 없습니다.\n\nAI에 문서만 전달했다면 위의 SDK 다운로드 버튼으로 `remote-play-sdk.js`를 받아 프로젝트에 넣으세요. AI가 SDK를 직접 가져오지 못할 때는 실제 파일을 넣을 위치를 안내받으세요.\n\n## 설치와 실행 {#installation-and-launch}\n\n`index.html`과 같은 폴더에 `remote-play-sdk.js`를 넣고 자바스크립트 모듈로 불러옵니다. 엠버 서버에 포함된 클라이언트에서는 보통 `/pwa/remote-play-sdk.js`에서 받을 수도 있습니다. 배포할 때는 SDK를 프로젝트에 포함하세요. HTTPS 또는 로컬 주소에서 실행하고, 엠버가 페이지를 iframe으로 열 수 있도록 설정하세요. 하위 경로에 배포할 때 이미지와 스크립트의 상대 경로도 확인하세요.\n\n1. 엠버를 엽니다. 멀티플레이라면 리모트 플레이 v1을 지원하는 서버에 연결한 뒤 모듈 탭을 선택합니다.\n2. 배포한 프로그램의 주소를 입력합니다. 아래 코드에서 예시 주소를 실제 주소로 교체하면 모듈을 바로 여는 링크도 만들 수 있습니다. `server`는 선택 사항입니다.\n3. 모듈에서 방을 만들고 반환된 초대 주소를 다른 기기로 보냅니다. 모듈을 여는 호스트용 주소와 참여자 초대 주소는 서로 다릅니다.\n\n<!-- example:installation-and-launch -->\n\n## SDK 메서드 {#sdk-methods}\n\n`import { connectEmberModule } from "./remote-play-sdk.js"`로 함수를 가져옵니다. 모듈 페이지를 불러올 때 `await connectEmberModule()`을 한 번 호출합니다. 기본 대기 시간은 8초이며 밀리초 단위로 인수를 지정할 수 있습니다. 연결되면 부모 페이지와 통신하는 전용 MessagePort가 열립니다. 일반 브라우저 탭에서 단독으로 실행한 경우에는 로컬 기능을 제공하거나 엠버에서 여는 방법을 안내하세요.\n\n| 호출 | 기능과 반환값 |\n| --- | --- |\n| `api.onEvent(handler)` | 이벤트 수신 함수를 등록하고 등록 해제 함수를 반환합니다. `describe`와 `open`보다 먼저 등록하세요. |\n| `api.request("describe", {descriptor})` | 로컬 조작 정보를 등록하고 저장된 입력 설정을 전달합니다. 결과는 `{features:{inputSettings:true}}`입니다. |\n| `api.request("open", {roomId, descriptor})` | 임시 방을 만들고 아래의 호스트 연결 정보를 반환합니다. 기존 방이 교체되므로 호출이 끝난 후 다음 요청을 진행하세요. |\n| `api.request("configuration")` | `{iceServers}`를 반환합니다. 빈 배열도 유효한 설정입니다. |\n| `api.send(peerId, data)` | JSON으로 표현할 수 있는 데이터를 전달합니다. 연결을 폐기했으면 false를 반환합니다. true는 엠버에 전송을 요청했다는 뜻이며 상대방의 수신 여부는 별도로 확인합니다. 호스트는 `"*"`로 전체 참여자에게 보낼 수 있습니다. |\n| `api.request("send", {to, data})` | 중계 연결에서 송신 요청을 받아들였는지 불리언으로 반환합니다. |\n| `api.chat.open()` | 채팅이 활성화되어 있으면 입력창을 엽니다. |\n| `api.chat.publish(message)` | 호스트 화면에 메시지 하나를 표시합니다. 참여자에게는 별도로 전달합니다. |\n| `api.request("view:enter-fullscreen")` | 사용자 조작에 따라 전체 화면으로 진입합니다. |\n| `api.request("view:fullscreen")` | 전체 화면을 켜거나 끕니다. |\n| `api.request("view:require-isolation")` | 공유 메모리를 사용할 수 있도록 엠버 페이지를 다시 불러옵니다. 먼저 작업을 저장하세요. |\n| `api.request("close")` | 방에서 나옵니다. 모듈 연결과 오프라인 조작 설정은 유지됩니다. |\n| `api.dispose()` | 통신 포트를 닫고 이벤트 수신을 해제하며 대기 중인 요청을 종료합니다. 페이지를 완전히 벗어날 때 호출하세요. |\n\n오류가 발생하거나 대기 시간이 지나면 요청이 실패합니다. `open`은 20초, 나머지 요청은 12초가 기본 제한입니다. 오류를 사용자에게 표시하고 다시 시도할 수 있도록 하세요. 대기 시간이 지나도 부모 페이지의 작업은 계속될 수 있으므로 방 생성에 실패하면 `close`를 호출한 후 재시도하세요.\n\n## 모듈 정보와 방 생성 결과 {#descriptor-and-room-result}\n\n`RemoteDescriptor`는 모듈이 사용할 조작과 표시 방법을 선언합니다. `id`는 저장된 키 설정을 찾는 기준이므로 비어 있지 않은 고정 문자열을 사용합니다. `controls`에는 최대 32개까지 등록할 수 있습니다. `HostRoom`은 방 생성에 성공했을 때 반환되는 정보입니다.\n\n<!-- example:descriptor-and-room-result -->\n\n방을 만들 때마다 소문자 16진수 12자리로 구성된 임의의 `roomId`를 새로 생성하세요. 서버의 호스트 번호는 1입니다. 초대 링크 또는 QR코드는 `room.joinUrls[0]` 값을 그대로 사용하세요. 외부에 알려야 할 주소는 실제 연결에 사용한 `context.serverOrigin`과 다를 수 있습니다. 모듈 정보는 참여자에게도 전송되므로 인증 정보를 모듈 정보나 초대 주소에 넣지 마세요.\n\n## 실행 가능한 예제 {#runnable-example}\n\n아래 내용을 `index.html`로 저장하고 같은 폴더에 `remote-play-sdk.js`를 둡니다. 이 예제는 영상만 전송하며, 모든 참여자가 같은 화면을 봅니다.\n\n1. 엠버에서 이 페이지를 모듈로 열고 **Invite**를 누릅니다.\n2. 표시된 주소를 복사해 다른 기기에서 열고 게임에 입장합니다.\n3. 호스트가 캔버스를 누르거나 참여자가 **A**를 누르면 모두의 화면 색이 바뀝니다.\n4. **Close room**을 누르면 방이 닫힙니다.\n\n채팅과 호스트 키 설정을 추가하려면 아래의 조작 및 채팅 항목을 참고하세요. 코드는 영문 원본과 동일합니다.\n\n<!-- example:runnable-example -->\n\n## 이벤트 목록 {#event-reference}\n\nSDK 이벤트 수신 함수에서 `event.type`을 확인합니다. 서버가 보내는 이벤트 종류와 그 안에 담긴 프로그램의 메시지 종류를 구분하세요.\n\n| 이벤트 | 전달되는 값과 처리 방법 |\n| --- | --- |\n| `rp:joined` | 서버가 연결을 등록했습니다. 전체 연결 정보는 `open`의 반환값에서 확인합니다. |\n| `rp:peer-joined` | `peerId`가 전달됩니다. 참여자 수신 화면에서 별도로 `join`을 보낼 때까지 영상 연결 제안을 기다립니다. |\n| `rp:peer-left` | `peerId`에 해당하는 플레이어 자리, 눌린 키, 연결을 한 번만 정리합니다. |\n| `rp:participant-joined`, `rp:participant-left`, `rp:participant-name` | `peerId, role, playerNumber, name?`을 받습니다. 본인도 포함될 수 있습니다. 프로필 변경 시 이름이 없으면 이전 이름을 지웁니다. |\n| `rp:data` | `from`은 발신자의 연결 ID입니다. 참여자가 보낸 메시지 종류는 `data.type`에서 확인합니다. |\n| `rp:error` | `message`에 `room-exists`, `room-full`, `invalid-descriptor` 등의 오류가 담깁니다. |\n| `rp:closed` | 선택적으로 `reason`을 받습니다. 이미 퇴장을 처리한 경우에도 남은 방 자원을 정리합니다. |\n| `configuration` | `rtcConfiguration`을 받습니다. 각 연결에 설정을 적용하고 상대방에게 전달한 뒤 ICE 연결을 다시 협상합니다. |\n| `input-configuration` | `config`에 `keys, pads, axes, padIndex`가 담깁니다. |\n| `input-settings`, `chat-focus` | `open`은 열림 여부입니다. 둘 중 하나라도 열려 있으면 눌린 로컬 키를 해제하고 새 게임 입력을 차단합니다. |\n| `chat-send` | 호스트가 보낸 `text`와 선택적 `name`을 받습니다. |\n\n## 참여자 연결과 미디어 전송 {#receiver-and-media-protocol}\n\n1. 참여자는 `{type:"join", viewport?:{width,height,pixelRatio}}`를 보냅니다. 바깥쪽 `event.from`으로 참여자를 식별합니다. 방 생성이 끝나기 전에 도착한 요청은 대기열에 넣습니다. 참여자마다 별도 RTCPeerConnection을 만들고 연결 세대 번호인 `generation`을 새로 부여합니다. 게임의 0번 자리는 호스트용으로 남겨 둡니다.\n2. 연결을 제안하기 전에 `{type:"joined", playerId, generation, rtcConfiguration}`을 전송합니다. 수신 화면에는 P 뒤에 `playerId + 1` 값이 표시됩니다. 서버의 `playerNumber`는 1부터 시작하며 게임 내 자리 번호와 별도로 관리됩니다.\n3. `{type:"signal",generation,signal:{type:"offer",sdp}}`로 연결을 제안합니다. 같은 구조의 `signal`에 `{type:"answer",sdp}`를 받아 응답을 처리하고 `{type:"ice",candidate}`로 ICE 후보를 교환합니다. 참여자 메시지에는 `to:0`도 포함됩니다. 이전 세대의 신호는 무시하고 원격 연결 정보가 등록되기 전에 받은 ICE 후보는 대기시킵니다. 협상은 순서대로 처리하고 응답 대기 중 요청된 ICE 재시작은 연결 상태가 안정된 후 진행합니다.\n4. 연결을 제안하기 전에 영상과 필요한 오디오 트랙을 추가합니다. 캔버스는 영상만 담습니다. 소리는 게임의 최종 믹스를 AudioContext의 MediaStreamDestination에 연결하고 여기서 얻은 오디오 트랙을 각 연결에 추가합니다. 기기에서 직접 재생하는 경로도 별도로 유지합니다. 참여자의 카메라나 마이크 권한은 필요하지 않습니다. 준비 완료 신호를 기다리기 전에 대기 화면을 그려야 합니다.\n5. `{ordered:false,maxRetransmits:0}` 설정으로 입력 데이터 채널을 만듭니다. JSON 문자열을 해석하고 등록된 조작인지 확인합니다. 입력 상태는 참여자와 입력 출처별로 구분합니다. 형식은 `{type:"press",button,source}`, `{type:"release",button,source}`, `{type:"releaseAll"}`, `{type:"axis",axis,value,source}`입니다. 축 값은 -1에서 1 사이로 제한하고 연결 종료 시 눌린 상태를 해제합니다. 전달 보장이 필요한 행동은 별도의 응답 확인 절차를 두세요.\n6. 화면 관련 정보는 `{type:"remote-control",control:{type,...}}`로 전달됩니다. `viewer-ready`는 입장 완료, 첫 화면 디코딩, 연결 성공, 입력 채널 열림이 모두 충족되면 도착합니다. 그 외에 `language {language}`, `viewport {width,height,pixelRatio}`, `pointer {x,y}`가 있습니다. 포인터는 화면에 표시된 영상 내부를 기준으로 0에서 1 사이의 좌표를 사용합니다. 호스트는 `{type:"room-closed",reason}` 또는 `{type:"error",message}`로 참여자 연결을 종료할 수 있습니다.\n\n수신 측 ICE 설정은 `{type:"rtc-settings",rtcConfiguration}`으로 갱신합니다. ICE 서버 목록이 비어 있으면 그대로 적용합니다. 영상과 소리는 WebRTC로 전송합니다. 한 사람이 나갈 때는 그 사람의 연결만 닫고, 함께 사용하는 미디어 트랙은 방 전체가 종료될 때 중지합니다.\n\n## 조작과 화면 표시 {#controls-and-display}\n\n게임에서 사용하는 조작 ID만 선언하세요. 버튼은 `up down left right a b x y l1 r1 l2 r2 start select l3 r3`, 축은 `leftX leftY rightX rightY`입니다. 선택 항목인 `binding`으로 참여자가 보내는 버튼 이름을 바꿀 수 있습니다. 예를 들어 `{id:"a",label:"점프",binding:"jump"}`라면 참여자는 `jump`를 보내고 호스트의 로컬 키 설정은 `a`를 사용합니다.\n\n호스트 키 설정을 사용하려면 `inputSettings:true`를 지정합니다. `describe` 호출 전에 이벤트를 구독합니다. 조작 ID별로 `config.keys`에서 KeyboardEvent.code를, `config.pads`에서 게임패드 버튼 번호를, `config.axes`에서 축 번호를 가져옵니다. `padIndex`가 -1이면 모든 게임패드를 허용합니다. 엠버는 모듈 ID별로 설정을 저장하며, 게임이 이를 로컬 동작에 적용합니다. 포커스를 잃거나 탭이 숨겨지거나 설정·채팅이 열리면 로컬 입력을 해제합니다. 원격 참여자의 조작은 유지하고 이미 처리된 키 이벤트는 중복 실행하지 마세요.\n\n- **고정 모드**인 `fixed`는 원본 영상의 비율을 유지해 화면에 맞춥니다. 정수 배율도 선택할 수 있습니다. 고전 게임이나 고정 크기 캔버스에 적합하며 참여자 화면 크기를 받을 필요가 없습니다.\n- **적응형 모드**인 `adaptive`가 기본값입니다. 화면 크기 변경을 반영하고 전송 해상도를 제한하세요. 엠버 수신 화면은 가로 640×360 또는 세로 360×640을 기준으로 합니다. 두 모드 모두 `pixelated`의 기본값은 true입니다. 참여자마다 다른 화면을 동시에 보여주려면 캔버스를 따로 구성합니다.\n- 참여자는 먼저 미리보기와 입력 설정을 확인합니다. 게임 입장 버튼을 누르면 소리가 재생되고 전체 화면을 요청합니다. 우클릭하면 전체 화면 요청을 건너뜁니다. 엠버의 다른 탭으로 이동하면 연결은 유지하면서 수신 소리를 일시 정지하고 입력을 해제합니다.\n\n## 채팅과 사용자 이름 {#chat-and-names}\n\n`descriptor.chat = true`로 설정하면 엠버가 영상 위에 채팅을 표시합니다. `api.chat.open()`으로 입력창을 열 수 있습니다. 호스트가 직접 입력하면 `chat-send` 이벤트가 오고, 참여자가 입력하면 `rp:data` 안에 `{type:"chat",text,name?}`이 담겨 옵니다. 내용과 발송 빈도를 확인하고 연결 정보에서 발신자 자리를 찾습니다. 호스트 화면에는 한 번만 표시하고 참여자들에게도 전달하세요.\n\n<!-- example:chat-and-names -->\n\n내부 요청 이름은 `chat:open`과 `chat:publish`입니다. 후자는 `{message:record}`를 받습니다. 발신자 번호는 0부터 31 사이의 정수, 본문은 1~1000자, 시각은 ISO 형식으로 지정합니다. 이름은 선택적으로 표시하는 값이며 사용자를 식별하는 용도로 사용하지 마세요. 엠버가 입퇴장 알림과 프로필 변경을 처리하므로 같은 안내를 두 번 보내지 마세요. 참여자가 연결된 동안 같은 자리를 유지합니다.\n\n## 서버 선택과 제한 {#server-selection-and-limits}\n\n엠버는 모듈 주소에 명시한 서버, 온라인 상태인 정식 등록 서버, 로컬 실행 서버, 엠버 페이지 자체 주소 순서로 확인합니다. 등록 서버는 목록 순서를 따르며 초안은 제외합니다. `GET /api/remote-play` 요청에 `{"version":1,"signalingPath":"/remote-play"}`가 반환되면 해당 경로로 익명 WebSocket을 엽니다. ICE 설정은 서버 탐색과 별개입니다. 방을 연 후 서버 설정을 바꾸더라도 기존 방이 다른 서버로 이동하지는 않습니다.\n\n초대 링크에는 엠버의 공유 페이지 주소와 설정된 서버 외부 주소가 사용됩니다. 상황에 따라 내부망 주소를 자동으로 찾습니다. 참여자의 기기에서 페이지와 서버에 모두 접근할 수 있어야 합니다. 외부에 배포할 때는 HTTPS를 사용하세요. 휴대폰에서 입력한 로컬 루프백 주소는 그 휴대폰 자체를 가리킵니다.\n\n서버는 최대 128개 방을 관리하고, 각 방에는 호스트를 포함해 최대 16명이 연결할 수 있습니다. JSON 패킷 하나의 최대 크기는 64KiB이며 소켓당 5초에 240개까지 보낼 수 있습니다. 연결 후 10초 안에 방에 참여해야 합니다. 호스트가 떠나면 방이 사라집니다. 재접속한 참여자에게는 새 연결 ID가 부여됩니다. 모든 연결 ID는 임시 값이며 참여자 간 통신은 호스트를 거칩니다.\n\n## 공유 메모리 사용 {#optional-shared-memory}\n\nSharedArrayBuffer를 사용하는 프로그램은 WASM 실행 전에 `crossOriginIsolated`가 활성화되었는지 확인하세요. HTTPS 또는 루프백 주소를 사용합니다. 엠버 최상위 주소에는 `emberIsolation=1`로 격리를 요청할 수 있습니다. 대응하는 모듈의 주소에는 `emberIsolation=required`를 지정합니다. 정적 호스팅에서는 모듈의 서비스 워커가 필요한 헤더를 제공하도록 준비한 다음 `view:require-isolation`을 요청할 수 있습니다. 엠버는 모듈 주소와 선택한 서버를 유지하면서 다시 열립니다. 무한 새로고침이 일어나지 않도록 확인하세요.\n\n모듈 주소에 `emberIsolation=credentialless`를 지정하면 임시 저장 공간을 사용합니다. 저장 내용을 다음 실행까지 유지해야 한다면 이 옵션을 피하세요. 영상만 받는 참여자에게는 공유 메모리가 필요하지 않습니다.\n\n## 검증과 문제 해결 {#verification-and-troubleshooting}\n\n- 방을 열기 전에 오프라인 조작 설정을 확인하세요. 단독 탭에서 실행했을 때도 엠버에서 여는 방법을 알 수 있어야 합니다.\n- 초대 생성, 중도 참여, 여러 명의 동시 참여를 시험하세요. 서버 탐색에 실패하면 엠버를 실행한 브라우저에서 해당 서버의 버전 확인 경로에 접근해 보세요. 모듈을 배포한 사이트의 주소만으로 서버를 추측하지 마세요.\n- 입장은 되지만 영상이 보이지 않는다면 연결 제안과 응답 순서, 세대 번호, ICE 상태, 송신 영상 프레임과 참여자의 첫 디코딩 프레임을 확인하세요. `viewer-ready`를 기다리기 전에 대기 화면을 그리고 입력 채널을 열었는지도 확인합니다.\n- 키를 누른 채로 채팅 열기, 탭 전환, 퇴장, 재접속을 시험합니다. 눌린 상태가 풀리는지, 방을 닫고 다시 열 수 있는지, 입퇴장 안내가 중복되지 않는지 확인합니다.\n- 실제 기기에서 가로·세로 화면을 모두 확인합니다. 소리가 나지 않으면 오디오 송신 트랙, 호스트의 AudioContext, 참여자의 입장 조작을 확인합니다.\n\n엠버를 직접 수정하는 경우 SDK 원본은 `src/lib/services/remote-play-sdk.ts`, 모듈 연결부는 `src/lib/services/remote-play-bridge.ts`, 수신 처리는 `src/lib/services/remote-receiver.ts`, 방 관리는 `server/remote-play.ts`에서 확인할 수 있습니다. `npm run build:remote-play`를 실행하면 SDK를 생성하고 서버를 컴파일한 뒤 클라이언트를 `server/build`에 복사합니다. `server` 폴더에서 `node index.js`로 실행하세요. 패키지 실행 파일은 별도로 다시 빌드해야 합니다. 프로토콜 테스트 명령은 `npm run test:remote-play`입니다.\n',Ee=`# Modules
 
 Keep a web program open alongside your feeds and pins.
 
@@ -491,7 +491,11 @@ Enter an address. The address bar collapses and Ember remembers the page. On des
 ## Remote play and input {#remote-play}
 
 Open a compatible game and use the gear to assign keyboard and gamepad inputs. Reset restores defaults. For shared play check your server connection and create an [invitation](#qr) from the game’s multiplayer menu.
-`,"./modules.ko.md":`# 모듈
+
+## Build a module {#develop}
+
+Open the [API reference](#module-api) to download the guide for your AI assistant and the SDK for your application.
+`,De=`# 모듈
 
 작업 영역에 웹 프로그램을 두고 피드나 핀을 오가면서 사용합니다.
 
@@ -502,7 +506,11 @@ Open a compatible game and use the gear to assign keyboard and gamepad inputs. R
 ## 원격 플레이와 키 설정 {#remote-play}
 
 호환 게임을 열고 톱니에서 키보드·패드 입력을 선택해 원하는 키를 지정합니다. 초기화로 기본 배치를 복구합니다. 함께 플레이하려면 서버 연결을 확인하고 게임의 멀티플레이 메뉴에서 [초대](#qr)를 만듭니다.
-`,"./navigation.en.md":`# Screens and navigation
+
+## 모듈 만들기 {#develop}
+
+[API 레퍼런스](#module-api)에서 AI에 첨부할 연동 문서와 프로그램에 사용할 SDK를 내려받을 수 있습니다.
+`,U=`# Screens and navigation
 
 Ember has menu areas for memos, posts, and settings, alongside work areas such as feeds, pins, modules, and the file viewer. On smaller screens these areas may overlap or split the available space.
 
@@ -527,7 +535,7 @@ Menus and editor panels can collapse or change position to leave room for your w
 ## Direct links {#direct-links}
 
 A shared link can take you directly to a memo, post, feed, or file. What you can open or do afterward depends on the link and the server connection.
-`,"./navigation.ko.md":`# 화면과 탐색
+`,Oe=`# 화면과 탐색
 
 Ember의 화면은 메뉴에서 고르는 메모·게시물·설정 영역과, 피드·핀·모듈·파일 뷰어 같은 작업 영역으로 구성됩니다. 화면이 좁을 때는 두 영역이 겹치거나 분할되므로 먼저 어떤 영역이 열려 있는지 확인하세요.
 
@@ -552,7 +560,7 @@ PC에서는 기본적으로 버튼에 [단축키 힌트](#shortcuts/hints)가 �
 ## 바로 열기 링크 {#direct-links}
 
 공유받은 메모·게시물·피드·파일 링크를 열면 해당 대상을 바로 찾아가는 빠른 진입이 실행됩니다. 대상을 열 수 있는지와 이후 가능한 행동은 링크의 종류 및 서버 연결 상태에 따라 달라집니다.
-`,"./pdf.en.md":`# PDF viewer
+`,W=`# PDF viewer
 
 Read documents with a fixed page layout.
 
@@ -563,7 +571,7 @@ Open the attachment and wait for loading. Use the browser PDF controls to naviga
 ## Take notes {#notes}
 
 Reply to the source message with a page number or summarize it in a [new document](#text). PDF editing is unavailable.
-`,"./pdf.ko.md":`# PDF 뷰어
+`,ke=`# PDF 뷰어
 
 페이지 배치를 유지하며 배포된 문서를 읽습니다.
 
@@ -574,7 +582,7 @@ Reply to the source message with a page number or summarize it in a [new documen
 ## 읽으면서 기록하기 {#notes}
 
 채팅방의 원래 메시지에 답글로 페이지 번호를 남기거나 [새 문서](#text)에 요약합니다. PDF 본문 편집은 제공하지 않습니다.
-`,"./pins-calendar.en.md":`# Memo pins
+`,Ae=`# Memo pins
 
 Pins give frequently used memos a place on a separate board. Both the list and the board open the same memo.
 
@@ -587,7 +595,7 @@ Pins give frequently used memos a place on a separate board. Both the list and t
 ## Quick creation and fitting {#quick-create}
 
 Tap Add for memo setup or hold it to create a local memo quickly. Middle-click the background or touch it with three fingers to fit the board. Find dated memos in the :icon[calendar][calendar](#calendar).
-`,"./pins-calendar.ko.md":`# 메모 핀
+`,G=`# 메모 핀
 
 핀 화면은 자주 쓰는 메모를 따로 배치하는 공간입니다. 같은 메모를 목록과 핀 양쪽에서 열 수 있습니다.
 
@@ -600,7 +608,7 @@ Tap Add for memo setup or hold it to create a local memo quickly. Middle-click t
 ## 빠른 생성과 화면 맞춤 {#quick-create}
 
 추가 버튼을 짧게 눌러 메모 설정을 열거나 길게 눌러 로컬 메모를 빠르게 만듭니다. 핀 위치를 놓쳤다면 배경을 휠 클릭하거나 세 손가락으로 터치합니다. 날짜가 있는 메모는 :icon[calendar][달력](#calendar)에서 찾으세요.
-`,"./posts.en.md":`# Posts
+`,K=`# Posts
 
 Arrange material within an article that readers can follow in order.
 
@@ -619,7 +627,7 @@ Add a playback button for an audio position or choose a [model object](#model/fo
 ## Search and comment {#read}
 
 :icon[search]Search the post for a phrase. Use the :icon[fileviewer]file list shortcut to open the first attachment. Select the featured comment on a server post to locate it. Choose Reply to write directly beneath it.
-`,"./posts.ko.md":`# 게시물
+`,je=`# 게시물
 
 제목과 본문 사이에 자료를 배치해 순서대로 읽을 설명을 만듭니다.
 
@@ -638,7 +646,7 @@ Add a playback button for an audio position or choose a [model object](#model/fo
 ## 검색과 댓글 {#read}
 
 :icon[search]본문 검색으로 원하는 문구를 찾습니다. :icon[fileviewer]파일 목록 버튼의 단축키로 첫 첨부파일을 엽니다. 온라인 글의 주요 댓글을 눌러 원래 위치로 이동한 후 답글을 누르면 그 아래에서 작성할 수 있습니다.
-`,"./qr.en.md":`# QR invitations and direct links
+`,Me=`# QR invitations and direct links
 
 A QR code carries a destination address. Sending the link lets the recipient open the same destination.
 
@@ -661,7 +669,7 @@ Allow camera access in Settings → :icon[QRCode]QRCode scanner and point it at 
 Post and feed links open individual items. Check who receives them because direct viewing may be possible. Complete any server sign-in or memo join request shown. Ask for a new invitation if a temporary room has ended.
 
 In an editable invitation panel, right-click the QR image to restore the default address.
-`,"./qr.ko.md":`# QR 코드 초대와 빠른 진입
+`,Ne=`# QR 코드 초대와 빠른 진입
 
 QR 코드에는 열 대상의 주소가 들어 있습니다. 링크로 보내도 같은 작업을 시작할 수 있습니다.
 
@@ -684,7 +692,7 @@ QR 코드에는 열 대상의 주소가 들어 있습니다. 링크로 보내도
 게시물과 피드 링크는 특정 글을 엽니다. 링크를 받은 사람이 직접 열람할 수 있으므로 전달할 상대를 확인하세요. 서버 접속이나 메모 참여가 필요하면 해당 화면에서 진행합니다. 임시 방이 종료됐으면 새 초대를 요청하세요.
 
 주소를 편집할 수 있는 초대 패널에서는 QR 그림을 우클릭하면 기본 주소로 초기화됩니다.
-`,"./servers-settings.en.md":`# Server connections
+`,q=`# Server connections
 
 Register a server for conversation and collaboration.
 
@@ -695,7 +703,7 @@ In Settings reveal Developer options and open server management. Add the server,
 ## Administration {#self-host}
 
 Open server settings with an online administrator account. Check listen address, port, external address and email. Leave the external address empty for automatic detection. Save, restart the server manually and reconnect at the updated address.
-`,"./servers-settings.ko.md":`# 서버 연결
+`,Pe=`# 서버 연결
 
 다른 사람과 대화하거나 공동 편집할 서버를 등록합니다.
 
@@ -706,7 +714,7 @@ Open server settings with an online administrator account. Check listen address,
 ## 서버 관리 {#self-host}
 
 온라인 관리자 계정에서 서버 설정을 엽니다. 수신 주소와 포트, 외부 주소, 이메일을 확인합니다. 외부 주소를 비워 두면 자동 탐색합니다. 저장 후 서버를 직접 재시작하고 변경한 주소로 다시 연결합니다.
-`,"./settings.en.md":`# Settings and notifications
+`,Fe=`# Settings and notifications
 
 Adjust startup behavior and shortcut hints in Settings.
 
@@ -719,7 +727,7 @@ Toggle startup tools or right-click that setting to open Tools now. Select autom
 ## Review notifications {#history}
 
 Select an item in notification history to open its destination. The badge counts unread items. History holds up to ten entries and clears on restart.
-`,"./settings.ko.md":`# 설정과 알림
+`,Ie=`# 설정과 알림
 
 사용 환경에서 시작 화면과 단축키 힌트를 조정합니다.
 
@@ -732,7 +740,7 @@ PC에서는 설정 목록의 항목 옆에 표시된 [숫자 키](#shortcuts/hin
 ## 놓친 알림 보기 {#history}
 
 알림 설정의 기록에서 최근 항목을 클릭해 원래 대상으로 이동합니다. 읽지 않은 개수는 배지에서 확인합니다. 기록은 최대 10개이며 앱을 다시 시작하면 사라집니다.
-`,"./sharing.en.md":`# Shared editing
+`,Le=`# Shared editing
 
 Edit one file together. Use the [integrated workspace](#workspace) to switch among files.
 
@@ -743,7 +751,7 @@ Connect to a registered server, choose :icon[link]Share in the editor and send t
 ## Work and finish {#finish}
 
 Watch cursors in drawing tools, track ownership in Sound Draft and camera rays in Model Editor. Save before ending. Closing the host viewer ends the room.
-`,"./sharing.ko.md":`# 편집기 공유 작업
+`,J=`# 편집기 공유 작업
 
 한 파일에 함께 그리거나 편집합니다. 여러 파일 사이를 오갈 때는 [통합 작업 공간](#workspace)을 사용합니다.
 
@@ -754,7 +762,7 @@ Watch cursors in drawing tools, track ownership in Sound Draft and camera rays i
 ## 함께 편집하고 끝내기 {#finish}
 
 그림과 벡터는 상대 커서를, 소리 초안은 트랙 점유를 확인합니다. 모델 편집에서는 상대 시점과 포인터가 보입니다. 결과를 저장한 뒤 종료하세요. 호스트가 뷰어를 닫으면 방이 종료됩니다.
-`,"./shortcuts.en.md":`# Keyboard, mouse and touch controls
+`,Y=`# Keyboard, mouse and touch controls
 
 On PC, buttons show shortcut hints in the upper left by default. Find the action you want and press the key shown on its button. Click outside text fields first. Change hints in Settings or right-click the setting to restore the device default.
 
@@ -800,7 +808,7 @@ Use the viewer controls to switch files, :icon[download]download, :icon[edit]edi
 ## Right-click the main menu {#menu}
 
 Right-click :icon[diychat]Memo to open Posts or :icon[settings]Settings to request app installation. **Right-clicking the :icon[bonfire]campfire affects all server connections.** It signs out online or pending connections and attempts to reconnect when offline.
-`,"./shortcuts.ko.md":`# 단축키와 마우스·터치 조작
+`,Re=`# 단축키와 마우스·터치 조작
 
 PC에서는 기본적으로 버튼 왼쪽 위에 단축키 힌트가 표시됩니다. 실행할 기능을 찾고 그 버튼에 표시된 키를 누르세요. 글을 입력하던 중에는 먼저 입력칸 밖을 클릭하세요. 설정에서 힌트 표시를 바꿀 수 있고 해당 설정을 우클릭하면 기기 기본값으로 돌아갑니다.
 
@@ -846,7 +854,7 @@ PC에서는 기본적으로 버튼 왼쪽 위에 단축키 힌트가 표시됩�
 ## 메인 메뉴 우클릭 {#menu}
 
 :icon[diychat]메모 버튼을 우클릭하면 게시물이 열립니다. :icon[settings]설정을 우클릭하면 앱 설치를 시도합니다. **:icon[bonfire]모닥불 우클릭은 서버 연결 전체에 영향을 줍니다.** 온라인 또는 연결 중에는 로그아웃하고 오프라인에서는 다시 연결을 시도합니다.
-`,"./sound.en.md":`# Sound Draft
+`,ze=`# Sound Draft
 
 Layer tracks to try a short tune. Recordings can serve as sound sources.
 
@@ -867,7 +875,7 @@ Select Save. Keep the standalone \`.sounddraft\` or the \`.sounddraft.zip\` with
 ## Track ownership {#share}
 
 In [shared editing](#sharing) select a free track. Switching releases your previous track. Playback positions are independent.
-`,"./sound.ko.md":`# 소리 초안
+`,Be=`# 소리 초안
 
 여러 트랙에 음을 겹쳐 짧은 곡을 시험합니다. 녹음한 소리도 음원으로 쓸 수 있습니다.
 
@@ -888,7 +896,7 @@ In [shared editing](#sharing) select a free track. Switching releases your previ
 ## 트랙 점유 {#share}
 
 [공유 작업](#sharing)에서는 다른 사람이 쓰는 트랙을 피하고 빈 트랙을 선택합니다. 트랙을 옮기면 이전 점유가 풀립니다. 재생 위치는 참여자마다 다릅니다.
-`,"./story.en.md":`# Story Maker
+`,Ve=`# Story Maker
 
 Connect ordered events to recurring elements. Link a character to two scenes to find both from the character.
 
@@ -905,7 +913,7 @@ Move scenes up or down. Disconnect removes a relationship. Review links before d
 ## Find your work {#find}
 
 Search by title or content and select a result. Middle-click to reset the view and save the \`.treemaker\` file from the header. In shared sessions look for highlighted nodes.
-`,"./story.ko.md":`# 설계 나무
+`,X=`# 설계 나무
 
 순서가 있는 사건과 여러 곳에 등장하는 요소를 연결합니다. 예를 들어 두 장면에 같은 인물을 연결하면 인물에서 관련 장면으로 이동할 수 있습니다.
 
@@ -922,7 +930,7 @@ Search by title or content and select a result. Middle-click to reset the view a
 ## 다시 찾기 {#find}
 
 검색에서 제목이나 본문 일부를 입력해 결과를 선택합니다. 가운데 클릭으로 시점을 초기화하고 헤더에서 \`.treemaker\`를 저장합니다. 공유 편집 중에는 상대의 선택 표시로 편집 위치를 확인합니다.
-`,"./style.en.md":`# Custom styles
+`,He=`# Custom styles
 
 Change background, text and accent colors. Download the app.css template first.
 
@@ -937,7 +945,7 @@ Edit values in the light and dark sections of the template. Use 3, 4, 6 or 8 hex
 ## Save and apply {#apply}
 
 Close the editor to end the preview and keep a draft. Click its card to download app.css and drop it on Apply. Right-click Apply to import a copied URL. Applied styles persist after restart. Removing the applied style and right-clicking to delete a draft are separate actions.
-`,"./style.ko.md":`# 사용자 지정 스타일
+`,Ue=`# 사용자 지정 스타일
 
 화면의 배경·글자·강조색을 바꿉니다. 먼저 기본 템플릿 app.css를 내려받으세요.
 
@@ -952,7 +960,7 @@ Close the editor to end the preview and keep a draft. Click its card to download
 ## 저장과 적용 {#apply}
 
 편집기를 닫으면 미리보기가 끝나고 초안이 남습니다. 초안 카드를 클릭해 app.css를 받고 적용 영역에 놓습니다. 우클릭으로 복사한 주소에서도 가져올 수 있습니다. 적용한 파일은 재시작 후에도 사용됩니다. 적용 해제와 초안 카드 우클릭 삭제는 별개입니다.
-`,"./text.en.md":`# Text viewer and editor
+`,We=`# Text viewer and editor
 
 Write notes and read Markdown or source code.
 
@@ -971,7 +979,7 @@ Open **Table of contents** above the Markdown preview and select a heading to ju
 Use :icon[code]source view to inspect Markdown syntax or HTML tags. Enable editing, change the source and save. Use [linked ZIP viewing](#zip/html) for HTML with dependencies.
 
 Select :icon[save]Save in the header when finished.
-`,"./text.ko.md":`# 텍스트 뷰어와 문서 편집기
+`,Ge=`# 텍스트 뷰어와 문서 편집기
 
 텍스트 문서를 작성하거나 마크다운 문서와 소스 코드를 읽습니다.
 
@@ -990,7 +998,7 @@ Select :icon[save]Save in the header when finished.
 마크다운이나 HTML에서는 :icon[code]원문 보기로 기호와 태그를 확인합니다. 편집을 켜 원문을 수정하고 저장합니다. HTML이 다른 파일을 참조하면 [ZIP 연계 열람](#zip/html)을 사용하세요.
 
 편집을 마치면 상단의 :icon[save]저장 버튼을 누르세요.
-`,"./three.en.md":`# 3D viewer
+`,Ke=`# 3D viewer
 
 Open a GLB to inspect its shape and embedded motion.
 
@@ -1001,7 +1009,7 @@ Orbit the model and inspect the mesh list. Toggle Wire to see triangles and Bone
 ## Rendered view and project {#edit}
 
 Edit lets you draw on a snapshot. Open the original [model project](#model) to reposition cubes or voxels.
-`,"./three.ko.md":`# 3D 모델 뷰어
+`,qe=`# 3D 모델 뷰어
 
 GLB를 열어 형상과 포함된 애니메이션을 검사합니다.
 
@@ -1012,7 +1020,7 @@ GLB를 열어 형상과 포함된 애니메이션을 검사합니다.
 ## 결과와 프로젝트 {#edit}
 
 편집을 누르면 현재 시점의 스냅샷에 그림을 그릴 수 있습니다. 큐브나 복셀을 다시 배치하려면 원래의 [모델 프로젝트](#model)를 엽니다.
-`,"./turn.en.md":`# Turn Maker
+`,Je=`# Turn Maker
 
 Run a turn as phases and triggers. Start with a single changing value to check execution order.
 
@@ -1029,7 +1037,7 @@ Define a global number called Round with initial value 0. Use player variables f
 ## Test the turn {#test}
 
 Start the test and step through the triggers. Compare values with the log and supply the requested player action when prompted. Go back from a trigger to its phase and then to the full flow. Save when finished.
-`,"./turn.ko.md":`# 턴 메이커
+`,Ye=`# 턴 메이커
 
 한 턴의 규칙을 단계와 트리거로 나눠 실행합니다. 처음에는 한 가지 값만 바뀌는 예제로 순서를 확인하세요.
 
@@ -1046,7 +1054,7 @@ Start the test and step through the triggers. Compare values with the log and su
 ## 시험 진행 {#test}
 
 테스트를 시작하고 트리거를 하나씩 진행합니다. 값과 로그를 비교하고 입력을 기다리면 해당 플레이어의 행동을 지정합니다. 뒤로 가면 트리거에서 단계로, 다시 돌아가면 전체 흐름으로 이동합니다. 편집을 마치면 저장하세요.
-`,"./vector.en.md":`# Vector editor
+`,Xe=`# Vector editor
 
 Create scalable SVG paths for logos and shapes.
 
@@ -1063,7 +1071,7 @@ Select an object and adjust its points. Check whether you are deleting a point o
 ## Save and collaborate {#save}
 
 Middle-click to fit and select :icon[save]Save. During collaboration work on another path until the other participant releases the selected object.
-`,"./vector.ko.md":`# 벡터 편집기
+`,Ze=`# 벡터 편집기
 
 크기를 바꿔 쓸 로고나 도형을 SVG 경로로 만듭니다.
 
@@ -1080,7 +1088,7 @@ Middle-click to fit and select :icon[save]Save. During collaboration work on ano
 ## 저장과 공동 작업 {#save}
 
 가운데 클릭으로 전체를 보고 :icon[save]저장을 누릅니다. 공동 편집에서는 다른 사람이 선택한 개체를 놓을 때까지 다른 경로에서 작업하세요.
-`,"./video-editor.en.md":`# Video Editor
+`,Qe=`# Video Editor
 
 Cut and sequence shots and layer graphics and sound. For existing projects open the videodraft inside the ZIP and enable editing.
 
@@ -1101,7 +1109,7 @@ Pinch or adjust zoom. Right-click the zoom readout to reset. Trim by dragging th
 ## Annotations and output {#export}
 
 Open :icon[voidDraw]Draw on the chosen frame, annotate and save. A transparent image appears on a new track. Choose a range and crop for GIF export. Header :icon[save]save produces a \`.videodraft.zip\` with media and a Kdenlive project. Extract it for final rendering in an external editor.
-`,"./video-editor.ko.md":`# 영상 편집기
+`,$e=`# 영상 편집기
 
 여러 장면을 잘라 순서대로 놓고 그림과 음향을 겹칩니다. 기존 프로젝트는 ZIP 안의 videodraft를 열고 편집을 켭니다.
 
@@ -1122,7 +1130,7 @@ Open :icon[voidDraw]Draw on the chosen frame, annotate and save. A transparent i
 ## 설명선과 내보내기 {#export}
 
 원하는 프레임에서 :icon[voidDraw]그림판을 열고 표시를 그린 뒤 저장합니다. 투명한 그림이 새 트랙에 놓입니다. GIF는 구간과 자르기 영역을 골라 추출합니다. 헤더 :icon[save]저장은 미디어와 Kdenlive 프로젝트를 포함한 \`.videodraft.zip\`을 만듭니다. 최종 영상 렌더링은 압축을 푼 뒤 외부 편집기에서 진행하세요.
-`,"./video.en.md":`# Video viewer
+`,et=`# Video viewer
 
 Play a video and extract a frame or short animation.
 
@@ -1133,7 +1141,7 @@ Seek to the frame you want and pause. Middle-click to fit. Choose :icon[edit]Edi
 ## Extract a GIF {#gif}
 
 Open the GIF export panel. Watch the time, set start and end, adjust crop and FPS, check the preview and export. Join multiple shots in [Video Editor](#video-editor).
-`,"./video.ko.md":`# 동영상 뷰어
+`,tt=`# 동영상 뷰어
 
 동영상을 재생하고 한 장면이나 짧은 움직임을 꺼냅니다.
 
@@ -1144,7 +1152,7 @@ Open the GIF export panel. Watch the time, set start and end, adjust crop and FP
 ## GIF 만들기 {#gif}
 
 GIF 추출 패널을 엽니다. 현재 시간을 보며 시작과 끝을 정하고 잘라낼 영역과 FPS를 조정합니다. 미리보기에서 구도를 확인한 뒤 추출합니다. 여러 장면을 잇는 경우 [영상 편집기](#video-editor)를 사용하세요.
-`,"./voxel.en.md":`# Voxel editing
+`,nt=`# Voxel editing
 
 Build one object from small cubes.
 
@@ -1155,7 +1163,7 @@ Start a new voxel object to isolate the first cube. In Add, select the top or si
 ## Paint and return {#paint}
 
 Sample a cell with the eyedropper and paint other cells. Finish to move the whole object. Select it in the list to resume voxel editing.
-`,"./voxel.ko.md":`# 복셀 편집
+`,rt=`# 복셀 편집
 
 작은 큐브를 쌓아 하나의 개체를 만듭니다.
 
@@ -1166,7 +1174,7 @@ Sample a cell with the eyedropper and paint other cells. Finish to move the whol
 ## 색 바꾸기와 복귀 {#paint}
 
 스포이드로 한 칸을 찍고 그리기로 다른 칸에 같은 색을 칠합니다. 완료 후 전체 덩어리를 옮깁니다. 수정할 때는 목록에서 그 개체를 선택해 복셀 편집으로 돌아갑니다.
-`,"./workspace.en.md":`# Integrated workspace
+`,it=`# Integrated workspace
 
 Use the :icon[unified-viewer]integrated workspace to move between files and editors within one work session. Open it from an attachment menu in a memo, post, or feed.
 
@@ -1185,7 +1193,7 @@ Someone joining during an edit can receive the current file state. Preparing fil
 ## Finish and send {#finish}
 
 Select Complete to send the files managed by the workspace back to the attachment list in the memo, post, or feed where you opened it. Remove an unwanted file from the list before completing if it should not be sent.
-`,"./workspace.ko.md":`# 통합 작업 공간
+`,at=`# 통합 작업 공간
 
 :icon[unified-viewer]통합 작업 공간은 여러 파일과 편집기를 오가며 하나의 작업 흐름을 이어갈 때 사용합니다. 메모, 게시물, 피드의 첨부 메뉴에서 열 수 있습니다.
 
@@ -1204,7 +1212,7 @@ Select Complete to send the files managed by the workspace back to the attachmen
 ## 완료와 전달 {#finish}
 
 완료를 누르면 작업 공간에서 관리한 파일들을 원래 열었던 메모·게시물·피드의 첨부 목록으로 돌려보냅니다. 목록에서 불필요한 파일을 제거한 뒤 완료하면 그 파일은 전달되지 않습니다.
-`,"./zip.en.md":`# ZIP and linked files
+`,Z=`# ZIP and linked files
 
 Keep related resources together and select an entry inside the bundle.
 
@@ -1215,7 +1223,7 @@ Find the project entry inside the ZIP. Open linked content for \`.sounddraft\` [
 ## Web pages and resources {#html}
 
 Choose linked viewing on the HTML entry to load images and scripts alongside it. Preserve the folder layout for relative paths. A direct link may open a single eligible entry automatically.
-`,"./zip.ko.md":`# ZIP과 연계 열람
+`,ot=`# ZIP과 연계 열람
 
 서로 참조하는 파일을 함께 보관하고 묶음 안에서 실행 대상을 선택합니다.
 
@@ -1226,5 +1234,331 @@ ZIP을 열고 목록에서 같은 이름의 편집 파일을 찾습니다. 연�
 ## 웹 페이지와 리소스 {#html}
 
 HTML과 그림·스크립트가 함께 있다면 HTML에서 연계 열람을 선택합니다. 상대 경로가 유지되도록 원래 폴더 구조를 보관하세요. 빠른 진입에서 실행 대상이 하나면 바로 열릴 수 있습니다.
-`}),pe={start:[`시작하기`,`Get started`],communication:[`소통과 자료`,`Communication`],viewers:[`파일 열람`,`View files`],tools:[`만들기`,`Create`],settings:[`환경`,`Settings`]};function O(e,t,n=``){let r=D[`./${t}.ko.md`],i=D[`./${t}.en.md`],a=e=>e.split(`
-`,1)[0].replace(/^# /,``).trim();return{slug:t,group:e,parent:n,ko:a(r),en:a(i),content:{ko:r,en:i}}}var k=[O(`start`,`intro`),O(`start`,`navigation`),O(`start`,`shortcuts`),O(`start`,`qr`),O(`communication`,`channels`),...[`chat`,`pins-calendar`,`calendar`,`campfire`].map(e=>O(`communication`,e,`channels`)),...[`posts`,`feeds`,`calls`,`modules`].map(e=>O(`communication`,e)),O(`viewers`,`files`),...[`images`,`audio`,`video`,`three`,`pdf`,`zip`,`text`].map(e=>O(`viewers`,e,`files`)),O(`tools`,`draw`),O(`tools`,`avatar`,`draw`),...[`vector`,`story`,`sound`,`video-editor`,`model`].map(e=>O(`tools`,e)),O(`tools`,`voxel`,`model`),O(`tools`,`turn`),O(`tools`,`sharing`),O(`tools`,`workspace`,`sharing`),O(`settings`,`settings`),...[`servers-settings`,`language`,`style`].map(e=>O(`settings`,e,`settings`))],me={"posts-feeds":{default:`posts`,feeds:`feeds`,filters:`feeds`,interactions:`feeds`},"calls-modules":{default:`calls`,modules:`modules`,switch:`modules`,"remote-play":`modules`},"creative-tools":{default:`draw`,vector:`vector`,story:`story`,share:`sharing`},"media-tools":{default:`video-editor`,sound:`sound`},"models-games":{default:`model`,turns:`turn`,voxel:`voxel`}},he=o(`<meta name="description"/>`),ge=o(`<a class="svelte-bhaf2h"> <small class="svelte-bhaf2h"> </small></a>`),_e=o(`<p class="svelte-bhaf2h"> </p>`),ve=o(`<div class="search-results svelte-bhaf2h"></div>`),ye=o(`<button class="svelte-bhaf2h"> </button>`),be=o(`<a> </a>`),xe=o(`<div class="nested svelte-bhaf2h"></div>`),Se=o(`<div class="topic svelte-bhaf2h"><a> </a> <!></div> <!>`,1),Ce=o(`<div class="navigation-group svelte-bhaf2h"> </div> <!>`,1),we=o(`<a class="svelte-bhaf2h"> </a> /`,1),Te=o(`<div class="intro-banner svelte-bhaf2h"><span class="eyebrow svelte-bhaf2h"> </span><div class="banner-content svelte-bhaf2h"><div><h1 class="svelte-bhaf2h"> </h1><p class="svelte-bhaf2h"> </p></div><img alt="" class="svelte-bhaf2h"/></div></div>`),Ee=o(`<a class="svelte-bhaf2h"> <span aria-hidden="true">↗</span></a>`),De=o(`<h2 class="svelte-bhaf2h"> </h2> <div class="guide-cards svelte-bhaf2h"></div>`,1),Oe=o(`<section class="guide-index svelte-bhaf2h"></section>`),ke=o(`<div class="guide-cards svelte-bhaf2h"></div>`),Ae=o(`<a class="svelte-bhaf2h"><small class="svelte-bhaf2h"> </small><strong class="svelte-bhaf2h"> </strong></a>`),je=o(`<a class="next svelte-bhaf2h"><small class="svelte-bhaf2h"> </small><strong class="svelte-bhaf2h"> </strong></a>`),Me=o(`<button> </button>`),Ne=o(`<div class="docs-shell svelte-bhaf2h"><header class="docs-topbar svelte-bhaf2h"><a class="brand svelte-bhaf2h"><img alt="" class="svelte-bhaf2h"/><span>Ember <b class="svelte-bhaf2h"> </b></span></a> <div class="top-actions svelte-bhaf2h"><button class="language-button svelte-bhaf2h" aria-label="Change document language"> </button><a class="app-link svelte-bhaf2h"> <span aria-hidden="true">↗</span></a></div></header> <div class="docs-grid svelte-bhaf2h"><div class="mobile-tools svelte-bhaf2h"><button class="svelte-bhaf2h"> <span aria-hidden="true" class="svelte-bhaf2h">☰</span></button><span> </span></div> <aside><div class="navigation-inner svelte-bhaf2h"><div class="navigation-heading svelte-bhaf2h"> </div> <label class="search-box svelte-bhaf2h"><span aria-hidden="true" class="svelte-bhaf2h">⌕</span><input class="svelte-bhaf2h"/></label> <!></div></aside> <main class="docs-main svelte-bhaf2h"><div class="article-wrap svelte-bhaf2h"><div class="breadcrumbs svelte-bhaf2h"><a class="svelte-bhaf2h"> </a><span aria-hidden="true">/</span><!><strong class="svelte-bhaf2h"> </strong></div> <!> <article class="docs-article markdown-tables svelte-bhaf2h"></article> <!> <!> <nav class="page-neighbors svelte-bhaf2h"><!> <!></nav> <footer class="article-footer svelte-bhaf2h"> </footer></div></main> <aside class="on-this-page svelte-bhaf2h"><div class="on-this-page-inner svelte-bhaf2h"><h2 class="svelte-bhaf2h"> </h2> <!></div></aside></div></div>`);function A(t,o){ne(o,!0);let D=S(``),O=S(!1),A=S(``),j=S(`intro`),M=ee({}),N;ae(()=>{ue(localStorage.getItem(`lang`)||`auto`);let e=async()=>{let[e,t]=location.hash.slice(1).split(`/`),n=me[e],r=n?.[t]??n?.default??e;m(j,k.find(e=>e.slug===r)?.slug??`intro`,!0),d(I).parent&&(M[d(I).parent]=!1),m(O,!1),m(D,``),await a(),m(A,t&&d(V).some(e=>e.id===t)?t:d(V)[0]?.id||``,!0),t&&d(A)===t?document.getElementById(t)?.scrollIntoView():N&&(N.scrollTop=0)};return e(),window.addEventListener(`hashchange`,e),()=>window.removeEventListener(`hashchange`,e)});let P=g(()=>de.value.toLowerCase().startsWith(`ko`)?`ko`:`en`),F=g(()=>d(P)===`ko`?{home:`앱으로 돌아가기`,documentation:`문서`,search:`문서 검색`,contents:`목차`,introduction:`Ember 소개`,start:`시작하기`,communication:`소통과 자료`,tools:`만들기`,settings:`환경`,sections:`이 페이지에서`,unavailable:`일치하는 항목이 없습니다`,expand:`목차 열기`,close:`목차 닫기`,overview:`Ember가 하는 일`,purpose:`만든 이유`,audience:`이런 분께 권합니다`,reading:`문서 읽는 방법`,draft:`Ember 사용 설명서`,welcome:`함께 만들고 나누는 공간`,summary:`Ember의 기능을 하나씩 알아볼 수 있는 안내서입니다.`}:{home:`Back to app`,documentation:`Documentation`,search:`Search docs`,contents:`Contents`,introduction:`Introducing Ember`,start:`Get started`,communication:`Communication and files`,tools:`Create`,settings:`Environment`,sections:`On this page`,unavailable:`No matching sections`,expand:`Open contents`,close:`Close contents`,overview:`What Ember offers`,purpose:`Why it exists`,audience:`Who might enjoy it`,reading:`Using these docs`,draft:`Ember user guide`,welcome:`A place to make and share`,summary:`Explore Ember one feature at a time.`}),I=g(()=>k.find(e=>e.slug===d(j))||k[0]),L=g(()=>d(I)[d(P)]),Pe=g(()=>k.findIndex(e=>e.slug===d(I).slug)),R=g(()=>k[d(Pe)-1]),z=g(()=>k[d(Pe)+1]),B=(e,t=``)=>`${le}/docs/#${e.slug}${t?`/${t}`:``}`,V=g(()=>[...d(I).content[d(P)].matchAll(/^## (.+?) \{#([a-z-]+)\}$/gm)].map(e=>({id:e[2],label:e[1]}))),Fe=k.filter(e=>!e.parent),H=e=>k.filter(t=>t.parent===e),U=g(()=>k.find(e=>e.slug===d(I).parent)),Ie=/:icon\[([\w-]+)\]/g,Le=g(()=>{let e=d(D).trim().toLowerCase();return e?k.flatMap(t=>t.content[d(P)].split(/^## /m).flatMap(n=>{if(!n.replace(Ie,``).toLowerCase().includes(e))return[];let r=n.match(/^(.+?) \{#([a-z-]+)\}/);return[{title:t[d(P)],label:r?.[1]??t[d(P)],href:B(t,r?.[2])}]})):[]}),Re=g(()=>{let e=d(I).content[d(P)].replace(/^## (.+?) \{#([a-z-]+)\}$/gm,(e,t,n)=>`<h2 id="${n}">${t}</h2>`);return fe(e.replace(Ie,(e,t)=>`<span class="button-icon" aria-hidden="true" style="--icon:url('${le}/data/${t}.svg')"></span>&#8288;`))});function ze(e){m(A,e,!0),m(O,!1),document.getElementById(e)?.scrollIntoView({behavior:`smooth`}),history.replaceState(history.state,``,B(d(I),e))}var W=Ne();oe(`bhaf2h`,e=>{var t=he();f(()=>b(t,`content`,d(F).summary)),i(()=>{l.title=`${d(L)??``} · Ember ${d(F).documentation??``}`}),n(e,t)});var G=_(W),K=_(G),Be=_(K),Ve=C(Be),He=C(_(Ve)),Ue=x(He,!0);T(Ve),T(K);var We=C(K,2),q=_(We),Ge=x(q,!0),Ke=C(q),qe=_(Ke);p(),T(Ke),T(We),T(G);var Je=C(G,2),Ye=_(Je),J=_(Ye),Xe=_(J);p(),T(J);var Ze=C(J),Qe=x(Ze,!0);T(Ye);var Y=C(Ye,2);let $e;var et=_(Y),tt=_(et),nt=x(tt,!0),rt=C(tt,2),X=C(_(rt));re(X),T(rt);var it=C(rt,2),at=t=>{var r=ve();e(r,21,()=>d(Le),y,(e,t)=>{var r=ge(),i=_(r,!0),a=C(i),o=x(a,!0);T(r),f(()=>{b(r,`href`,d(t).href),c(i,d(t).label),c(o,d(t).title)}),u(`click`,r,()=>m(O,!1)),n(e,r)},e=>{var t=_e(),r=x(t,!0);f(()=>c(r,d(F).unavailable)),n(e,t)}),T(r),n(t,r)},ot=g(()=>d(D).trim()),st=t=>{var i=r(),a=w(i);e(a,17,()=>Object.entries(pe),y,(t,r)=>{var i=g(()=>se(d(r),2));let a=()=>d(i)[0],o=()=>d(i)[1];var l=Ce(),p=w(l),h=x(p,!0),v=C(p,2);e(v,17,()=>Fe.filter(e=>e.group===a()),y,(t,r)=>{let i=g(()=>H(d(r).slug));var a=Se(),o=w(a),l=_(o);let p;var h=x(l,!0),v=C(l,2),ee=e=>{var t=ye(),i=x(t,!0);f(()=>{b(t,`aria-label`,d(r)[d(P)]),b(t,`aria-expanded`,!M[d(r).slug]),c(i,M[d(r).slug]?`+`:`−`)}),u(`click`,t,()=>M[d(r).slug]=!M[d(r).slug]),n(e,t)};s(v,e=>{d(i).length&&e(ee)}),T(o);var te=C(o,2),ne=t=>{var r=xe();e(r,21,()=>d(i),y,(e,t)=>{var r=be();let i;var a=x(r,!0);f(e=>{i=E(r,1,`navigation-current svelte-bhaf2h`,null,i,{selected:d(I).slug===d(t).slug}),b(r,`href`,e),c(a,d(t)[d(P)])},[()=>B(d(t))]),u(`click`,r,()=>m(O,!1)),n(e,r)}),T(r),n(t,r)};s(te,e=>{d(i).length&&!M[d(r).slug]&&e(ne)}),f(e=>{p=E(l,1,`navigation-current svelte-bhaf2h`,null,p,{selected:d(I).slug===d(r).slug}),b(l,`href`,e),c(h,d(r)[d(P)])},[()=>B(d(r))]),u(`click`,l,()=>m(O,!1)),n(t,a)}),f(()=>c(h,o()[d(P)===`ko`?0:1])),n(t,l)}),n(t,i)};s(it,e=>{d(ot)?e(at):e(st,-1)}),T(et),T(Y);var Z=C(Y,2),ct=_(Z),lt=_(ct),ut=_(lt),dt=x(ut,!0),ft=C(ut,2),pt=e=>{var t=we(),r=w(t),i=x(r,!0);p(),f(e=>{b(r,`href`,e),c(i,d(U)[d(P)])},[()=>B(d(U))]),n(e,t)};s(ft,e=>{d(U)&&e(pt)});var mt=C(ft),ht=x(mt,!0);T(lt);var gt=C(lt,2),_t=e=>{var t=Te(),r=_(t),i=x(r,!0),a=C(r),o=_(a),s=_(o),l=x(s,!0),u=C(s),p=x(u,!0);T(o);var m=C(o);T(a),T(t),f(e=>{c(i,d(F).draft),c(l,d(F).welcome),c(p,d(F).summary),b(m,`src`,e)},[()=>ce(`/icon/app_384.png`)]),n(e,t)};s(gt,e=>{d(I).slug===`intro`&&e(_t)});var vt=C(gt,2);te(vt,()=>d(Re),!0),T(vt);var yt=C(vt,2),bt=t=>{var r=Oe();e(r,21,()=>Object.entries(pe),y,(t,r)=>{var i=g(()=>se(d(r),2));let a=()=>d(i)[0],o=()=>d(i)[1];var s=De(),l=w(s),u=x(l,!0),m=C(l,2);e(m,21,()=>Fe.filter(e=>e.group===a()&&e.slug!==`intro`),y,(e,t)=>{var r=Ee(),i=_(r);p(),T(r),f(e=>{b(r,`href`,e),c(i,`${d(t)[d(P)]??``} `)},[()=>B(d(t))]),n(e,r)}),T(m),f(()=>c(u,o()[d(P)===`ko`?0:1])),n(t,s)}),T(r),f(()=>b(r,`aria-label`,d(F).contents)),n(t,r)};s(yt,e=>{d(I).slug===`intro`&&e(bt)});var xt=C(yt,2),St=t=>{var r=ke();e(r,21,()=>H(d(I).slug),y,(e,t)=>{var r=Ee(),i=_(r);p(),T(r),f(e=>{b(r,`href`,e),c(i,`${d(t)[d(P)]??``} `)},[()=>B(d(t))]),n(e,r)}),T(r),n(t,r)},Ct=g(()=>H(d(I).slug).length);s(xt,e=>{d(Ct)&&e(St)});var Q=C(xt,2),wt=_(Q),Tt=e=>{var t=Ae(),r=_(t),i=x(r),a=C(r),o=x(a,!0);T(t),f(e=>{b(t,`href`,e),c(i,`← ${d(P)===`ko`?`이전`:`Previous`}`),c(o,d(R)[d(P)])},[()=>B(d(R))]),n(e,t)};s(wt,e=>{d(R)&&e(Tt)});var Et=C(wt,2),Dt=e=>{var t=je(),r=_(t),i=x(r),a=C(r),o=x(a,!0);T(t),f(e=>{b(t,`href`,e),c(i,`${d(P)===`ko`?`다음`:`Next`} →`),c(o,d(z)[d(P)])},[()=>B(d(z))]),n(e,t)};s(Et,e=>{d(z)&&e(Dt)}),T(Q);var Ot=C(Q,2),kt=x(Ot);T(ct),T(Z),h(Z,e=>N=e,()=>N);var $=C(Z,2),At=_($),jt=_(At),Mt=x(jt,!0),Nt=C(jt,2);e(Nt,17,()=>d(V),y,(e,t)=>{var r=Me();let i;var a=x(r,!0);f(()=>{i=E(r,1,`svelte-bhaf2h`,null,i,{active:d(A)===d(t).id}),c(a,d(t).label)}),u(`click`,r,()=>ze(d(t).id)),n(e,r)}),T(At),T($),T(Je),T(W),f((e,t,n)=>{b(K,`href`,e),b(Be,`src`,t),c(Ue,d(F).documentation),c(Ge,d(P)===`ko`?`English`:`한국어`),b(Ke,`href`,`${le}/`),c(qe,`${d(F).home??``} `),b(J,`aria-expanded`,d(O)),c(Xe,`${(d(O)?d(F).close:d(F).expand)??``} `),c(Qe,d(L)),$e=E(Y,1,`docs-navigation svelte-bhaf2h`,null,$e,{open:d(O)}),b(Y,`aria-label`,d(F).contents),c(nt,d(F).documentation),b(X,`placeholder`,d(F).search),b(X,`aria-label`,d(F).search),b(ut,`href`,n),c(dt,d(F).documentation),c(ht,d(L)),b(Q,`aria-label`,d(F).contents),c(kt,`Ember · ${d(F).documentation??``}`),b($,`aria-label`,d(F).sections),c(Mt,d(F).sections)},[()=>B(k[0]),()=>ce(`/icon/favicon.png`),()=>B(k[0])]),u(`click`,K,()=>{m(O,!1),m(D,``),N.scrollTop=0,d(j)===`intro`&&m(A,d(V)[0]?.id||``,!0)}),u(`click`,q,()=>ue(d(P)===`ko`?`en`:`ko`)),u(`click`,J,()=>m(O,!d(O))),v(X,()=>d(D),e=>m(D,e)),n(t,W),ie()}t([`click`]);function j(e){A(e,{})}export{j as component};
+`,st=`# Ember Module API Reference — Remote Play v1
+
+Use this file to build a web application that runs in Ember's Module tab. It covers local controls, anonymous multiplayer, invitations, streaming, input and chat. It assumes no access to the Ember repository.
+
+## Instructions for a coding assistant
+
+Ask what the user wants participants to see and control if it is unclear. Explain the result in the user's language. Deliver runnable files, the folder structure, deployment steps, and a two-device test. Preserve existing single-player behavior when integrating an existing project.
+
+- For an ordinary embedded website, provide an embeddable URL. No SDK is required.
+- For configurable offline controls, connect once and call \`describe\`. A server connection is optional.
+- For shared play, the module is the host. It runs the application, maintains the authoritative state, renders a canvas and handles input. Ember provides the parent bridge, temporary room, invitation, anonymous signaling and a built-in guest receiver. The host module must implement WebRTC offers, media and input handling. Guests open Ember's invitation URL and do not load the module website.
+- Use the SDK and exact message shapes below. Do not invent REST endpoints, require Ember account credentials, or connect directly to a game site's WebSocket. The module has no general access to Ember files, accounts or databases.
+- If the user only supplied this Markdown, obtain the matching \`remote-play-sdk.js\` via the SDK download next to this reference in Ember. If you cannot retrieve it, explain where to place that one file. Never substitute a mock SDK for the integration.
+
+## Installation and launch
+
+Copy the JavaScript SDK next to \`index.html\` and import it as an ES module. The file is also served relative to the Ember app base (for example \`/pwa/remote-play-sdk.js\` on a bundled server). Bundle a local copy with your project. Serve the directory over HTTPS or loopback. Allow the Ember page to embed the module in an iframe and preserve relative asset paths.
+
+1. Open Ember, connect to a Remote Play v1 server for multiplayer and select Modules.
+2. Enter the deployed module URL. To construct a direct launch link, use the following pattern with the actual app base and module URL.
+3. Create a room from the module. Display the returned invitation for a second device. The launch URL and guest invitation have different purposes.
+
+\`\`\`js
+const launch = new URL("https://ember.example/pwa/");
+launch.searchParams.set("module", "https://games.example/demo/");
+launch.searchParams.set("server", "https://server.example"); // optional
+console.log(launch.href);
+\`\`\`
+
+## SDK methods
+
+\`import { connectEmberModule } from "./remote-play-sdk.js"\`. Call \`await connectEmberModule(timeoutMs = 8000)\` once per loaded module page. It establishes a dedicated MessagePort with the parent. A standalone tab has no parent bridge. Show local play or an instruction to launch from Ember there.
+
+| Call | Result and purpose |
+| --- | --- |
+| \`api.onEvent(handler)\` | Returns an unsubscribe function. Register before describe and open. |
+| \`api.request("describe", {descriptor})\` | Resolves to \`{features:{inputSettings:true}}\`. Registers local controls and publishes saved mappings. |
+| \`api.request("open", {roomId, descriptor})\` | Creates a room and returns the host session below. Replaces any existing room. Serialize calls. |
+| \`api.request("configuration")\` | Resolves to \`{iceServers}\`. An empty list is valid. |
+| \`api.send(peerId, data)\` | Posts a JSON-compatible payload. Returns false if disposed. True means posted to the bridge, without delivery confirmation. Host may use \`"*"\` for common messages. |
+| \`api.request("send", {to, data})\` | Resolves to the signaling channel's boolean queue result. |
+| \`api.chat.open()\` | Opens the shared chat input when enabled. |
+| \`api.chat.publish(message)\` | Displays one record in the host overlay. Forward separately to guests. |
+| \`api.request("view:enter-fullscreen")\` | Enters fullscreen from a user gesture. |
+| \`api.request("view:fullscreen")\` | Toggles fullscreen from a user gesture. |
+| \`api.request("view:require-isolation")\` | Requests top-level reload for shared-memory support. Save work first. |
+| \`api.request("close")\` | Leaves the room, retaining the module session and offline controls. |
+| \`api.dispose()\` | Closes the port, clears listeners and rejects pending calls. Use on final unload. |
+
+Requests reject on error or timeout (20 seconds for open, 12 seconds otherwise). Report the error and allow retry. On a failed open, close the partial room before retrying. A timeout alone does not cancel parent work.
+
+## Descriptor and room result
+
+\`\`\`ts
+type RemoteDescriptor = {
+  version: 1;
+  id: string;                       // stable nonempty app ID for saved bindings
+  title: string;
+  controls: {id: string; label: string; binding?: string}[]; // at most 32
+  layout?: "buttons" | "classic" | "dual-stick";
+  inputSettings?: boolean;
+  chat?: boolean;
+  display?: {
+    mode: "fixed" | "adaptive";
+    scaling?: "fit" | "integer";
+    pixelated?: boolean;
+  };
+};
+
+type HostRoom = {
+  type: "rp:joined";
+  roomId: string;                   // exactly 12 lowercase hexadecimal characters
+  hostId: string;
+  peerId: string;
+  role: "host";
+  playerNumber: number;             // host is 1
+  name?: string;
+  descriptor: RemoteDescriptor;
+  features: {chat: boolean; inputSettings: boolean};
+  context: {version: 1; serverOrigin: string; signalingPath: string};
+  rtcConfiguration: {iceServers: RTCIceServer[]};
+  joinUrls: string[];
+};
+\`\`\`
+
+Use a new random room ID for each room. Show \`room.joinUrls[0]\` unchanged as a link or encode that exact string into a QR code. Keep credentials out of the descriptor and URL. The descriptor is distributed to participants. The invitation may use a different public address than \`context.serverOrigin\`.
+
+## Runnable example
+
+Save this as \`index.html\` next to \`remote-play-sdk.js\`. This video-only example shares one scene with all guests. The host clicks the canvas and guests press A to change its color. It deliberately keeps chat and host keyboard mappings out of the example. Add those using the sections below.
+
+\`\`\`html
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Shared colors</title>
+<canvas width="640" height="360" style="width:100%;max-width:640px;display:block"></canvas>
+<button id="start" disabled>Invite</button>
+<button id="end" disabled>Close room</button>
+<input id="invite" readonly aria-label="Guest link" placeholder="Copy guest link">
+<output></output>
+<script type="module">
+import { connectEmberModule } from "./remote-play-sdk.js";
+const canvas = document.querySelector("canvas");
+const ctx = canvas.getContext("2d");
+const start = document.querySelector("#start");
+const end = document.querySelector("#end");
+const invite = document.querySelector("#invite");
+const status = document.querySelector("output");
+const descriptor = {
+  version: 1, id: "shared-colors", title: "Shared colors",
+  controls: [{id: "a", label: "Change color"}],
+  display: {mode: "fixed", scaling: "fit", pixelated: false}
+};
+let hue = 210;
+function paint() {
+  ctx.fillStyle = "hsl(" + hue + " 65% 38%)";
+  ctx.fillRect(0, 0, canvas.width, canvas.height);
+  ctx.fillStyle = "white";
+  ctx.font = "28px sans-serif";
+  ctx.fillText("Press A to change color", 130, 180);
+}
+function changeColor() { hue = (hue + 55) % 360; paint(); }
+canvas.onclick = changeColor;
+paint();
+
+let api, room, stream, timer, serial = 0;
+const peers = new Map();
+const waiting = new Set();
+function remove(id) {
+  waiting.delete(id);
+  const p = peers.get(id);
+  peers.delete(id);
+  p?.pc.close();
+}
+function cleanup() {
+  for (const id of peers.keys()) remove(id);
+  waiting.clear();
+  clearInterval(timer);
+  stream?.getTracks().forEach(t => t.stop());
+  stream = room = undefined;
+  invite.value = "";
+  end.disabled = true;
+}
+async function closeRoom() {
+  cleanup();
+  try { await api.request("close"); }
+  catch (err) { status.value = err.message; }
+  finally { start.disabled = false; }
+}
+function add(id) {
+  if (!room) { waiting.add(id); return; }
+  if (peers.has(id)) return;
+  const used = new Set(Array.from(peers.values(), p => p.slot));
+  let slot = 1;
+  while (used.has(slot)) slot++;
+  const pc = new RTCPeerConnection(room.rtcConfiguration);
+  const generation = ++serial;
+  const p = {pc, generation, slot, ice: [], queue: Promise.resolve()};
+  peers.set(id, p);
+  const signal = signal => {
+    if (peers.get(id) === p) api.send(id, {type:"signal", generation, signal});
+  };
+  api.send(id, {type:"joined", playerId:slot, generation,
+    rtcConfiguration:room.rtcConfiguration});
+  pc.onicecandidate = e => {
+    if (e.candidate) signal({type:"ice", candidate:e.candidate.toJSON()});
+  };
+  pc.addTransceiver(stream.getVideoTracks()[0], {direction:"sendonly", streams:[stream]});
+  const input = pc.createDataChannel("input", {ordered:false, maxRetransmits:0});
+  input.onmessage = e => {
+    let m;
+    try { m = JSON.parse(e.data); } catch { return; }
+    if (peers.get(id) === p && m?.type === "press" && m.button === "a") changeColor();
+  };
+  p.offer = async () => {
+    await pc.setLocalDescription(await pc.createOffer());
+    signal({type:"offer", sdp:pc.localDescription.sdp});
+  };
+  p.fail = err => {
+    if (peers.get(id) !== p) return;
+    status.value = err.message;
+    remove(id);
+  };
+  p.queue = p.offer().catch(p.fail);
+}
+function receive(e) {
+  if (e.type === "rp:peer-left") remove(e.peerId);
+  if (e.type === "rp:closed") { cleanup(); start.disabled = false; }
+  if (e.type === "rp:error") status.value = e.message;
+  if (e.type === "configuration" && room) {
+    room.rtcConfiguration = e.rtcConfiguration;
+    for (const [id,p] of peers) {
+      p.queue = p.queue.then(async () => {
+        if (peers.get(id) !== p) return;
+        p.pc.setConfiguration(e.rtcConfiguration);
+        api.send(id, {type:"rtc-settings", rtcConfiguration:e.rtcConfiguration});
+        p.pc.restartIce();
+        if (p.pc.signalingState === "stable") await p.offer();
+      }).catch(p.fail);
+    }
+  }
+  if (e.type !== "rp:data") return;
+  const m = e.data;
+  if (m?.type === "join") { add(e.from); return; }
+  const p = peers.get(e.from);
+  if (!p || m?.type !== "signal" || m.generation !== p.generation) return;
+  p.queue = p.queue.then(async () => {
+    const s = m.signal;
+    if (s?.type === "answer") {
+      await p.pc.setRemoteDescription({type:"answer", sdp:s.sdp});
+      for (const candidate of p.ice.splice(0)) await p.pc.addIceCandidate(candidate);
+    } else if (s?.type === "ice" && s.candidate) {
+      if (p.pc.remoteDescription) await p.pc.addIceCandidate(s.candidate);
+      else p.ice.push(s.candidate);
+    }
+  }).catch(p.fail);
+}
+end.onclick = closeRoom;
+start.onclick = async () => {
+  start.disabled = true;
+  status.value = "";
+  try {
+    const roomId = Array.from(crypto.getRandomValues(new Uint8Array(6)),
+      b => b.toString(16).padStart(2, "0")).join("");
+    stream = canvas.captureStream(30);
+    timer = setInterval(paint, 100); // keep a static lobby visible to late joiners
+    room = await api.request("open", {roomId, descriptor});
+    invite.value = room.joinUrls[0];
+    end.disabled = false;
+    for (const id of waiting) add(id);
+    waiting.clear();
+  } catch (err) { status.value = err.message; await closeRoom(); }
+};
+try {
+  api = await connectEmberModule();
+  api.onEvent(receive);
+  await api.request("describe", {descriptor});
+  start.disabled = false;
+} catch (err) { status.value = err.message; }
+window.addEventListener("pagehide", e => {
+  if (!e.persisted) { cleanup(); api?.dispose(); }
+});
+<\/script>
+</html>
+\`\`\`
+
+## Event reference
+
+Read \`event.type\` in the SDK callback. A server event and its nested application message are different layers.
+
+| Event | Fields and handling |
+| --- | --- |
+| \`rp:joined\` | Server registration. Use the resolved open result for the full bridge context. |
+| \`rp:peer-joined\` | \`peerId\`. Wait for the receiver's nested join before offering media. |
+| \`rp:peer-left\` | \`peerId\`. Release the slot, held controls and peer connection once. |
+| \`rp:participant-joined\`, \`rp:participant-left\`, \`rp:participant-name\` | \`peerId, role, playerNumber, name?\`. Roster updates may include self. Missing name on a profile update clears the old name. |
+| \`rp:data\` | \`from\` is the sending peer ID. Read \`data.type\` for the receiver message. |
+| \`rp:error\` | \`message\` such as \`room-exists\`, \`room-full\` or \`invalid-descriptor\`. |
+| \`rp:closed\` | Optional \`reason\`. Release all room resources even if a departure was already handled. |
+| \`configuration\` | \`rtcConfiguration\`. Update peers, forward settings and negotiate an ICE restart. |
+| \`input-configuration\` | \`config\` contains \`keys, pads, axes, padIndex\`. |
+| \`input-settings\`, \`chat-focus\` | \`open\` boolean. Release held local actions and suppress new ones while either overlay is open. |
+| \`chat-send\` | Host text submission with \`text\` and optional \`name\`. |
+
+## Receiver and media protocol
+
+1. The receiver sends \`{type:"join", viewport?:{width,height,pixelRatio}}\`. Use the outer \`event.from\` to identify the guest. Queue early joins until open resolves. Give each peer a separate RTCPeerConnection and a fresh generation. Keep slot zero for the host.
+2. Send \`{type:"joined", playerId, generation, rtcConfiguration}\` before offering. The receiver labels the slot as P followed by playerId + 1. Server playerNumber is one-based and independent of the game slot.
+3. Send \`{type:"signal",generation,signal:{type:"offer",sdp}}\`. Accept nested \`{type:"answer",sdp}\` and exchange \`{type:"ice",candidate}\` under the same envelope. The receiver also sends \`to:0\` inside its envelope. Reject stale generations. Queue early ICE until remote description is set. Serialize renegotiations and defer an ICE restart received during an outstanding offer until stable.
+4. Attach video and optional audio before the offer. For sound, connect the game's master mix to an AudioContext MediaStreamDestination and add its audio track to each connection. Keep local playback connected separately. A canvas captures pixels only. Do not request a guest microphone or camera. Paint the lobby before waiting for readiness.
+5. Create an input data channel with \`{ordered:false,maxRetransmits:0}\`. Parse JSON strings, validate controls, and track held state per peer and source. Expect \`{type:"press",button,source}\`, \`{type:"release",button,source}\`, \`{type:"releaseAll"}\` or \`{type:"axis",axis,value,source}\`. Clamp axes to [-1,1]. Clear held state on disconnect. Use a separate confirmation mechanism for actions requiring reliable delivery.
+6. Signaling metadata arrives as \`{type:"remote-control",control:{type,...}}\`. Recognize \`viewer-ready\`, \`language {language}\`, \`viewport {width,height,pixelRatio}\` and \`pointer {x,y}\` normalized to the displayed picture. Readiness requires user entry, a decoded frame, a connected peer and an open data channel. A host may end a guest session with \`{type:"room-closed",reason}\` or \`{type:"error",message}\`.
+
+Use \`{type:"rtc-settings",rtcConfiguration}\` to update receiver ICE. Honor an empty ICE list. Never send media over the signaling socket. Close individual peers on departure and stop shared tracks only when the whole room ends.
+
+## Controls and display
+
+Declare only supported control IDs. Buttons are \`up down left right a b x y l1 r1 l2 r2 start select l3 r3\`. Axes are \`leftX leftY rightX rightY\`. Optional \`binding\` overrides the button string sent by guests. For example, \`{id:"a",label:"Jump",binding:"jump"}\` emits button \`jump\` while the local key map still uses \`a\`.
+
+For host bindings set \`inputSettings:true\`. Subscribe before describe. Map control IDs to KeyboardEvent.code via config.keys, gamepad buttons via config.pads and axes via config.axes. A padIndex of -1 accepts all pads. Ember saves mappings per descriptor ID. The game applies them to local actions. Release input on blur, visibility changes, settings and chat focus. Leave remote players active. Respect handled keyboard events.
+
+- Fixed mode fits the native video raster with optional integer scaling. Use it for retro games and fixed canvases. No guest viewport is required.
+- Adaptive mode is the default. Accept viewport changes and cap the transmitted raster. Ember's receiver budget is 640×360 landscape or 360×640 portrait. Pixelated scaling defaults to true. For different simultaneous guest views, render separate canvases.
+- The guest initially sees a preview with settings. Enter game starts audio and requests fullscreen. Right-click entry skips fullscreen. Changing Ember tabs preserves the connection but pauses guest audio and releases inputs.
+
+## Chat and names
+
+Enable \`descriptor.chat = true\`. Ember draws chat over the video. Use \`api.chat.open()\` to request input. The host receives local \`chat-send\` events and guest \`rp:data\` messages containing \`{type:"chat",text,name?}\`. Validate and rate-limit submissions. Derive the sender slot from the connection. Publish exactly once to the host and relay to guests.
+
+\`\`\`js
+async function publishChat(api, slot, text, name) {
+  if (typeof text !== "string" || !text.trim()) return;
+  const record = {from: slot, text: text.trim().slice(0, 1000),
+    timestamp: new Date().toISOString(), ...(name ? {name} : {})};
+  await api.chat.publish(record);
+  api.send("*", {type:"chat", ...record});
+}
+\`\`\`
+
+The low-level requests are \`chat:open\` and \`chat:publish\` with \`{message:record}\`. Use an integer from 0 to 31, 1–1000 characters of text and an ISO timestamp. Names are optional display labels, never identities. Ember already handles participation notices and profile changes. Avoid duplicate join and departure messages. Keep the same slot for a given participant throughout its connection.
+
+## Server selection and limits
+
+The parent checks an explicit module server first, then online non-draft registered servers in order, the local runtime and the parent origin. Discovery uses \`GET /api/remote-play\` and expects \`{"version":1,"signalingPath":"/remote-play"}\`. Ember opens a dedicated anonymous WebSocket at that path. ICE settings are separate from discovery. Server changes do not migrate an open room.
+
+The invitation uses Ember's configured page base, the server's advertised external address when configured and LAN discovery where applicable. Check the guest can reach both the page and server. Use HTTPS for remote deployments. Loopback addresses on a phone point to the phone itself.
+
+The server accepts up to 128 rooms, 16 connections per room including the host, 64 KiB per JSON packet and 240 messages per socket per five seconds. Join within ten seconds. Host departure destroys the room. A returning guest has a new peer ID. Treat all IDs as temporary. Guests communicate through the host.
+
+## Optional shared memory
+
+For SharedArrayBuffer applications, verify \`crossOriginIsolated\` before starting WASM. Use HTTPS or loopback. The Ember top-level query \`emberIsolation=1\` requests isolation. A compatible module can use \`emberIsolation=required\` on its own URL. For a static host, a module service worker can supply compatible headers before calling \`view:require-isolation\`. This reloads Ember with the module URL and selected server. Guard against reload loops.
+
+The optional module query \`emberIsolation=credentialless\` uses ephemeral storage. Avoid it for persistent saves. Guests receiving only streamed video need no shared memory.
+
+## Verification and troubleshooting
+
+- Test offline controls before opening a room. A standalone tab should still explain how to launch the module. If the bridge times out, check iframe embedding, asset paths and compatible SDK versions.
+- Test invite creation, late join and simultaneous guests. If discovery fails, verify the selected server's version endpoint from the parent browser. Avoid guessing a server from the module origin.
+- If guests join but see no video, inspect offer and answer order, generation, ICE state, outgoing video frames and the guest's first decoded frame. Confirm a lobby is being painted and the input channel is open before waiting for viewer-ready.
+- Test a held input during chat, tab changes, departure and reconnect. Verify that all controls release, the room can close and reopen, and no duplicate notices appear.
+- Test portrait and landscape on real devices. If audio is silent, check the audio sender, the host AudioContext and the guest's entry gesture.
+
+For Ember maintainers, the canonical SDK source is \`src/lib/services/remote-play-sdk.ts\`. The bridge lives in \`src/lib/services/remote-play-bridge.ts\`, the receiver in \`src/lib/services/remote-receiver.ts\`, and the room service in \`server/remote-play.ts\`. Run \`npm run build:remote-play\` to generate the SDK, compile the server and copy the client into \`server/build\`. Run \`node index.js\` from the server directory. Rebuild packaged executables separately. Run \`npm run test:remote-play\` for the protocol tests.
+`,ct=`module-api`,lt=st,ut=st.replace(/^## (.+)$/gm,(e,t)=>`## ${t} {#${t.toLowerCase().replace(/[^a-z]+/g,`-`).replace(/^-|-$/g,``)}}`),dt=Object.assign({"./audio.en.md":T,"./audio.ko.md":E,"./avatar.en.md":D,"./avatar.ko.md":O,"./calendar.en.md":k,"./calendar.ko.md":A,"./calls.en.md":j,"./calls.ko.md":M,"./campfire.en.md":N,"./campfire.ko.md":P,"./channels.en.md":he,"./channels.ko.md":ge,"./chat.en.md":F,"./chat.ko.md":I,"./draw.en.md":L,"./draw.ko.md":_e,"./feeds.en.md":R,"./feeds.ko.md":z,"./files.en.md":ve,"./files.ko.md":ye,"./images.en.md":be,"./images.ko.md":xe,"./intro.en.md":Se,"./intro.ko.md":B,"./language.en.md":V,"./language.ko.md":H,"./model.en.md":Ce,"./model.ko.md":we,"./module-api.ko.md":Te,"./modules.en.md":Ee,"./modules.ko.md":De,"./navigation.en.md":U,"./navigation.ko.md":Oe,"./pdf.en.md":W,"./pdf.ko.md":ke,"./pins-calendar.en.md":Ae,"./pins-calendar.ko.md":G,"./posts.en.md":K,"./posts.ko.md":je,"./qr.en.md":Me,"./qr.ko.md":Ne,"./servers-settings.en.md":q,"./servers-settings.ko.md":Pe,"./settings.en.md":Fe,"./settings.ko.md":Ie,"./sharing.en.md":Le,"./sharing.ko.md":J,"./shortcuts.en.md":Y,"./shortcuts.ko.md":Re,"./sound.en.md":ze,"./sound.ko.md":Be,"./story.en.md":Ve,"./story.ko.md":X,"./style.en.md":He,"./style.ko.md":Ue,"./text.en.md":We,"./text.ko.md":Ge,"./three.en.md":Ke,"./three.ko.md":qe,"./turn.en.md":Je,"./turn.ko.md":Ye,"./vector.en.md":Xe,"./vector.ko.md":Ze,"./video-editor.en.md":Qe,"./video-editor.ko.md":$e,"./video.en.md":et,"./video.ko.md":tt,"./voxel.en.md":nt,"./voxel.ko.md":rt,"./workspace.en.md":it,"./workspace.ko.md":at,"./zip.en.md":Z,"./zip.ko.md":ot}),ft=new Map;for(let e of ut.split(/^## /m)){let t=e.match(/^.+? \{#([a-z-]+)\}/)?.[1],n=e.match(/^```[^\n]*\n[\s\S]*?^```$/m)?.[0];t&&n&&ft.set(t,n)}var pt=dt[`./module-api.ko.md`].replace(/^<!-- example:([a-z-]+) -->$/gm,(e,t)=>{let n=ft.get(t);if(!n)throw Error(`Missing Remote Play example: ${t}`);return n}),mt={start:[`시작하기`,`Get started`],communication:[`소통과 자료`,`Communication`],viewers:[`파일 열람`,`View files`],tools:[`만들기`,`Create`],settings:[`환경`,`Settings`]};function Q(e,t,n=``){let r=dt[`./${t}.ko.md`],i=dt[`./${t}.en.md`],a=e=>e.split(`
+`,1)[0].replace(/^# /,``).trim();return{slug:t,group:e,parent:n,ko:a(r),en:a(i),content:{ko:r,en:i}}}var $=[Q(`start`,`intro`),Q(`start`,`navigation`),Q(`start`,`shortcuts`),Q(`start`,`qr`),Q(`communication`,`channels`),...[`chat`,`pins-calendar`,`calendar`,`campfire`].map(e=>Q(`communication`,e,`channels`)),...[`posts`,`feeds`,`calls`,`modules`].map(e=>Q(`communication`,e)),{slug:ct,parent:`modules`,group:`communication`,ko:`API 레퍼런스`,en:`API reference`,content:{ko:pt,en:ut}},Q(`viewers`,`files`),...[`images`,`audio`,`video`,`three`,`pdf`,`zip`,`text`].map(e=>Q(`viewers`,e,`files`)),Q(`tools`,`draw`),Q(`tools`,`avatar`,`draw`),...[`vector`,`story`,`sound`,`video-editor`,`model`].map(e=>Q(`tools`,e)),Q(`tools`,`voxel`,`model`),Q(`tools`,`turn`),Q(`tools`,`sharing`),Q(`tools`,`workspace`,`sharing`),Q(`settings`,`settings`),...[`servers-settings`,`language`,`style`].map(e=>Q(`settings`,e,`settings`))],ht={"posts-feeds":{default:`posts`,feeds:`feeds`,filters:`feeds`,interactions:`feeds`},"calls-modules":{default:`calls`,modules:`modules`,switch:`modules`,"remote-play":`modules`},"creative-tools":{default:`draw`,vector:`vector`,story:`story`,share:`sharing`},"media-tools":{default:`video-editor`,sound:`sound`},"models-games":{default:`model`,turns:`turn`,voxel:`voxel`}},gt=o(`<meta name="description"/>`),_t=o(`<a class="svelte-bhaf2h"> <small class="svelte-bhaf2h"> </small></a>`),vt=o(`<p class="svelte-bhaf2h"> </p>`),yt=o(`<div class="search-results svelte-bhaf2h"></div>`),bt=o(`<button class="svelte-bhaf2h"> </button>`),xt=o(`<a> </a>`),St=o(`<div class="nested svelte-bhaf2h"></div>`),Ct=o(`<div class="topic svelte-bhaf2h"><a> </a> <!></div> <!>`,1),wt=o(`<div class="navigation-group svelte-bhaf2h"> </div> <!>`,1),Tt=o(`<a class="svelte-bhaf2h"> </a> /`,1),Et=o(`<div class="intro-banner svelte-bhaf2h"><span class="eyebrow svelte-bhaf2h"> </span><div class="banner-content svelte-bhaf2h"><div><h1 class="svelte-bhaf2h"> </h1><p class="svelte-bhaf2h"> </p></div><img alt="" class="svelte-bhaf2h"/></div></div>`),Dt=o(`<section class="api-download svelte-bhaf2h"><strong> </strong> <p> </p> <blockquote class="svelte-bhaf2h"> </blockquote> <button class="svelte-bhaf2h"> </button> <a download="remote-play-sdk.js" class="svelte-bhaf2h"> </a></section>`),Ot=o(`<a class="svelte-bhaf2h"> <span aria-hidden="true">↗</span></a>`),kt=o(`<h2 class="svelte-bhaf2h"> </h2> <div class="guide-cards svelte-bhaf2h"></div>`,1),At=o(`<section class="guide-index svelte-bhaf2h"></section>`),jt=o(`<div class="guide-cards svelte-bhaf2h"></div>`),Mt=o(`<a class="svelte-bhaf2h"><small class="svelte-bhaf2h"> </small><strong class="svelte-bhaf2h"> </strong></a>`),Nt=o(`<a class="next svelte-bhaf2h"><small class="svelte-bhaf2h"> </small><strong class="svelte-bhaf2h"> </strong></a>`),Pt=o(`<button> </button>`),Ft=o(`<div class="docs-shell svelte-bhaf2h"><header class="docs-topbar svelte-bhaf2h"><a class="brand svelte-bhaf2h"><img alt="" class="svelte-bhaf2h"/><span>Ember <b class="svelte-bhaf2h"> </b></span></a> <div class="top-actions svelte-bhaf2h"><button class="language-button svelte-bhaf2h" aria-label="Change document language"> </button><a class="app-link svelte-bhaf2h"> <span aria-hidden="true">↗</span></a></div></header> <div class="docs-grid svelte-bhaf2h"><div class="mobile-tools svelte-bhaf2h"><button class="svelte-bhaf2h"> <span aria-hidden="true" class="svelte-bhaf2h">☰</span></button><span> </span></div> <aside><div class="navigation-inner svelte-bhaf2h"><div class="navigation-heading svelte-bhaf2h"> </div> <label class="search-box svelte-bhaf2h"><span aria-hidden="true" class="svelte-bhaf2h">⌕</span><input class="svelte-bhaf2h"/></label> <!></div></aside> <main class="docs-main svelte-bhaf2h"><div class="article-wrap svelte-bhaf2h"><div class="breadcrumbs svelte-bhaf2h"><a class="svelte-bhaf2h"> </a><span aria-hidden="true">/</span><!><strong class="svelte-bhaf2h"> </strong></div> <!> <!> <article class="docs-article markdown-tables svelte-bhaf2h"></article> <!> <!> <nav class="page-neighbors svelte-bhaf2h"><!> <!></nav> <footer class="article-footer svelte-bhaf2h"> </footer></div></main> <aside class="on-this-page svelte-bhaf2h"><div class="on-this-page-inner svelte-bhaf2h"><h2 class="svelte-bhaf2h"> </h2> <!></div></aside></div></div>`);function It(t,o){re(o,!0);let T=ie(``),E=ie(!1),D=ie(``),O=ie(`intro`),k=te({}),A;se(()=>{fe(localStorage.getItem(`lang`)||`auto`);let e=async()=>{let[e,t]=location.hash.slice(1).split(`/`),n=ht[e],r=n?.[t]??n?.default??e;m(O,$.find(e=>e.slug===r)?.slug??`intro`,!0),d(N).parent&&(k[d(N).parent]=!1),m(E,!1),m(T,``),await a(),m(D,t&&d(L).some(e=>e.id===t)?t:d(L)[0]?.id||``,!0),t&&d(D)===t?document.getElementById(t)?.scrollIntoView():A&&(A.scrollTop=0)};return e(),window.addEventListener(`hashchange`,e),()=>window.removeEventListener(`hashchange`,e)});let j=g(()=>pe.value.toLowerCase().startsWith(`ko`)?`ko`:`en`),M=g(()=>d(j)===`ko`?{home:`앱으로 돌아가기`,documentation:`문서`,search:`문서 검색`,contents:`목차`,introduction:`Ember 소개`,start:`시작하기`,communication:`소통과 자료`,tools:`만들기`,settings:`환경`,sections:`이 페이지에서`,unavailable:`일치하는 항목이 없습니다`,expand:`목차 열기`,close:`목차 닫기`,overview:`Ember가 하는 일`,purpose:`만든 이유`,audience:`이런 분께 권합니다`,reading:`문서 읽는 방법`,draft:`Ember 사용 설명서`,welcome:`함께 만들고 나누는 공간`,summary:`Ember의 기능을 하나씩 알아볼 수 있는 안내서입니다.`}:{home:`Back to app`,documentation:`Documentation`,search:`Search docs`,contents:`Contents`,introduction:`Introducing Ember`,start:`Get started`,communication:`Communication and files`,tools:`Create`,settings:`Environment`,sections:`On this page`,unavailable:`No matching sections`,expand:`Open contents`,close:`Close contents`,overview:`What Ember offers`,purpose:`Why it exists`,audience:`Who might enjoy it`,reading:`Using these docs`,draft:`Ember user guide`,welcome:`A place to make and share`,summary:`Explore Ember one feature at a time.`}),N=g(()=>$.find(e=>e.slug===d(O))||$[0]),P=g(()=>d(N)[d(j)]),he=g(()=>$.findIndex(e=>e.slug===d(N).slug)),ge=g(()=>$[d(he)-1]),F=g(()=>$[d(he)+1]),I=(e,t=``)=>`${de}/docs/#${e.slug}${t?`/${t}`:``}`,L=g(()=>[...d(N).content[d(j)].matchAll(/^## (.+?) \{#([a-z-]+)\}$/gm)].map(e=>({id:e[2],label:e[1]}))),_e=$.filter(e=>!e.parent),R=e=>$.filter(t=>t.parent===e),z=g(()=>$.find(e=>e.slug===d(N).parent)),ve=/:icon\[([\w-]+)\]/g,ye=g(()=>{let e=d(T).trim().toLowerCase();return e?$.flatMap(t=>t.content[d(j)].split(/^## /m).flatMap(n=>{if(!n.replace(ve,``).toLowerCase().includes(e))return[];let r=n.match(/^(.+?) \{#([a-z-]+)\}/);return[{title:t[d(j)],label:r?.[1]??t[d(j)],href:I(t,r?.[2])}]})):[]}),be=g(()=>{let e=d(N).content[d(j)].replace(/^## (.+?) \{#([a-z-]+)\}$/gm,(e,t,n)=>`<h2 id="${n}">${t}</h2>`);return me(e.replace(ve,(e,t)=>`<span class="button-icon" aria-hidden="true" style="--icon:url('${de}/data/${t}.svg')"></span>&#8288;`))});function xe(){let e=URL.createObjectURL(new Blob([lt],{type:`text/markdown;charset=utf-8`})),t=document.createElement(`a`);t.href=e,t.download=`REMOTE_PLAY.md`,t.click(),setTimeout(()=>URL.revokeObjectURL(e),1e4)}function Se(e){m(D,e,!0),m(E,!1),document.getElementById(e)?.scrollIntoView({behavior:`smooth`}),history.replaceState(history.state,``,I(d(N),e))}var B=Ft();ce(`bhaf2h`,e=>{var t=gt();f(()=>y(t,`content`,d(M).summary)),i(()=>{l.title=`${d(P)??``} · Ember ${d(M).documentation??``}`}),n(e,t)});var V=_(B),H=_(V),Ce=_(H),we=x(Ce),Te=x(_(we)),Ee=b(Te,!0);C(we),C(H);var De=x(H,2),U=_(De),Oe=b(U,!0),W=x(U),ke=_(W);p(),C(W),C(De),C(V);var Ae=x(V,2),G=_(Ae),K=_(G),je=_(K);p(),C(K);var Me=x(K),Ne=b(Me,!0);C(G);var q=x(G,2);let Pe;var Fe=_(q),Ie=_(Fe),Le=b(Ie,!0),J=x(Ie,2),Y=x(_(J));ae(Y),C(J);var Re=x(J,2),ze=t=>{var r=yt();e(r,21,()=>d(ye),v,(e,t)=>{var r=_t(),i=_(r,!0),a=x(i),o=b(a,!0);C(r),f(()=>{y(r,`href`,d(t).href),c(i,d(t).label),c(o,d(t).title)}),u(`click`,r,()=>m(E,!1)),n(e,r)},e=>{var t=vt(),r=b(t,!0);f(()=>c(r,d(M).unavailable)),n(e,t)}),C(r),n(t,r)},Be=g(()=>d(T).trim()),Ve=t=>{var i=r(),a=S(i);e(a,17,()=>Object.entries(mt),v,(t,r)=>{var i=g(()=>le(d(r),2));let a=()=>d(i)[0],o=()=>d(i)[1];var l=wt(),p=S(l),h=b(p,!0),ee=x(p,2);e(ee,17,()=>_e.filter(e=>e.group===a()),v,(t,r)=>{let i=g(()=>R(d(r).slug));var a=Ct(),o=S(a),l=_(o);let p;var h=b(l,!0),ee=x(l,2),te=e=>{var t=bt(),i=b(t,!0);f(()=>{y(t,`aria-label`,d(r)[d(j)]),y(t,`aria-expanded`,!k[d(r).slug]),c(i,k[d(r).slug]?`+`:`−`)}),u(`click`,t,()=>k[d(r).slug]=!k[d(r).slug]),n(e,t)};s(ee,e=>{d(i).length&&e(te)}),C(o);var ne=x(o,2),re=t=>{var r=St();e(r,21,()=>d(i),v,(e,t)=>{var r=xt();let i;var a=b(r,!0);f(e=>{i=w(r,1,`navigation-current svelte-bhaf2h`,null,i,{selected:d(N).slug===d(t).slug}),y(r,`href`,e),c(a,d(t)[d(j)])},[()=>I(d(t))]),u(`click`,r,()=>m(E,!1)),n(e,r)}),C(r),n(t,r)};s(ne,e=>{d(i).length&&!k[d(r).slug]&&e(re)}),f(e=>{p=w(l,1,`navigation-current svelte-bhaf2h`,null,p,{selected:d(N).slug===d(r).slug}),y(l,`href`,e),c(h,d(r)[d(j)])},[()=>I(d(r))]),u(`click`,l,()=>m(E,!1)),n(t,a)}),f(()=>c(h,o()[d(j)===`ko`?0:1])),n(t,l)}),n(t,i)};s(Re,e=>{d(Be)?e(ze):e(Ve,-1)}),C(Fe),C(q);var X=x(q,2),He=_(X),Ue=_(He),We=_(Ue),Ge=b(We,!0),Ke=x(We,2),qe=e=>{var t=Tt(),r=S(t),i=b(r,!0);p(),f(e=>{y(r,`href`,e),c(i,d(z)[d(j)])},[()=>I(d(z))]),n(e,t)};s(Ke,e=>{d(z)&&e(qe)});var Je=x(Ke),Ye=b(Je,!0);C(Ue);var Xe=x(Ue,2),Ze=e=>{var t=Et(),r=_(t),i=b(r,!0),a=x(r),o=_(a),s=_(o),l=b(s,!0),u=x(s),p=b(u,!0);C(o);var m=x(o);C(a),C(t),f(e=>{c(i,d(M).draft),c(l,d(M).welcome),c(p,d(M).summary),y(m,`src`,e)},[()=>ue(`/icon/app_384.png`)]),n(e,t)};s(Xe,e=>{d(N).slug===`intro`&&e(Ze)});var Qe=x(Xe,2),$e=e=>{var t=Dt(),r=_(t),i=b(r,!0),a=x(r,2),o=b(a,!0),s=x(a,2),l=b(s,!0),p=x(s,2),m=b(p),h=x(p,2),g=b(h);C(t),f(e=>{c(i,d(j)===`ko`?`AI와 함께 모듈 만들기`:`Build a module with AI`),c(o,d(j)===`ko`?`아래 한국어 설명과 같은 내용을 담은 영문 파일을 AI 대화에 첨부하고, 아래 예시에서 만들고 싶은 프로그램과 조작 방법을 바꿔 요청하세요. SDK는 실제 프로그램에 넣는 JavaScript 파일입니다.`:`Attach the English reference to your AI chat. Adapt the example below to describe your project and controls. The SDK is the JavaScript file for your project.`),c(l,d(j)===`ko`?`첨부한 문서에 맞춰 엠버 모듈을 만들어 주세요. 친구가 초대 링크로 참여해서 버튼을 누르면 함께 보는 화면의 색이 바뀌면 좋겠습니다. 실행에 필요한 파일과 엠버에서 테스트하는 방법을 순서대로 알려 주세요.`:`Use the attached reference to build an Ember module. Let a friend join by invitation and press a button to change the shared screen color. Provide the files and step-by-step instructions for testing in Ember.`),c(m,`${d(j)===`ko`?`영문 API 문서 다운로드`:`Download API reference`} (.md)`),y(h,`href`,e),c(g,`${d(j)===`ko`?`SDK 다운로드`:`Download SDK`} (.js)`)},[()=>ue(`/remote-play-sdk.js`)]),u(`click`,p,xe),n(e,t)};s(Qe,e=>{d(O)===`module-api`&&e($e)});var et=x(Qe,2);ne(et,()=>d(be),!0),C(et);var tt=x(et,2),nt=t=>{var r=At();e(r,21,()=>Object.entries(mt),v,(t,r)=>{var i=g(()=>le(d(r),2));let a=()=>d(i)[0],o=()=>d(i)[1];var s=kt(),l=S(s),u=b(l,!0),m=x(l,2);e(m,21,()=>_e.filter(e=>e.group===a()&&e.slug!==`intro`),v,(e,t)=>{var r=Ot(),i=_(r);p(),C(r),f(e=>{y(r,`href`,e),c(i,`${d(t)[d(j)]??``} `)},[()=>I(d(t))]),n(e,r)}),C(m),f(()=>c(u,o()[d(j)===`ko`?0:1])),n(t,s)}),C(r),f(()=>y(r,`aria-label`,d(M).contents)),n(t,r)};s(tt,e=>{d(N).slug===`intro`&&e(nt)});var rt=x(tt,2),it=t=>{var r=jt();e(r,21,()=>R(d(N).slug),v,(e,t)=>{var r=Ot(),i=_(r);p(),C(r),f(e=>{y(r,`href`,e),c(i,`${d(t)[d(j)]??``} `)},[()=>I(d(t))]),n(e,r)}),C(r),n(t,r)},at=g(()=>R(d(N).slug).length);s(rt,e=>{d(at)&&e(it)});var Z=x(rt,2),ot=_(Z),st=e=>{var t=Mt(),r=_(t),i=b(r),a=x(r),o=b(a,!0);C(t),f(e=>{y(t,`href`,e),c(i,`← ${d(j)===`ko`?`이전`:`Previous`}`),c(o,d(ge)[d(j)])},[()=>I(d(ge))]),n(e,t)};s(ot,e=>{d(ge)&&e(st)});var ct=x(ot,2),ut=e=>{var t=Nt(),r=_(t),i=b(r),a=x(r),o=b(a,!0);C(t),f(e=>{y(t,`href`,e),c(i,`${d(j)===`ko`?`다음`:`Next`} →`),c(o,d(F)[d(j)])},[()=>I(d(F))]),n(e,t)};s(ct,e=>{d(F)&&e(ut)}),C(Z);var dt=x(Z,2),ft=b(dt);C(He),C(X),h(X,e=>A=e,()=>A);var pt=x(X,2),Q=_(pt),It=_(Q),Lt=b(It,!0),Rt=x(It,2);e(Rt,17,()=>d(L),v,(e,t)=>{var r=Pt();let i;var a=b(r,!0);f(()=>{i=w(r,1,`svelte-bhaf2h`,null,i,{active:d(D)===d(t).id}),c(a,d(t).label)}),u(`click`,r,()=>Se(d(t).id)),n(e,r)}),C(Q),C(pt),C(Ae),C(B),f((e,t,n)=>{y(H,`href`,e),y(Ce,`src`,t),c(Ee,d(M).documentation),c(Oe,d(j)===`ko`?`English`:`한국어`),y(W,`href`,`${de}/`),c(ke,`${d(M).home??``} `),y(K,`aria-expanded`,d(E)),c(je,`${(d(E)?d(M).close:d(M).expand)??``} `),c(Ne,d(P)),Pe=w(q,1,`docs-navigation svelte-bhaf2h`,null,Pe,{open:d(E)}),y(q,`aria-label`,d(M).contents),c(Le,d(M).documentation),y(Y,`placeholder`,d(M).search),y(Y,`aria-label`,d(M).search),y(We,`href`,n),c(Ge,d(M).documentation),c(Ye,d(P)),y(Z,`aria-label`,d(M).contents),c(ft,`Ember · ${d(M).documentation??``}`),y(pt,`aria-label`,d(M).sections),c(Lt,d(M).sections)},[()=>I($[0]),()=>ue(`/icon/favicon.png`),()=>I($[0])]),u(`click`,H,()=>{m(E,!1),m(T,``),A.scrollTop=0,d(O)===`intro`&&m(D,d(L)[0]?.id||``,!0)}),u(`click`,U,()=>fe(d(j)===`ko`?`en`:`ko`)),u(`click`,K,()=>m(E,!d(E))),ee(Y,()=>d(T),e=>m(T,e)),n(t,B),oe()}t([`click`]);function Lt(e){It(e,{})}export{Lt as component};
