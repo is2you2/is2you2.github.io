@@ -1,0 +1,14 @@
+{
+	"id": "./",
+	"name": "RoundTable 게임 라이브러리",
+	"short_name": "RoundTable",
+	"lang": "ko",
+	"start_url": "./",
+	"scope": "./",
+	"display": "standalone",
+	"background_color": "#10121b",
+	"theme_color": "#10121b",
+	"icons": [
+		{ "src": "icons/roundtable-favicon.svg", "sizes": "any", "type": "image/svg+xml" }
+	]
+}

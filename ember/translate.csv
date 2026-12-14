@@ -1039,6 +1039,7 @@ Joined,입장,joined
 Left,퇴장,left
 ResetInputs,입력 기본값 복원,Reset inputs
 ## IframeView
+BackToModule,이전 모듈로 돌아가기,Return to previous module
 Title,모듈,Module
 SwitchToIframe,모듈 보기,View module
 Address,주소,Address
