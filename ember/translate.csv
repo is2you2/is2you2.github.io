@@ -581,6 +581,7 @@ ShareStart,공유 시작,Start sharing
 InviteLink,초대 링크,Invite link
 LeaveShare,공유 나가기,Leave shared workspace
 Finish,완료 · 파일 목록으로,Finish · return files to list
+FinishZip,완료 · ZIP 다운로드,Finish · download ZIP
 Empty,편집기를 선택해 새 파일을 만들거나 파일을 불러오세요,Choose an editor to create a file or import files
 Saved,저장됨: {name},Saved: {name}
 Status,통합 작업 공간,Integrated workspace
@@ -1039,6 +1040,8 @@ Joined,입장,joined
 Left,퇴장,left
 ResetInputs,입력 기본값 복원,Reset inputs
 ## IframeView
+PreparingIsolation,공유 메모리를 사용하기 위해 엠버를 다시 불러옵니다…,Reloading Ember for shared memory…
+IsolationUnavailable,이 환경에서는 공유 메모리를 사용할 수 없습니다,Shared memory is unavailable in this environment
 BackToModule,이전 모듈로 돌아가기,Return to previous module
 Title,모듈,Module
 SwitchToIframe,모듈 보기,View module
