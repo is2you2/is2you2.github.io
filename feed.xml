@@ -4,7 +4,7 @@
   <id>https://is2you2.github.io/</id>
   <title>최성수</title>
   <subtitle>오픈소스에 기대어 이것 저것 해봅니다</subtitle>
-  <updated>2026-12-14T00:51:27+09:00</updated>
+  <updated>2026-12-16T13:15:45+09:00</updated>
   <author>
     <name>최성수</name>
     <uri>https://is2you2.github.io/</uri>
@@ -17,6 +17,58 @@
   <icon>/assets/img/favicons/favicon.ico</icon>
   <logo>/assets/img/favicons/favicon-96x96.png</logo>
 
+
+  
+  <entry>
+    <title>권리를 지키는 것보다 다시 만드는 것이 저렴해진 사회</title>
+    <link href="https://is2you2.github.io/posts/ai-rights-dilution/" rel="alternate" type="text/html" title="권리를 지키는 것보다 다시 만드는 것이 저렴해진 사회" />
+    <published>2026-12-16T13:13:00+09:00</published>
+  
+    <updated>2026-12-16T13:13:00+09:00</updated>
+  
+    <id>https://is2you2.github.io/posts/ai-rights-dilution/</id>
+    <content src="https://is2you2.github.io/posts/ai-rights-dilution/" />
+    <author>
+      <name>최성수</name>
+    </author>
+
+  
+    
+    <category term="일상" />
+    
+    <category term="중얼중얼" />
+    
+  
+
+  
+    <summary>
+      
+
+
+
+
+
+      권리를 지키는 것보다 다시 만드는 것이 저렴해진 사회
+
+
+  AI 시대의 생산 비용과 저작권의 희석, 그리고 오픈소스형 창작 문화에 대하여
+
+
+AI가 생산 비용을 낮추면 무엇의 가치가 올라갈까?
+
+나는 한동안 그것이 유통과 홍보라고 생각했다. 누구나 결과물을 생산할 수 있다면, 수많은 결과물 사이에서 사람들의 시선을 확보하는 능력이 경쟁력이 될 것이라고 생각했기 때문이다.
+
+그런데 여기에는 빠진 것이 있었다. 홍보에 들어가는 비용 역시 생산물을 판매하여 얻는 수익으로 충당해야 한다는 점이다.
+
+그리고 이 모순은 홍보뿐 아니라 창작물에 대한 권리에도 적용될 수 있다.
+
+홍보의 필요성과 홍보의 경제성
+
+생산 비용이 0에 가까워진다고 해서 판매 가격이 반드시 0에 가까워지는 것은 아니다. 그러나 누구나 비슷...
+    </summary>
+  
+
+  </entry>
 
   
   <entry>
@@ -209,58 +261,6 @@ AI...
 이 사건을 바라보다 보면 앞선 두 글에서 이야기한 결과와 과정의 충돌이 대중음악이라는 시장에서 모습을 드러낸 것 같다는 생각이 든다.
 
 그런데 이번에는 조금 다른 주...
-    </summary>
-  
-
-  </entry>
-
-  
-  <entry>
-    <title>과정을 파는 사람들 — AI는 무엇의 가치를 훼손했는가</title>
-    <link href="https://is2you2.github.io/posts/selling-the-process/" rel="alternate" type="text/html" title="과정을 파는 사람들 — AI는 무엇의 가치를 훼손했는가" />
-    <published>2026-12-13T23:47:00+09:00</published>
-  
-    <updated>2026-12-13T23:47:00+09:00</updated>
-  
-    <id>https://is2you2.github.io/posts/selling-the-process/</id>
-    <content src="https://is2you2.github.io/posts/selling-the-process/" />
-    <author>
-      <name>최성수</name>
-    </author>
-
-  
-    
-    <category term="일상" />
-    
-    <category term="중얼중얼" />
-    
-  
-
-  
-    <summary>
-      
-
-
-
-
-
-      과정을 파는 사람들 — AI는 무엇의 가치를 훼손했는가
-
-
-  AI 시대의 생산과 가치, 그리고 기회 (2/3)
-
-
-AI에 관한 여러 갈등을 지켜보다 보면 이것이 큰 그림에서 결과를 중요하게 여기는 사람들과 과정을 중요하게 여기는 사람들의 충돌이 아닐까 하는 생각이 든다.
-
-특히 예술 분야에서 이러한 충돌이 민감하게 나타나는 이유는 과정조차 하나의 이야기이자 콘텐츠이기 때문일지도 모르겠다.
-
-그런데 재미있게도 예술 활동 역시 시장에 놓이는 순간 결과를 요구받는다. 예술가도 결국 자신의 작품이나 이야기를 판매해야 하기 때문이다.
-
-차이가 있다면 그들이 판매하는 결과물에서 과정이 상당히 큰 비중을 차지한다는 것이다.
-
-과정이 비용인 사람과 과정이 상품인 사람
-
-대부분의 생산 활동에서 과정은 결과물을 얻기 ...
     </summary>
   
 
