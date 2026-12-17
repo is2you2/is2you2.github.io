@@ -251,7 +251,70 @@ SearchContents,제목 또는 내용 검색...,Search title or content...
 NoMatchingInfo,일치하는 게시물 없음,No matching posts
 Search,찾기,Search
 SearchWord,검색어를 입력하세요,Enter a search term
+## FileMetadata
+Heading,파일 정보,File information
+Close,닫기,Close
+Size,파일 크기,File size
+Modified,최종 수정,Last modified
+Format,형식,Format
+OverallBitRate,전체 비트레이트,Overall bitrate
+AverageRate,평균 비트레이트 (추정),Estimated overall bitrate
+Width,가로,Width
+Height,세로,Height
+Duration,재생 시간,Duration
+FrameRate,프레임률,Frame rate
+FrameRate_Mode,프레임률 방식,Frame rate mode
+FrameCount,프레임 수,Frames
+BitRate,비트레이트,Bitrate
+BitRate_Mode,비트레이트 방식,Bitrate mode
+SamplingRate,샘플링 주파수,Sample rate
+Channels,채널 수,Channels
+ChannelLayout,채널 배치,Channel layout
+BitDepth,비트 깊이,Bit depth
+ColorSpace,색 공간,Color space
+Rotation,회전,Rotation
+Format_Profile,프로파일,Profile
+CodecID,코덱 ID,Codec ID
+Language,언어,Language
+Video,비디오 트랙,Video track
+Audio,오디오 트랙,Audio track
+Tags,내장 메타데이터,Embedded metadata
+Title,제목,Title
+Performer,아티스트,Artist
+Artist,작가,Artist
+Album,앨범,Album
+Genre,장르,Genre
+Copyright,저작권,Copyright
+Recorded_Date,기록 일시,Recorded
+Encoded_Date,인코딩 일시,Encoded
+Encoded_Application,인코더,Encoder
+Make,제조사,Manufacturer
+Model,기종,Camera
+LensModel,렌즈,Lens
+DateTimeOriginal,촬영 일시,Captured
+Software,소프트웨어,Software
+ExposureTime,노출 시간,Exposure
+FNumber,조리개,Aperture
+FocalLength,초점 거리,Focal length
+Orientation,방향,Orientation
+Meshes,메시,Meshes
+Vertices,정점,Vertices
+Triangles,삼각형,Triangles
+Animations,애니메이션,Animations
+Files,파일 수,Files
+Uncompressed,압축 해제 크기,Uncompressed size
+Lines,줄 수,Lines
+Tracks,트랙 수,Tracks
+Tempo,템포,Tempo
+Meter,박자,Time signature
+Objects,개체 수,Objects
+Textures,텍스처 수,Textures
+Nodes,노드 수,Nodes
+Phases,단계 수,Phases
+Triggers,트리거 수,Triggers
+Partial,원본의 일부 정보를 읽지 못했습니다.,Some file information could not be read.
 ## FileViewer
+FilenameHint,클릭하여 파일 따라가기 · 우클릭하여 파일 정보 보기,Click to locate the file · Right-click for file information
 New,새 파일,New file
 Run,실행하기,Run
 ViewOrig,원본 보기,View original
@@ -1049,7 +1112,8 @@ Address,주소,Address
 AddressPlaceholder,웹 주소를 입력하세요,Enter a web address
 Open,열기,Go
 InvalidAddress,HTTP 또는 HTTPS 주소를 입력해주세요,Enter an HTTP or HTTPS address
-NoPage,표시할 웹 주소를 입력하세요,Enter a web address to display
+OpenRoundTable,라운드 테이블 열기,Open RoundTable
+RoundTableGuide,엠버의 공식 게임 포털에서 친구들과 함께할 게임을 골라보세요.,Choose a game to play with friends on Ember’s official game portal.
 RemoveAddress,저장한 웹 주소 삭제,Remove saved web address
 QuickLinkDesc,링크에 지정된 모듈을 엽니다,Open the module specified in this link
 ## TurnMaker
