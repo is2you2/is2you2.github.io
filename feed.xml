@@ -1,17 +1,17 @@
 
 
 <feed xmlns="http://www.w3.org/2005/Atom">
-  <id>https://is2you2.github.io/</id>
+  <id>http://0.0.0.0:4000/</id>
   <title>최성수</title>
   <subtitle>오픈소스에 기대어 이것 저것 해봅니다</subtitle>
-  <updated>2026-12-16T13:15:45+09:00</updated>
+  <updated>2026-12-17T12:53:06+09:00</updated>
   <author>
     <name>최성수</name>
-    <uri>https://is2you2.github.io/</uri>
+    <uri>http://0.0.0.0:4000/</uri>
   </author>
-  <link rel="self" type="application/atom+xml" href="https://is2you2.github.io/feed.xml"/>
+  <link rel="self" type="application/atom+xml" href="http://0.0.0.0:4000/feed.xml"/>
   <link rel="alternate" type="text/html" hreflang="ko"
-    href="https://is2you2.github.io/"/>
+    href="http://0.0.0.0:4000/"/>
   <generator uri="https://jekyllrb.com/" version="4.4.1">Jekyll</generator>
   <rights> © 2026 최성수 </rights>
   <icon>/assets/img/favicons/favicon.ico</icon>
@@ -20,14 +20,126 @@
 
   
   <entry>
+    <title>각자 탕수육을 시킬 수 있는 사회</title>
+    <link href="http://0.0.0.0:4000/posts/tangsuyuk-and-individualism/" rel="alternate" type="text/html" title="각자 탕수육을 시킬 수 있는 사회" />
+    <published>2026-12-17T12:37:00+09:00</published>
+  
+    <updated>2026-12-17T12:37:00+09:00</updated>
+  
+    <id>http://0.0.0.0:4000/posts/tangsuyuk-and-individualism/</id>
+    <content src="http://0.0.0.0:4000/posts/tangsuyuk-and-individualism/" />
+    <author>
+      <name>최성수</name>
+    </author>
+
+  
+    
+    <category term="일상" />
+    
+    <category term="중얼중얼" />
+    
+  
+
+  
+    <summary>
+      
+
+
+
+
+
+      각자 탕수육을 시킬 수 있는 사회
+
+부먹과 찍먹 사이에 숨겨진 경제학
+
+탕수육을 먹을 때 소스를 부어 먹을 것인가, 찍어 먹을 것인가.
+
+나는 기본적으로 어느 쪽이든 상관없는 ‘쳐먹파’다. 누군가 소스를 부었다고 해서 젓가락을 내려놓을 생각도 없고, 소스가 따로 나온다고 불만을 가질 이유도 없다.
+
+그런데 굳이 죽음의 이지선다처럼 둘 중 하나를 골라야 한다면, 나는 탕수육 한 접시를 혼자 주문하는 데 부담을 덜 느끼는 사람의 취향에 맞추는 것이 합리적이지 않을까 생각한다.
+
+물론 얻어먹는 상황이라면 이야기는 간단하다. 사주는 사람의 뜻에 따르면 된다. 그런데 각자 절반씩 돈을 냈다면 어떨까?
+
+같은 돈을 냈다는 것
+
+탕수육 한 접시가 2만 원이라고 가정해 보자.
+
+한 사람은 부먹을 좋아하고, 다른 사람...
+    </summary>
+  
+
+  </entry>
+
+  
+  <entry>
+    <title>똥 싸는 시간에도 일을 하는 사람들</title>
+    <link href="http://0.0.0.0:4000/posts/ember-work-and-freedom/" rel="alternate" type="text/html" title="똥 싸는 시간에도 일을 하는 사람들" />
+    <published>2026-12-17T12:36:00+09:00</published>
+  
+    <updated>2026-12-17T12:36:00+09:00</updated>
+  
+    <id>http://0.0.0.0:4000/posts/ember-work-and-freedom/</id>
+    <content src="http://0.0.0.0:4000/posts/ember-work-and-freedom/" />
+    <author>
+      <name>최성수</name>
+    </author>
+
+  
+    
+    <category term="일상" />
+    
+    <category term="중얼중얼" />
+    
+  
+
+  
+    <summary>
+      
+
+
+
+
+
+      똥 싸는 시간에도 일을 하는 사람들
+
+엠버(Ember)는 누구를 위한 협업 도구인가?
+
+회사에 다니는 사람들 사이에는 이런 농담이 있다.
+
+
+  나는 똥 싸는 시간에도 돈을 번다.
+
+
+월급을 받는 사람이라면 한 번쯤 웃으며 공감할 만한 이야기다.
+
+그런데 내가 만드는 프로젝트 관리 도구인 엠버를 사용하다 보니, 이 말을 조금 다르게 표현할 수 있겠다는 생각이 들었다.
+
+
+  나는 똥 싸는 시간에도 일을 한다.
+
+
+고작 몇 글자가 바뀌었을 뿐인데, 노동을 바라보는 관점이 꽤 크게 달라진다.
+
+같은 화장실, 다른 노동
+
+회사에서 화장실에 가는 시간은 업무로부터 잠시 벗어나는 시간이 될 수 있다.
+
+그런 사람에게 화장실에서도 업무를 처리할 수 있는 환경을 제공한다면 어떨까? 기술적으로는 편리해졌겠지만, 그다...
+    </summary>
+  
+
+  </entry>
+
+  
+  <entry>
     <title>권리를 지키는 것보다 다시 만드는 것이 저렴해진 사회</title>
-    <link href="https://is2you2.github.io/posts/ai-rights-dilution/" rel="alternate" type="text/html" title="권리를 지키는 것보다 다시 만드는 것이 저렴해진 사회" />
+    <link href="http://0.0.0.0:4000/posts/ai-rights-dilution/" rel="alternate" type="text/html" title="권리를 지키는 것보다 다시 만드는 것이 저렴해진 사회" />
     <published>2026-12-16T13:13:00+09:00</published>
   
     <updated>2026-12-16T13:13:00+09:00</updated>
   
-    <id>https://is2you2.github.io/posts/ai-rights-dilution/</id>
-    <content src="https://is2you2.github.io/posts/ai-rights-dilution/" />
+    <id>http://0.0.0.0:4000/posts/ai-rights-dilution/</id>
+    <content src="http://0.0.0.0:4000/posts/ai-rights-dilution/" />
     <author>
       <name>최성수</name>
     </author>
@@ -73,13 +185,13 @@ AI가 생산 비용을 낮추면 무엇의 가치가 올라갈까?
   
   <entry>
     <title>어차피 도래할 미래, AI라는 이름으로 도착하다</title>
-    <link href="https://is2you2.github.io/posts/ai-the-future-we-were-building/" rel="alternate" type="text/html" title="어차피 도래할 미래, AI라는 이름으로 도착하다" />
+    <link href="http://0.0.0.0:4000/posts/ai-the-future-we-were-building/" rel="alternate" type="text/html" title="어차피 도래할 미래, AI라는 이름으로 도착하다" />
     <published>2026-12-14T00:42:00+09:00</published>
   
     <updated>2026-12-14T00:51:23+09:00</updated>
   
-    <id>https://is2you2.github.io/posts/ai-the-future-we-were-building/</id>
-    <content src="https://is2you2.github.io/posts/ai-the-future-we-were-building/" />
+    <id>http://0.0.0.0:4000/posts/ai-the-future-we-were-building/</id>
+    <content src="http://0.0.0.0:4000/posts/ai-the-future-we-were-building/" />
     <author>
       <name>최성수</name>
     </author>
@@ -123,13 +235,13 @@ AI가 아닌 그림 생성기
   
   <entry>
     <title>아직 뜨개질이 되지 못한 기술 — 세대의 박탈감과 미래의 자유</title>
-    <link href="https://is2you2.github.io/posts/not-yet-knitting/" rel="alternate" type="text/html" title="아직 뜨개질이 되지 못한 기술 — 세대의 박탈감과 미래의 자유" />
+    <link href="http://0.0.0.0:4000/posts/not-yet-knitting/" rel="alternate" type="text/html" title="아직 뜨개질이 되지 못한 기술 — 세대의 박탈감과 미래의 자유" />
     <published>2026-12-13T23:50:00+09:00</published>
   
     <updated>2026-12-13T23:50:00+09:00</updated>
   
-    <id>https://is2you2.github.io/posts/not-yet-knitting/</id>
-    <content src="https://is2you2.github.io/posts/not-yet-knitting/" />
+    <id>http://0.0.0.0:4000/posts/not-yet-knitting/</id>
+    <content src="http://0.0.0.0:4000/posts/not-yet-knitting/" />
     <author>
       <name>최성수</name>
     </author>
@@ -161,106 +273,6 @@ AI가 아닌 그림 생성기
 그렇다고 해서 AI 작업자에 대한 거부감이 당장 사라질 것 같지는 않다. 서로 다른 제작 과정이 각자의 가치를 가지고 공존할 수 있다는 가능성을 발견하는 것과, 그것을 사회가 받아들이는 것은 별개의 문제다.
 
 생각해 보면 우리는 공장에서 생산된 옷을 입으면서도 뜨개질을 하는 사람에게 삿대질하지 않는다. 의상 디...
-    </summary>
-  
-
-  </entry>
-
-  
-  <entry>
-    <title>사고의 타임랩스 — AI 시대에도 과정을 팔 수 있다</title>
-    <link href="https://is2you2.github.io/posts/timelapse-of-thought/" rel="alternate" type="text/html" title="사고의 타임랩스 — AI 시대에도 과정을 팔 수 있다" />
-    <published>2026-12-13T23:49:00+09:00</published>
-  
-    <updated>2026-12-13T23:49:00+09:00</updated>
-  
-    <id>https://is2you2.github.io/posts/timelapse-of-thought/</id>
-    <content src="https://is2you2.github.io/posts/timelapse-of-thought/" />
-    <author>
-      <name>최성수</name>
-    </author>
-
-  
-    
-    <category term="일상" />
-    
-    <category term="중얼중얼" />
-    
-  
-
-  
-    <summary>
-      
-
-
-
-
-
-      사고의 타임랩스 — AI 시대에도 과정을 팔 수 있다
-
-
-  AI 시대의 생산과 가치, 그리고 기회 (후속편 · 4부)
-
-
-앞선 글에서는 예술계가 AI에 민감하게 반응하는 이유 중 하나로 과정의 상품화를 이야기했다. 예술가는 완성된 작품뿐 아니라 그것을 만들기 위해 거쳐 온 시간과 시행착오, 그리고 자신의 이야기를 판매하는 사람이기도 하다.
-
-AI는 기존의 제작 과정을 압축한다. 그 과정이 결과에 도달하기 위한 필수 조건이 아니게 되면서, 오랜 시간 숙련을 쌓아 온 사람에게는 자신의 삶이 평가절하되는 듯한 느낌을 줄 수도 있다.
-
-그런데 여기서 재미있는 생각이 들었다.
-
-그렇다면 AI를 활용하는 사람 역시 자신의 과정을 판매하는 아티스트가 될 수 있지 않을까?
-
-AI 작업자에게도 과정은 존재한다
-
-AI...
-    </summary>
-  
-
-  </entry>
-
-  
-  <entry>
-    <title>꿈꾸던 어른이 되었나요? — 문화적 인정이라는 생산 수단</title>
-    <link href="https://is2you2.github.io/posts/cultural-recognition/" rel="alternate" type="text/html" title="꿈꾸던 어른이 되었나요? — 문화적 인정이라는 생산 수단" />
-    <published>2026-12-13T23:48:00+09:00</published>
-  
-    <updated>2026-12-13T23:48:00+09:00</updated>
-  
-    <id>https://is2you2.github.io/posts/cultural-recognition/</id>
-    <content src="https://is2you2.github.io/posts/cultural-recognition/" />
-    <author>
-      <name>최성수</name>
-    </author>
-
-  
-    
-    <category term="일상" />
-    
-    <category term="중얼중얼" />
-    
-  
-
-  
-    <summary>
-      
-
-
-
-
-
-      꿈꾸던 어른이 되었나요? — 문화적 인정이라는 생산 수단
-
-
-  AI 시대의 생산과 가치, 그리고 기회 (3/3)
-
-
-2026년 11월 13일, AI를 활용한 음악 프로젝트 머무르의 「꿈꾸던 어른이 되었나요?」가 멜론 TOP100 차트 1위에 올랐다. AI 활용곡으로는 해당 차트 최초의 기록이었다. 같은 달 29일에는 SBS 인기가요에서도 1위를 차지했다.
-
-이 곡은 AI가 독립적으로 모든 작업을 수행한 음악은 아니다. 기존 음악 산업에서 활동하던 제작진의 기획과 작사, AI를 활용한 작곡과 가창, 인간의 후반 작업이 결합된 결과물이다.
-
-이 사건을 바라보다 보면 앞선 두 글에서 이야기한 결과와 과정의 충돌이 대중음악이라는 시장에서 모습을 드러낸 것 같다는 생각이 든다.
-
-그런데 이번에는 조금 다른 주...
     </summary>
   
 

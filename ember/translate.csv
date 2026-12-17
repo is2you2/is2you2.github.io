@@ -849,6 +849,7 @@ TitleModelEditor,간단한 모델 편집기,Simple model editor
 TagModelEditor,큐브와 방 구조,Blocks and room plans
 DescModelEditor,큐브 솔리드와 하나의 방 객체로 묶인 바닥 및 벽을 편집하세요.,Edit cube solids and floors and walls grouped as one room object.
 ## VideoEditor
+MediaInfoHint,우클릭하여 파일 정보 보기,Right-click for file information
 Untitled,새 비디오 프로젝트,Untitled video project
 ShortName,영상,Clip
 ProjectName,프로젝트 이름,Project name
