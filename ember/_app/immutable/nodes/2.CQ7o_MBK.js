@@ -1,1 +1,0 @@
-import{Ct as e,F as t,I as n,O as r,tt as i}from"../chunks/BKDQd1AP.js";import"../chunks/xihTtKlq.js";var a=e({trailingSlash:()=>o}),o=`always`;function s(e,a){var o=n(),s=i(o);r(s,()=>a.children),t(e,o)}export{s as component,a as universal};

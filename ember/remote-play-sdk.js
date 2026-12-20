@@ -47,7 +47,11 @@ function session(port) {
         get: () => request('input:get'),
         open: () => request('input:open'),
     };
-    return { request, input, chat: { open: () => request('chat:open'), publish: (message) => request('chat:publish', { message }) }, onEvent(fn) { listeners.add(fn); return () => listeners.delete(fn); }, send(to, data) { if (closed)
+    const sensors = {
+        start: (options = { orientation: true }) => request('sensors:start', options),
+        stop: () => request('sensors:stop'),
+    };
+    return { request, input, sensors, chat: { open: () => request('chat:open'), publish: (message) => request('chat:publish', { message }) }, onEvent(fn) { listeners.add(fn); return () => listeners.delete(fn); }, send(to, data) { if (closed)
             return false; port.postMessage({ id: 'send-' + (++serial), method: 'send', params: { to, data } }); return true; }, dispose() { if (closed)
             return; port.postMessage({ id: 'close-' + (++serial), method: 'close' }); closed = true; port.close(); for (const job of pending.values()) {
             clearTimeout(job.timer);

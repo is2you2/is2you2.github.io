@@ -1503,3 +1503,6 @@ WaitingForConditions,조건이 충족될 때까지 대기 중...,Waiting for con
 WaitingForPromptReply,사념파 질문 응답 대기 중...,Waiting for a prompt response...
 WaitingToStartGame,게임 시작을 기다리는 중입니다.,Waiting for the game to start.
 All,전체,All
+
+## ModuleSensors
+Allow,기울기 조작 허용,Allow tilt controls
