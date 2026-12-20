@@ -1,17 +1,17 @@
 
 
 <feed xmlns="http://www.w3.org/2005/Atom">
-  <id>http://0.0.0.0:4000/</id>
+  <id>https://is2you2.github.io/</id>
   <title>최성수</title>
   <subtitle>오픈소스에 기대어 이것 저것 해봅니다</subtitle>
-  <updated>2026-12-17T20:56:50+09:00</updated>
+  <updated>2026-12-21T03:24:16+09:00</updated>
   <author>
     <name>최성수</name>
-    <uri>http://0.0.0.0:4000/</uri>
+    <uri>https://is2you2.github.io/</uri>
   </author>
-  <link rel="self" type="application/atom+xml" href="http://0.0.0.0:4000/feed.xml"/>
+  <link rel="self" type="application/atom+xml" href="https://is2you2.github.io/feed.xml"/>
   <link rel="alternate" type="text/html" hreflang="ko"
-    href="http://0.0.0.0:4000/"/>
+    href="https://is2you2.github.io/"/>
   <generator uri="https://jekyllrb.com/" version="4.4.1">Jekyll</generator>
   <rights> © 2026 최성수 </rights>
   <icon>/assets/img/favicons/favicon.ico</icon>
@@ -20,14 +20,111 @@
 
   
   <entry>
+    <title>회색지대인가, 과도기인가</title>
+    <link href="https://is2you2.github.io/posts/gray-zone-or-transition/" rel="alternate" type="text/html" title="회색지대인가, 과도기인가" />
+    <published>2026-12-21T03:21:00+09:00</published>
+  
+    <updated>2026-12-21T03:21:00+09:00</updated>
+  
+    <id>https://is2you2.github.io/posts/gray-zone-or-transition/</id>
+    <content src="https://is2you2.github.io/posts/gray-zone-or-transition/" />
+    <author>
+      <name>최성수</name>
+    </author>
+
+  
+    
+    <category term="일상" />
+    
+    <category term="중얼중얼" />
+    
+  
+
+  
+    <summary>
+      
+
+
+
+
+
+      회색지대인가, 과도기인가
+암초를 섬으로 만드는 사람들
+
+일본에는 오키노토리시마라는 곳이 있다. 만조가 되면 작은 암석 두 개만 수면 위에 남는 곳인데, 일본은 1987년부터 이것들이 침식되어 사라지지 않도록 콘크리트 구조물을 설치해 관리하고 있다.
+
+이 작은 땅을 근거로 일본이 주장하는 배타적 경제수역은 약 40만 ㎢에 달한다. 일본의 국토 면적보다도 넓다. 반면 한국과 중국은 이곳이 독자적인 배타적 경제수역과 대륙붕을 가질 수 없는 암석이라는 입장이다.
+
+개인적으로 재미있었던 것은 이 일이 흔히들 이야기하는 ‘낭만의 시대’에 벌어진 일이 아니라는 점이다. 국제법이 존재하고 인공위성으로 지구의 모습을 들여다보는 현대에도, 인간은 여전히 섬의 정의를 두고 다투며 콘크리트를 붓고 있다.
+
+땅이 가치 있기 ...
+    </summary>
+  
+
+  </entry>
+
+  
+  <entry>
+    <title>고상한 무생산과 조악한 생산</title>
+    <link href="https://is2you2.github.io/posts/elegant-nonproduction-and-imperfect-production/" rel="alternate" type="text/html" title="고상한 무생산과 조악한 생산" />
+    <published>2026-12-20T17:55:00+09:00</published>
+  
+    <updated>2026-12-20T17:55:00+09:00</updated>
+  
+    <id>https://is2you2.github.io/posts/elegant-nonproduction-and-imperfect-production/</id>
+    <content src="https://is2you2.github.io/posts/elegant-nonproduction-and-imperfect-production/" />
+    <author>
+      <name>최성수</name>
+    </author>
+
+  
+    
+    <category term="일상" />
+    
+    <category term="중얼중얼" />
+    
+  
+
+  
+    <summary>
+      
+
+
+
+
+
+      고상한 무생산과 조악한 생산
+
+AI를 활용한 콘텐츠를 보다 보면 새로운 것이 없다는 생각이 들곤 한다.
+
+이미 유명한 캐릭터를 데려와 서로 싸우게 하거나, 비슷한 형식의 영상을 반복해서 만들어낸다. 게임 역시 AI에게 구현을 맡기기 부담스럽지 않은 가벼운 게임들이 쏟아진다.
+
+그중에는 창작자의 고민이 얼마나 담겼는지 의문스러운 결과물도 있다.
+
+그런데 그렇다고 그것을 만드는 사람까지 바보 취급할 수 있을까?
+
+고상함은 무엇을 남기는가
+
+창작에는 독창성이 필요하고, 게임에는 깊이가 필요하며, AI를 활용하더라도 나름의 철학과 방향성이 있어야 한다는 이야기가 있다.
+
+나 역시 그런 의견에 상당 부분 동의한다.
+
+그런데 자신이 원하는 수준의 무언가를 만들 수 있을 때까지 아무것도 만들지 않는 사람과, 부족하...
+    </summary>
+  
+
+  </entry>
+
+  
+  <entry>
     <title>옆자리를 비워두는 시간</title>
-    <link href="http://0.0.0.0:4000/posts/the-time-we-keep-a-seat-empty/" rel="alternate" type="text/html" title="옆자리를 비워두는 시간" />
+    <link href="https://is2you2.github.io/posts/the-time-we-keep-a-seat-empty/" rel="alternate" type="text/html" title="옆자리를 비워두는 시간" />
     <published>2026-12-17T20:49:00+09:00</published>
   
     <updated>2026-12-17T20:49:00+09:00</updated>
   
-    <id>http://0.0.0.0:4000/posts/the-time-we-keep-a-seat-empty/</id>
-    <content src="http://0.0.0.0:4000/posts/the-time-we-keep-a-seat-empty/" />
+    <id>https://is2you2.github.io/posts/the-time-we-keep-a-seat-empty/</id>
+    <content src="https://is2you2.github.io/posts/the-time-we-keep-a-seat-empty/" />
     <author>
       <name>최성수</name>
     </author>
@@ -73,13 +170,13 @@
   
   <entry>
     <title>옆자리를 비워둔다는 것</title>
-    <link href="http://0.0.0.0:4000/posts/keeping-a-seat-empty/" rel="alternate" type="text/html" title="옆자리를 비워둔다는 것" />
+    <link href="https://is2you2.github.io/posts/keeping-a-seat-empty/" rel="alternate" type="text/html" title="옆자리를 비워둔다는 것" />
     <published>2026-12-17T20:48:00+09:00</published>
   
     <updated>2026-12-17T20:48:00+09:00</updated>
   
-    <id>http://0.0.0.0:4000/posts/keeping-a-seat-empty/</id>
-    <content src="http://0.0.0.0:4000/posts/keeping-a-seat-empty/" />
+    <id>https://is2you2.github.io/posts/keeping-a-seat-empty/</id>
+    <content src="https://is2you2.github.io/posts/keeping-a-seat-empty/" />
     <author>
       <name>최성수</name>
     </author>
@@ -123,13 +220,13 @@
   
   <entry>
     <title>옆자리를 비워놓는다는 것</title>
-    <link href="http://0.0.0.0:4000/posts/making-room-for-love/" rel="alternate" type="text/html" title="옆자리를 비워놓는다는 것" />
+    <link href="https://is2you2.github.io/posts/making-room-for-love/" rel="alternate" type="text/html" title="옆자리를 비워놓는다는 것" />
     <published>2026-12-17T20:47:00+09:00</published>
   
     <updated>2026-12-17T20:47:00+09:00</updated>
   
-    <id>http://0.0.0.0:4000/posts/making-room-for-love/</id>
-    <content src="http://0.0.0.0:4000/posts/making-room-for-love/" />
+    <id>https://is2you2.github.io/posts/making-room-for-love/</id>
+    <content src="https://is2you2.github.io/posts/making-room-for-love/" />
     <author>
       <name>최성수</name>
     </author>
@@ -161,118 +258,6 @@
 스스로도 문제라고 생각하는 것을 고치려 하지 않는데, 나와의 관계에서 문제가 생긴다면 내가 이야기한다고 달라질 수 있을까?
 
 관계는 한 번의 만남으로 끝나는 일이 아니다. 앞으로 함께 지내는 동안 크고 작은 문제들이 생길 수밖에 없다. 그런 의미에서 사람들은 상대방의 부족함뿐...
-    </summary>
-  
-
-  </entry>
-
-  
-  <entry>
-    <title>각자 탕수육을 시킬 수 있는 사회</title>
-    <link href="http://0.0.0.0:4000/posts/tangsuyuk-and-individualism/" rel="alternate" type="text/html" title="각자 탕수육을 시킬 수 있는 사회" />
-    <published>2026-12-17T12:37:00+09:00</published>
-  
-    <updated>2026-12-17T12:37:00+09:00</updated>
-  
-    <id>http://0.0.0.0:4000/posts/tangsuyuk-and-individualism/</id>
-    <content src="http://0.0.0.0:4000/posts/tangsuyuk-and-individualism/" />
-    <author>
-      <name>최성수</name>
-    </author>
-
-  
-    
-    <category term="일상" />
-    
-    <category term="중얼중얼" />
-    
-  
-
-  
-    <summary>
-      
-
-
-
-
-
-      각자 탕수육을 시킬 수 있는 사회
-
-부먹과 찍먹 사이에 숨겨진 경제학
-
-탕수육을 먹을 때 소스를 부어 먹을 것인가, 찍어 먹을 것인가.
-
-나는 기본적으로 어느 쪽이든 상관없는 ‘쳐먹파’다. 누군가 소스를 부었다고 해서 젓가락을 내려놓을 생각도 없고, 소스가 따로 나온다고 불만을 가질 이유도 없다.
-
-그런데 굳이 죽음의 이지선다처럼 둘 중 하나를 골라야 한다면, 나는 탕수육 한 접시를 혼자 주문하는 데 부담을 덜 느끼는 사람의 취향에 맞추는 것이 합리적이지 않을까 생각한다.
-
-물론 얻어먹는 상황이라면 이야기는 간단하다. 사주는 사람의 뜻에 따르면 된다. 그런데 각자 절반씩 돈을 냈다면 어떨까?
-
-같은 돈을 냈다는 것
-
-탕수육 한 접시가 2만 원이라고 가정해 보자.
-
-한 사람은 부먹을 좋아하고, 다른 사람...
-    </summary>
-  
-
-  </entry>
-
-  
-  <entry>
-    <title>똥 싸는 시간에도 일을 하는 사람들</title>
-    <link href="http://0.0.0.0:4000/posts/ember-work-and-freedom/" rel="alternate" type="text/html" title="똥 싸는 시간에도 일을 하는 사람들" />
-    <published>2026-12-17T12:36:00+09:00</published>
-  
-    <updated>2026-12-17T12:36:00+09:00</updated>
-  
-    <id>http://0.0.0.0:4000/posts/ember-work-and-freedom/</id>
-    <content src="http://0.0.0.0:4000/posts/ember-work-and-freedom/" />
-    <author>
-      <name>최성수</name>
-    </author>
-
-  
-    
-    <category term="일상" />
-    
-    <category term="중얼중얼" />
-    
-  
-
-  
-    <summary>
-      
-
-
-
-
-
-      똥 싸는 시간에도 일을 하는 사람들
-
-엠버(Ember)는 누구를 위한 협업 도구인가?
-
-회사에 다니는 사람들 사이에는 이런 농담이 있다.
-
-
-  나는 똥 싸는 시간에도 돈을 번다.
-
-
-월급을 받는 사람이라면 한 번쯤 웃으며 공감할 만한 이야기다.
-
-그런데 내가 만드는 프로젝트 관리 도구인 엠버를 사용하다 보니, 이 말을 조금 다르게 표현할 수 있겠다는 생각이 들었다.
-
-
-  나는 똥 싸는 시간에도 일을 한다.
-
-
-고작 몇 글자가 바뀌었을 뿐인데, 노동을 바라보는 관점이 꽤 크게 달라진다.
-
-같은 화장실, 다른 노동
-
-회사에서 화장실에 가는 시간은 업무로부터 잠시 벗어나는 시간이 될 수 있다.
-
-그런 사람에게 화장실에서도 업무를 처리할 수 있는 환경을 제공한다면 어떨까? 기술적으로는 편리해졌겠지만, 그다...
     </summary>
   
 
