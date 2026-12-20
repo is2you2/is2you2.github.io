@@ -375,6 +375,16 @@ NotificationHistory,알림 기록,Notification history
 NoNotificationHistory,아직 알림 기록이 없습니다,There are no notifications yet
 LocalSource,로컬,Local
 ## ServerSettings
+TlsSelectHint,클릭하여 파일 선택 · 우클릭하여 클립보드의 링크에서 받기,Click to choose a file · Right-click to download from a clipboard link
+TlsFileFailed,파일을 받거나 인증서·개인키를 확인하지 못했습니다.,Could not load or validate the certificate or private key.
+TlsTitle,HTTPS 인증서,HTTPS certificates
+TlsGuide,인증서와 개인키를 함께 선택하세요. public.crt와 private.key로 저장됩니다. HTTP 최초 등록은 서버 컴퓨터의 127.0.0.1에서 진행하세요. 적용 후 서버를 직접 재시작하세요.,Select the certificate and private key together. They are saved as public.crt and private.key. For initial HTTP setup use 127.0.0.1 on the server computer. Restart the server manually after applying.
+TlsInstalled,인증서 및 개인키 등록됨,Certificate and private key installed
+TlsMissing,인증서 또는 개인키가 없습니다.,Certificate or private key missing.
+TlsCertificate,인증서 파일,Certificate file
+TlsPrivateKey,개인키 파일,Private key file
+TlsExpires,만료 일시,Expires
+TlsFailed,인증서와 개인키가 일치하는지 또는 서버 파일 쓰기 권한을 확인하세요.,Check the certificate/key pair and server file permissions.
 ServerInit,서버 초기화,Server initialization
 Port,포트,Port
 ListenAddress,접근 대기 주소,Listen address
@@ -813,6 +823,9 @@ SingleNote,단음,Single Note
 PermissionNeeded,마이크 권한이 필요합니다,Microphone permission is required
 NoNoteTrack,노트 트랙이 없습니다.,There are no note tracks.
 ## Tools
+TitleModule,모듈,Modules
+TagModule,연결하여 즐기기,Connect and play
+DescModule,게임과 웹 프로그램을 엠버 안에서 열어보세요.,Open games and web applications inside Ember.
 Title,아이디어 점화기,Idea Igniter
 SubTitle,네트워크나 계정 설정 없이 브라우저에서 바로 창작하고 확인하세요.,Create and preview directly in your browser—no network or account setup required.
 BackToEmber,모닥불 공간으로 가기,Go to the Ember space.
@@ -1099,6 +1112,9 @@ ReactionCreative,독창적이에요,Creative
 ReactionTerrible,끔찍해요,Terrible
 ReactionSoSo,무난해요,So-so
 ## RemotePlay
+LocalRendering,로컬 렌더링 참가,Local rendering participant
+InputSettings,조작 설정,Controls
+Leave,나가기,Leave
 System,시스템,System
 Joined,입장,joined
 Left,퇴장,left
