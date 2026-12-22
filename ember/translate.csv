@@ -597,6 +597,7 @@ Search,메모 제목 검색...,Search memo titles...
 NotFound,검색 결과 없음,No search results
 NoMatchingInfo,일치하는 메모 제목 없음,No matching memo titles
 ## voidDraw
+IgnoreBackground,배경을 제외하고 그린 선만 저장,Save only drawn strokes with a transparent background
 ToggleMenu,설정 메뉴 열기/닫기,Open/Close Settings Menu
 Tools,기본 도구,Basic tools
 Undo,복구,Undo
@@ -704,6 +705,17 @@ SyncComplete,편집 내용 동기화가 완료되었습니다,Editor synchroniza
 Leave,공유 작업 나가기,Leave shared editing
 NeedServer,공유하려면 온라인 서버에 연결해야 합니다.,Connect to an online server to share this editor.
 ## InstantCall
+ScreenAudioUnavailable,선택한 공유 화면에서 소리가 제공되지 않았습니다. 화면 공유를 종료한 뒤 소리 공유를 지원하는 대상을 선택하고 브라우저의 오디오 공유 옵션을 켜주세요.,The selected source provides no audio. Restart screen sharing with an audio-capable source and enable the browser’s share audio option.
+ScreenAudioFailed,공유 오디오를 활성화하지 못했습니다.,Could not activate shared audio.
+CameraOn,카메라 켜짐,Camera on
+CameraOff,카메라 꺼짐,Camera off
+ScreenOn,화면 공유 켜짐,Screen sharing on
+ScreenOff,화면 공유 꺼짐,Screen sharing off
+MuteMic,마이크 켜짐,Microphone on
+UnmuteMic,마이크 꺼짐,Microphone off
+MuteScreen,공유 소리 켜짐,Shared audio on
+UnmuteScreen,공유 소리 꺼짐,Shared audio off
+NoScreenAudio,공유 소리 없음,No shared audio available
 Title,즉석 통화,Instant call
 OpenCam,카메라 켜기,Turn on camera
 VoiceOnly,음성만 사용,Use voice only
