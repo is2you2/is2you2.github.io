@@ -751,6 +751,13 @@ Monthly,월간,Monthly
 Weekly,주간,Weekly
 Schedule,일정,Schedule
 ## StoryMaker
+OpenMedia,파일 열기,Open file
+ContinueEditing,이어서 작업,Continue from this file
+EditMedia,파일 편집,Edit file
+CreateNewMedia,새 파일,New file
+ShowThumbnail,썸네일 표시,Show thumbnail
+SaveProject,설계 나무 저장,Save story project
+NestedStoryUnsupported,설계 나무 안에 다른 설계 나무를 추가할 수 없습니다.,A story project cannot contain another story project.
 NewStory,새 흐름,New Flow
 StoryNode,메인 흐름 노드,Main Flow Node
 NewElement,새 요소,New element
