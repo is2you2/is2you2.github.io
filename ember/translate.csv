@@ -705,6 +705,8 @@ SyncComplete,편집 내용 동기화가 완료되었습니다,Editor synchroniza
 Leave,공유 작업 나가기,Leave shared editing
 NeedServer,공유하려면 온라인 서버에 연결해야 합니다.,Connect to an online server to share this editor.
 ## InstantCall
+Fullscreen,상대방 화면 최대화,Maximize participant video
+ExitFullscreen,전체화면 종료,Exit fullscreen
 ScreenAudioUnavailable,선택한 공유 화면에서 소리가 제공되지 않았습니다. 화면 공유를 종료한 뒤 소리 공유를 지원하는 대상을 선택하고 브라우저의 오디오 공유 옵션을 켜주세요.,The selected source provides no audio. Restart screen sharing with an audio-capable source and enable the browser’s share audio option.
 ScreenAudioFailed,공유 오디오를 활성화하지 못했습니다.,Could not activate shared audio.
 CameraOn,카메라 켜짐,Camera on
@@ -1525,3 +1527,10 @@ All,전체,All
 
 ## ModuleSensors
 Allow,기울기 조작 허용,Allow tilt controls
+
+## SessionChat
+Title,채팅,Chat
+Message,채팅 메시지,Chat message
+Placeholder,메시지를 입력하세요…,Enter message…
+History,채팅 기록,Chat history
+Send,보내기,Send message
