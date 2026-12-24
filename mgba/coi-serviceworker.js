@@ -60,6 +60,8 @@ if (typeof window === 'undefined') {
 
 } else {
     (() => {
+        // Ember guests only decode the remote stream and do not load the threaded emulator.
+        if (window.parent !== window && new URLSearchParams(location.search).get("emberParticipant") === "1") return;
         const reloadedBySelf = window.sessionStorage.getItem("coiReloadedBySelf");
         window.sessionStorage.removeItem("coiReloadedBySelf");
         const coepDegrading = (reloadedBySelf == "coepdegrade");
