@@ -4,7 +4,7 @@
   <id>https://is2you2.github.io/</id>
   <title>최성수</title>
   <subtitle>오픈소스에 기대어 이것 저것 해봅니다</subtitle>
-  <updated>2026-12-24T07:17:29+09:00</updated>
+  <updated>2026-12-26T12:09:22+09:00</updated>
   <author>
     <name>최성수</name>
     <uri>https://is2you2.github.io/</uri>
@@ -17,6 +17,190 @@
   <icon>/assets/img/favicons/favicon.ico</icon>
   <logo>/assets/img/favicons/favicon-96x96.png</logo>
 
+
+  
+  <entry>
+    <title>문명의 마지막 계승자 4부 — 후대에 부끄럽지 않기 위하여</title>
+    <link href="https://is2you2.github.io/posts/so-that-posterity-can-see-us/" rel="alternate" type="text/html" title="문명의 마지막 계승자 4부 — 후대에 부끄럽지 않기 위하여" />
+    <published>2026-12-26T12:03:00+09:00</published>
+  
+    <updated>2026-12-26T12:03:00+09:00</updated>
+  
+    <id>https://is2you2.github.io/posts/so-that-posterity-can-see-us/</id>
+    <content src="https://is2you2.github.io/posts/so-that-posterity-can-see-us/" />
+    <author>
+      <name>최성수</name>
+    </author>
+
+  
+    
+    <category term="일상" />
+    
+    <category term="중얼중얼" />
+    
+  
+
+  
+    <summary>
+      
+
+
+
+
+
+      문명의 마지막 계승자 4부 — 후대에 부끄럽지 않기 위하여
+
+나는 AI에게 사회 시스템의 운영을 위임하는 미래를 꽤 긍정적으로 바라봐 왔다.
+
+조금 거칠게 표현하면 인간이 AI에게 사육되는 것과 비슷한 모양새에 대해서도 크게 부정적이지 않았다. AI가 인간을 보호하고 생존에 필요한 환경을 유지하는 것을 목표로 삼는다면, 인간이 서로를 지배하며 살아갈 때 발생하는 여러 마찰을 줄일 가능성이 있기 때문이다.
+
+뇌물을 건넬 상대를 찾을 필요가 없고, 사람마다 다르게 적용되던 기준을 일관되게 운용할 수 있으며, 복잡한 자원 배분 문제도 보다 정교한 방식으로 다룰 수 있을 것이다.
+
+물론 AI라고 해서 그러한 운영이 자동으로 실현되는 것은 아니다. 어떤 목적을 부여할지, 누가 그 목적을 결정할지, 잘못된 판단을...
+    </summary>
+  
+
+  </entry>
+
+  
+  <entry>
+    <title>문명의 마지막 계승자 3부 — 레이저포를 든 원숭이</title>
+    <link href="https://is2you2.github.io/posts/the-monkey-with-a-laser/" rel="alternate" type="text/html" title="문명의 마지막 계승자 3부 — 레이저포를 든 원숭이" />
+    <published>2026-12-26T12:02:00+09:00</published>
+  
+    <updated>2026-12-26T12:02:00+09:00</updated>
+  
+    <id>https://is2you2.github.io/posts/the-monkey-with-a-laser/</id>
+    <content src="https://is2you2.github.io/posts/the-monkey-with-a-laser/" />
+    <author>
+      <name>최성수</name>
+    </author>
+
+  
+    
+    <category term="일상" />
+    
+    <category term="중얼중얼" />
+    
+  
+
+  
+    <summary>
+      
+
+
+
+
+
+      문명의 마지막 계승자 3부 — 레이저포를 든 원숭이
+
+앞선 두 글에서 지식의 계보가 끊기는 상황과 인간이 지식에 접근하는 경로가 희미해지는 상황에 대해 이야기했다.
+
+둘 다 나름대로 간단한 해결책이 존재한다.
+
+인간이 굳이 지식을 생산하거나 탐색할 필요가 없다고 생각하는 것이다.
+
+나는 AI를 이용한 생산에 꽤 긍정적인 사람이다. 지식 생산 역시 다른 생산 분야와 마찬가지로 AI에게 위임될 수 있다고 생각한다. 인간이 탐색해 내지 못하는 패턴까지 AI가 활용할 수 있다면, 이러한 위임을 통해 얻을 수 있는 이점은 명확하다.
+
+지식을 얻기 위해 인간이 감당해야 했던 수많은 마찰을 줄일 수 있을 것이다. 모든 물리적 비용이 정말로 사라진다는 뜻은 아니지만, 적어도 인간의 노동을 기준으로 보았을 때 지식 생...
+    </summary>
+  
+
+  </entry>
+
+  
+  <entry>
+    <title>문명의 마지막 계승자 2부 — 지식에 매달릴 손잡이</title>
+    <link href="https://is2you2.github.io/posts/handholds-for-knowledge/" rel="alternate" type="text/html" title="문명의 마지막 계승자 2부 — 지식에 매달릴 손잡이" />
+    <published>2026-12-26T12:01:00+09:00</published>
+  
+    <updated>2026-12-26T12:01:00+09:00</updated>
+  
+    <id>https://is2you2.github.io/posts/handholds-for-knowledge/</id>
+    <content src="https://is2you2.github.io/posts/handholds-for-knowledge/" />
+    <author>
+      <name>최성수</name>
+    </author>
+
+  
+    
+    <category term="일상" />
+    
+    <category term="중얼중얼" />
+    
+  
+
+  
+    <summary>
+      
+
+
+
+
+
+      문명의 마지막 계승자 2부 — 지식에 매달릴 손잡이
+
+나는 물리학에 관심이 있다. 다만 물리학 전문가는 아니다.
+
+AI와 문답을 주고받는다면 이전보다 훨씬 수월하게 물리학 지식에 접근할 수 있을 것이다. 전에는 어떤 책을 읽어야 하는지부터 알아내야 했고, 책을 읽다가 모르는 개념이 등장하면 또 다른 책을 찾아야 했다. 이제는 그 자리에서 질문을 던질 수 있다.
+
+그럼에도 내가 도달할 수 있는 지식에는 한계가 있을 것이다. 심지어 그 한계가 물리학에 관한 공부를 충분히 하지 않았기 때문에 만들어지는 것만은 아닐지도 모른다.
+
+내가 앞으로 나아가고 있다고 판단할 수 있느냐는 문제도 있기 때문이다.
+
+야크 털을 깎아본 사람
+
+개발 분야에서는 흔히 ‘야크 털 깎기’라는 표현을 사용한다.
+
+무언가 간단한 기능을...
+    </summary>
+  
+
+  </entry>
+
+  
+  <entry>
+    <title>문명의 마지막 계승자 1부 — 지식은 남았지만 계보는 끊겼다</title>
+    <link href="https://is2you2.github.io/posts/knowledge-without-lineage/" rel="alternate" type="text/html" title="문명의 마지막 계승자 1부 — 지식은 남았지만 계보는 끊겼다" />
+    <published>2026-12-26T12:00:00+09:00</published>
+  
+    <updated>2026-12-26T12:00:00+09:00</updated>
+  
+    <id>https://is2you2.github.io/posts/knowledge-without-lineage/</id>
+    <content src="https://is2you2.github.io/posts/knowledge-without-lineage/" />
+    <author>
+      <name>최성수</name>
+    </author>
+
+  
+    
+    <category term="일상" />
+    
+    <category term="중얼중얼" />
+    
+  
+
+  
+    <summary>
+      
+
+
+
+
+
+      문명의 마지막 계승자 1부 — 지식은 남았지만 계보는 끊겼다
+
+최근에 재미있는 사고 실험을 하나 해봤다.
+
+꽤 유명해진 콘텐츠를 하나 골라, 그 콘텐츠가 세상에 존재하기도 전에 누군가 AI를 이용해 그것을 만들어냈다고 가정해 보는 것이다. 우리는 그 사람에게 어떤 평가를 내릴까? 이미 누군가 만든 작품을 AI로 따라 만드는 상황과는 이야기가 달라진다. 세상에 없던 것을 만들었다는 사실과 그것을 만드는 과정을 위임했다는 사실을 동시에 마주해야 하기 때문이다.
+
+창작물의 권리를 어떻게 바라볼 것인지는 이 사고 실험에서 파생될 수 있는 재미있는 논제다. 하지만 이번에는 조금 다른 곳으로 가보고자 한다. 창작자가 AI와 함께 작품을 만들어낸 이후, 그 창작자가 세상을 떠났을 때의 이야기다.
+
+경험은 어디로 갔...
+    </summary>
+  
+
+  </entry>
 
   
   <entry>
@@ -63,205 +247,6 @@
 오히려 나는 그러한 감각을 경험할 수 있는 곳 중 하나가 MMORPG 같은 게임이라고 생각한다.
 
 게임 속에서 우리는 상대방의 표정을 볼 수 없다. 그런데도 특정 직업의 캐릭터를 여러 번 플레이한...
-    </summary>
-  
-
-  </entry>
-
-  
-  <entry>
-    <title>회색지대인가, 과도기인가</title>
-    <link href="https://is2you2.github.io/posts/gray-zone-or-transition/" rel="alternate" type="text/html" title="회색지대인가, 과도기인가" />
-    <published>2026-12-21T03:21:00+09:00</published>
-  
-    <updated>2026-12-21T03:21:00+09:00</updated>
-  
-    <id>https://is2you2.github.io/posts/gray-zone-or-transition/</id>
-    <content src="https://is2you2.github.io/posts/gray-zone-or-transition/" />
-    <author>
-      <name>최성수</name>
-    </author>
-
-  
-    
-    <category term="일상" />
-    
-    <category term="중얼중얼" />
-    
-  
-
-  
-    <summary>
-      
-
-
-
-
-
-      회색지대인가, 과도기인가
-암초를 섬으로 만드는 사람들
-
-일본에는 오키노토리시마라는 곳이 있다. 만조가 되면 작은 암석 두 개만 수면 위에 남는 곳인데, 일본은 1987년부터 이것들이 침식되어 사라지지 않도록 콘크리트 구조물을 설치해 관리하고 있다.
-
-이 작은 땅을 근거로 일본이 주장하는 배타적 경제수역은 약 40만 ㎢에 달한다. 일본의 국토 면적보다도 넓다. 반면 한국과 중국은 이곳이 독자적인 배타적 경제수역과 대륙붕을 가질 수 없는 암석이라는 입장이다.
-
-개인적으로 재미있었던 것은 이 일이 흔히들 이야기하는 ‘낭만의 시대’에 벌어진 일이 아니라는 점이다. 국제법이 존재하고 인공위성으로 지구의 모습을 들여다보는 현대에도, 인간은 여전히 섬의 정의를 두고 다투며 콘크리트를 붓고 있다.
-
-땅이 가치 있기 ...
-    </summary>
-  
-
-  </entry>
-
-  
-  <entry>
-    <title>고상한 무생산과 조악한 생산</title>
-    <link href="https://is2you2.github.io/posts/elegant-nonproduction-and-imperfect-production/" rel="alternate" type="text/html" title="고상한 무생산과 조악한 생산" />
-    <published>2026-12-20T17:55:00+09:00</published>
-  
-    <updated>2026-12-20T17:55:00+09:00</updated>
-  
-    <id>https://is2you2.github.io/posts/elegant-nonproduction-and-imperfect-production/</id>
-    <content src="https://is2you2.github.io/posts/elegant-nonproduction-and-imperfect-production/" />
-    <author>
-      <name>최성수</name>
-    </author>
-
-  
-    
-    <category term="일상" />
-    
-    <category term="중얼중얼" />
-    
-  
-
-  
-    <summary>
-      
-
-
-
-
-
-      고상한 무생산과 조악한 생산
-
-AI를 활용한 콘텐츠를 보다 보면 새로운 것이 없다는 생각이 들곤 한다.
-
-이미 유명한 캐릭터를 데려와 서로 싸우게 하거나, 비슷한 형식의 영상을 반복해서 만들어낸다. 게임 역시 AI에게 구현을 맡기기 부담스럽지 않은 가벼운 게임들이 쏟아진다.
-
-그중에는 창작자의 고민이 얼마나 담겼는지 의문스러운 결과물도 있다.
-
-그런데 그렇다고 그것을 만드는 사람까지 바보 취급할 수 있을까?
-
-고상함은 무엇을 남기는가
-
-창작에는 독창성이 필요하고, 게임에는 깊이가 필요하며, AI를 활용하더라도 나름의 철학과 방향성이 있어야 한다는 이야기가 있다.
-
-나 역시 그런 의견에 상당 부분 동의한다.
-
-그런데 자신이 원하는 수준의 무언가를 만들 수 있을 때까지 아무것도 만들지 않는 사람과, 부족하...
-    </summary>
-  
-
-  </entry>
-
-  
-  <entry>
-    <title>옆자리를 비워두는 시간</title>
-    <link href="https://is2you2.github.io/posts/the-time-we-keep-a-seat-empty/" rel="alternate" type="text/html" title="옆자리를 비워두는 시간" />
-    <published>2026-12-17T20:49:00+09:00</published>
-  
-    <updated>2026-12-17T20:49:00+09:00</updated>
-  
-    <id>https://is2you2.github.io/posts/the-time-we-keep-a-seat-empty/</id>
-    <content src="https://is2you2.github.io/posts/the-time-we-keep-a-seat-empty/" />
-    <author>
-      <name>최성수</name>
-    </author>
-
-  
-    
-    <category term="일상" />
-    
-    <category term="중얼중얼" />
-    
-  
-
-  
-    <summary>
-      
-
-
-
-
-
-      옆자리를 비워두는 시간
-
-어렸을 때 흔히 듣는 조언이 있다.
-
-“지금은 공부할 때야. 연애는 대학에 가서 해도 늦지 않아.”
-
-나 역시 모든 사람이 학창 시절에 연애를 해야 한다고 생각하지는 않는다. 사람마다 인간관계에 눈을 뜨는 시점은 다르며, 무엇에 관심을 두고 살아가는지도 다르다.
-
-다만 진실된 사랑을 중요한 삶의 목표로 삼고 있는 사람에게는, 사랑을 뒤로 미룬다는 것이 어떤 의미인지를 한 번쯤 생각해 보았으면 한다.
-
-사랑을 미루는 것이 단순히 연애를 시작하는 시점을 늦추는 행위에 그치지는 않기 때문이다.
-
-사회적 분류 이전의 만남
-
-한국에서는 고등학교 생활의 끝에 수능이라는 큰 전환점이 있다. 그리고 대학 진학은 자신이 앞으로 어떤 사람들과 어울리게 될지에 영향을 미친다.
-
-대학에 가서 연애하...
-    </summary>
-  
-
-  </entry>
-
-  
-  <entry>
-    <title>옆자리를 비워둔다는 것</title>
-    <link href="https://is2you2.github.io/posts/keeping-a-seat-empty/" rel="alternate" type="text/html" title="옆자리를 비워둔다는 것" />
-    <published>2026-12-17T20:48:00+09:00</published>
-  
-    <updated>2026-12-17T20:48:00+09:00</updated>
-  
-    <id>https://is2you2.github.io/posts/keeping-a-seat-empty/</id>
-    <content src="https://is2you2.github.io/posts/keeping-a-seat-empty/" />
-    <author>
-      <name>최성수</name>
-    </author>
-
-  
-    
-    <category term="일상" />
-    
-    <category term="중얼중얼" />
-    
-  
-
-  
-    <summary>
-      
-
-
-
-
-
-      옆자리를 비워둔다는 것
-
-진실된 사랑을 기다리는 사람들이 하는 또 다른 실수가 있다.
-
-진실로 사랑할 사람이 나타날 때까지, 진심이 아닌 사람으로 자신의 옆자리를 채워놓는 것이다.
-
-간혹 연인이 있느냐는 물음에 이런 답변을 하는 사람들이 있다.
-
-“있지만 결혼할 상대는 아니야. 정말 사랑하는 사람이 나타난다면 결혼하고 싶어.”
-
-결혼을 전제로 하지 않는 연애라고 해서 진심이 없는 것은 아니다. 서로의 생각을 알고 그 관계에 동의했다면 문제될 것도 없다.
-
-다만 현재의 연인을 그저 혼자 있는 시간을 견디기 위한 사람으로 여기면서, 그 사실을 상대방에게는 알리지 않는다면 조금 다른 이야기가 된다.
-
-그 사람에게 지금의 연인은 가슴에 품은 사람이 아니라, 다음에 올 사람이 나타날 때까지 옆자리를 채워주는 사...
     </summary>
   
 
