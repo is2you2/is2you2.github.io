@@ -1534,3 +1534,30 @@ Message,채팅 메시지,Chat message
 Placeholder,메시지를 입력하세요…,Enter message…
 History,채팅 기록,Chat history
 Send,보내기,Send message
+
+## EmailViewer
+NoSubject,제목 없음,No subject
+From,보낸 사람,From
+To,받는 사람,To
+Cc,참조,Cc
+Bcc,숨은 참조,Bcc
+ReplyTo,답장 주소,Reply to
+Date,보낸 날짜,Date
+Body,메일 본문,Message body
+NoBody,본문이 없습니다.,No message body.
+Attachments,첨부파일,Attachments
+Attachment,첨부파일,Attachment
+
+## EpubViewer
+Title,전자책,EPUB book
+Chapter,장,Chapter
+Navigation,전자책 탐색,Book navigation
+Contents,목차,Table of contents
+Previous,이전 장,Previous chapter
+Next,다음 장,Next chapter
+Smaller,글자 작게,Smaller text
+Larger,글자 크게,Larger text
+InvalidBook,올바른 EPUB 문서가 아닙니다.,This is not a valid EPUB document.
+MissingResource,책에 필요한 파일을 찾을 수 없습니다.,A required book resource is missing.
+NoChapters,읽을 수 있는 본문이 없습니다.,No readable chapters were found.
+Encrypted,암호화되었거나 DRM이 적용된 책은 열 수 없습니다.,Encrypted or DRM-protected books cannot be opened.
