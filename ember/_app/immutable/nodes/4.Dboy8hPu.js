@@ -1,4 +1,4 @@
-import{$ as e,A as t,B as n,I as r,M as i,P as a,R as o,St as s,T as c,Tt as l,U as u,W as d,Y as f,Z as p,_t as m,at as h,c as g,ct as ee,et as te,f as ne,ft as _,it as v,j as y,lt as b,m as x,nt as re,ot as S,p as ie,q as C,r as ae,st as w,ut as oe,vt as se,x as T,xt as E,z as ce}from"../chunks/C7fO4k1u.js";import{a as le,o as ue}from"../chunks/9tiIoKo_.js";import"../chunks/xihTtKlq.js";import{d as de,r as fe}from"../chunks/bXdE7oL-.js";import{t as pe}from"../chunks/CxZf-bWQ.js";var D=`# Audio viewer
+import{$ as e,A as t,B as n,I as r,M as i,P as a,R as o,St as s,T as c,Tt as l,U as u,W as d,Y as f,Z as p,_t as m,at as h,c as g,ct as ee,et as te,f as ne,ft as _,it as v,j as y,lt as b,m as x,nt as re,ot as S,p as ie,q as C,r as ae,st as w,ut as oe,vt as se,x as T,xt as E,z as ce}from"../chunks/C7fO4k1u.js";import{a as le,o as ue}from"../chunks/BZcMs1yx.js";import"../chunks/xihTtKlq.js";import{d as de,r as fe}from"../chunks/Don8KMuu.js";import{t as pe}from"../chunks/CxZf-bWQ.js";var D=`# Audio viewer
 
 Play recordings and music to find a passage.
 
@@ -572,7 +572,9 @@ Read documents with a fixed page layout.
 
 ## Read and download {#open}
 
-Open the attachment and wait for loading. Use the browser PDF controls to navigate and zoom. If the device cannot display it, download it and open a PDF app.
+On PC, open the attachment and use the browser PDF controls to navigate and zoom. On mobile, select **Open PDF in a new tab** to open the original file URL directly. Server PDFs are not downloaded into a Blob before opening.
+
+Some mobile browsers cannot display local Blob PDFs in a new tab. In that case, use the header download button and open the saved file in a PDF app.
 
 ## Take notes {#notes}
 
@@ -583,7 +585,9 @@ Reply to the source message with a page number or summarize it in a [new documen
 
 ## 열람과 다운로드 {#open}
 
-첨부파일을 열고 로딩이 끝나면 브라우저의 PDF 도구로 페이지를 넘기거나 확대합니다. 기기에서 표시되지 않으면 상단 다운로드로 저장해 PDF 앱에서 여세요.
+PC에서는 첨부파일을 열고 로딩이 끝나면 브라우저의 PDF 도구로 페이지를 넘기거나 확대합니다. 모바일에서는 **새 탭에서 PDF 열기**를 눌러 원래 파일 주소를 직접 엽니다. 서버에 올라간 파일은 미리 Blob으로 변환하지 않고 해당 링크로 이동합니다.
+
+기기에 저장된 Blob PDF는 브라우저에 따라 새 탭에서 표시되지 않을 수 있습니다. 이 경우 상단 다운로드로 저장해 PDF 앱에서 여세요.
 
 ## 읽으면서 기록하기 {#notes}
 
