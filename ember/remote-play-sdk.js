@@ -54,9 +54,10 @@ function session(port) {
     const qr = { svg: (content, options = {}) => request('qr:svg', { ...options, content }) };
     const toast = { show: (message, options = {}) => request('toast:show', { ...options, message }), remove: () => request('toast:remove') };
     const notify = (title, options = {}) => request('notify', { ...options, title });
-    return { request, input, sensors, qr, toast, notify, chat: { open: () => request('chat:open'), publish: (message) => request('chat:publish', { message }) }, onEvent(fn) { listeners.add(fn); return () => listeners.delete(fn); }, send(to, data) { if (closed)
+    const screen = { keepAwake: (enabled) => request('screen:keep-awake', { enabled }) };
+    return { request, input, sensors, qr, toast, notify, screen, chat: { open: () => request('chat:open'), publish: (message) => request('chat:publish', { message }) }, onEvent(fn) { listeners.add(fn); return () => listeners.delete(fn); }, send(to, data) { if (closed)
             return false; port.postMessage({ id: 'send-' + (++serial), method: 'send', params: { to, data } }); return true; }, dispose() { if (closed)
-            return; port.postMessage({ id: 'notices-' + (++serial), method: 'notices:clear' }); port.postMessage({ id: 'close-' + (++serial), method: 'close' }); closed = true; port.close(); for (const job of pending.values()) {
+            return; port.postMessage({ id: 'screen-' + (++serial), method: 'screen:keep-awake', params: { enabled: false } }); port.postMessage({ id: 'notices-' + (++serial), method: 'notices:clear' }); port.postMessage({ id: 'close-' + (++serial), method: 'close' }); closed = true; port.close(); for (const job of pending.values()) {
             clearTimeout(job.timer);
             job.reject(Error('Module disconnected'));
         } pending.clear(); listeners.clear(); } };
