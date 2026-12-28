@@ -1,1 +1,0 @@
-import"../chunks/BdzV6LwG.js";import{t as e}from"../chunks/Ck8XRLtw.js";function t(t){e(t,{kind:`draw`})}export{t as component};
