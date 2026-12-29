@@ -498,6 +498,7 @@ SavedDraftDescription,클릭하여 app.css 다운로드. 우클릭하여 저장 
 DraftDownloaded,저장된 스타일 파일 다운로드를 시작합니다,Downloading the saved style file
 DraftDeleted,스타일 편집기 저장값을 삭제했습니다,Deleted saved style editor values
 ## ChatRoom
+MessageMenu,메시지 메뉴,Message menu
 Edited,편집됨,Edited
 ReadHere,여기까지 읽음,Read up to here
 FindQoute,메시지를 찾는 중...,Searching for message...
