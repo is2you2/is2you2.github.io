@@ -15,7 +15,7 @@
 | ansi-styles@6.2.3 | MIT | [Link](https://github.com/chalk/ansi-styles) |
 | cliui@9.0.1 | ISC | [Link](https://github.com/yargs/cliui) |
 | dompurify@3.5.2 | (MPL-2.0 OR Apache-2.0) | [Link](https://github.com/cure53/DOMPurify) |
-| ember@1.14.14 | UNLICENSED | N/A |
+| ember@1.14.15 | UNLICENSED | N/A |
 | ember_server@1.14.11 | UNKNOWN | N/A |
 | emoji-regex@10.6.0 | MIT | [Link](https://github.com/mathiasbynens/emoji-regex) |
 | escalade@3.2.0 | MIT | [Link](https://github.com/lukeed/escalade) |
