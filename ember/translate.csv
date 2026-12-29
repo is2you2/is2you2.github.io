@@ -460,7 +460,7 @@ Apply02,클릭/드래그/또는 우클릭(링크 붙여넣기),Click/Drag/or Rig
 Dragging,언어팩(.csv) 파일을 이곳에 놓아주세요,Please place the language pack (.csv) file here.
 NeedCsvOnly,CSV 형식의 언어팩 파일만 적용할 수 있습니다.,Only language pack files in CSV format can be applied.
 OpenLiveEditor,실시간 언어 편집기,Live language editor
-OpenLiveEditorDesc,현재 화면에 표시되는 문구를 바로 편집합니다,Edit the text shown in the current view
+OpenLiveEditorDesc,현재 화면의 문구를 편집합니다. 우클릭하면 저장된 편집 내용을 적용합니다,Edit text in the current view. Right-click to apply the saved edits
 LiveEditor,언어 편집,Language editor
 LivePreview,값을 바꾸면 화면 문구에 바로 반영됩니다,Changes appear in the interface immediately
 ChooseLanguage,편집할 언어 선택,Choose a language to edit
@@ -488,7 +488,7 @@ Applied,사용자 지정 스타일이 적용되었습니다,Custom style applied
 NoSafeValues,안전하게 적용할 수 있는 테마값을 찾지 못했습니다,No safe supported theme values were found
 Restored,기본 스타일로 복원되었습니다,Default style restored
 OpenLiveEditor,실시간 스타일 편집기,Live style editor
-OpenLiveEditorDesc,현재 화면에서 사용 중인 변수를 즉시 조정합니다,Adjust variables used by the current view
+OpenLiveEditorDesc,현재 화면의 변수를 조정합니다. 우클릭하면 저장된 편집 내용을 적용합니다,Adjust variables in the current view. Right-click to apply the saved edits
 LiveEditor,스타일 조정,Style editor
 LivePreview,값을 바꾸면 화면에 바로 반영됩니다,Changes appear on screen immediately
 NoVariables,현재 화면에서 조정할 수 있는 변수가 없습니다,No editable variables are used in this view
