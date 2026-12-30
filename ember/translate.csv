@@ -522,9 +522,6 @@ SetActInfo,좌클릭: 탐색기 / 우클릭: 클립보드 첨부,Left-click: Exp
 NewText,새 문서,Doc.
 NewVoice,새 녹음,Rec.
 NewDraw,새 그림,Draw
-EditCharacterTextureHint,우클릭하여 캐릭터 텍스처 편집,Right-click to edit the character texture
-ResetAvatarTexture,캐릭터 텍스처 초기화,Reset character texture
-TempAvatarSavedLocally,텍스처를 이 기기에 저장했습니다. 다시 연결하면 공유됩니다.,Texture saved on this device. It will be shared after reconnecting.
 NewVector,새 벡터,Vector
 NewStory,설계나무,NodeTree
 NewSound,소리초안,Sound
@@ -532,7 +529,6 @@ NewGame,게임논리,Logics
 ShareTurnMakerHint,우클릭하여 주소 또는 파일로 함께 게임하기,Right-click to start a shared game from a link or file
 InvalidTurnMaker,올바른 턴 메이커 파일이 아닙니다,This is not a valid turnmaker file
 TurnMakerTooLarge,턴 메이커 파일이 너무 커서 공유할 수 없습니다,Turnmaker file is too large to share
-AvatarTextureTooLarge,캐릭터 텍스처가 너무 커서 공유할 수 없습니다,Character texture is too large to share
 ScrReader,읽어주기,Reader
 SetLimit,기한설정,Limit
 Migration,내용복제,Copy
@@ -572,8 +568,6 @@ ExpiredDeadline,설정된 기한이 만료되었습니다,The set deadline has e
 ToggleServer,해당 서버 토글,Toggle the server
 TempChat,모닥불 채팅,Bonfire Chat
 ParticipantCount,참여 {total}명,{total} participants
-LoadingCampfire,모닥불 공간 불러오는 중...,Loading campfire...
-CampfireModelFailed,모닥불 공간을 불러오지 못했습니다,Could not load the campfire scene
 Join,입장,Joined
 Leave,퇴장,Leaved
 InvitationLink,초대 링크,Invitation link
