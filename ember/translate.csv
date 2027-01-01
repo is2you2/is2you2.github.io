@@ -1136,6 +1136,7 @@ Joined,입장,joined
 Left,퇴장,left
 ResetInputs,입력 기본값 복원,Reset inputs
 ## IframeView
+ModuleApiDocs,모듈 API 설명서,Module API documentation
 PreparingIsolation,공유 메모리를 사용하기 위해 엠버를 다시 불러옵니다…,Reloading Ember for shared memory…
 IsolationUnavailable,이 환경에서는 공유 메모리를 사용할 수 없습니다,Shared memory is unavailable in this environment
 BackToModule,이전 모듈로 돌아가기,Return to previous module
@@ -1521,7 +1522,7 @@ WaitingToStartGame,게임 시작을 기다리는 중입니다.,Waiting for the g
 All,전체,All
 
 ## ModuleSensors
-Allow,기울기 조작 허용,Allow tilt controls
+Allow,기기 센서 사용 허용,Allow device sensors
 
 ## SessionChat
 Title,채팅,Chat
