@@ -42,7 +42,8 @@ function session(port) {
             fn(m.event); };
     port.start();
     function request(method, params) { if (closed)
-        return Promise.reject(Error('Module disconnected')); return new Promise((resolve, reject) => { const id = String(++serial), timer = setTimeout(() => { pending.delete(id); reject(Error('Ember request timed out')); }, (method === 'open' || method === 'open-local' || method === 'join') ? 20000 : 12000); pending.set(id, { resolve, reject, timer }); port.postMessage({ id, method, params }); }); }
+        return Promise.reject(Error('Module disconnected')); return new Promise((resolve, reject) => { const id = String(++serial), timer = setTimeout(() => { pending.delete(id); reject(Error('Ember request timed out')); }, method === 'files:upload' ? 130000 : (method === 'open' || method === 'open-local' || method === 'join') ? 20000 : 12000); pending.set(id, { resolve, reject, timer }); port.postMessage({ id, method, params }); }); }
+    const files = { upload: (file, name) => request('files:upload', { file, name: name ?? (file instanceof File ? file.name : 'shared-file') }) };
     const input = {
         get: () => request('input:get'),
         open: () => request('input:open'),
@@ -55,7 +56,7 @@ function session(port) {
     const toast = { show: (message, options = {}) => request('toast:show', { ...options, message }), remove: () => request('toast:remove') };
     const notify = (title, options = {}) => request('notify', { ...options, title });
     const screen = { keepAwake: (enabled) => request('screen:keep-awake', { enabled }) };
-    return { request, capabilities: () => request('capabilities'), input, sensors, qr, toast, notify, screen, vibrate: (pattern) => request('vibrate', { pattern }), chat: { open: () => request('chat:open'), publish: (message) => request('chat:publish', { message }) }, onEvent(fn) { listeners.add(fn); return () => listeners.delete(fn); }, send(to, data) { if (closed)
+    return { request, files, capabilities: () => request('capabilities'), input, sensors, qr, toast, notify, screen, vibrate: (pattern) => request('vibrate', { pattern }), chat: { open: () => request('chat:open'), publish: (message) => request('chat:publish', { message }) }, onEvent(fn) { listeners.add(fn); return () => listeners.delete(fn); }, send(to, data) { if (closed)
             return false; port.postMessage({ id: 'send-' + (++serial), method: 'send', params: { to, data } }); return true; }, dispose() { if (closed)
             return; port.postMessage({ id: 'screen-' + (++serial), method: 'screen:keep-awake', params: { enabled: false } }); port.postMessage({ id: 'notices-' + (++serial), method: 'notices:clear' }); port.postMessage({ id: 'close-' + (++serial), method: 'close' }); closed = true; port.close(); for (const job of pending.values()) {
             clearTimeout(job.timer);

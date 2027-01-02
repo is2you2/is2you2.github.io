@@ -1563,3 +1563,6 @@ Title,PDF 문서,PDF document
 MobileHint,모바일에서는 새 탭에서 PDF를 열어주세요.,Open this PDF in a new tab on mobile.
 OpenExternal,새 탭에서 PDF 열기,Open PDF in a new tab
 LocalHint,기기에 저장된 PDF는 브라우저에 따라 새 탭에서 열리지 않을 수 있습니다. 이 경우 상단의 다운로드 버튼으로 저장한 뒤 PDF 앱에서 열어주세요.,Local PDF files may not open in a new tab in some browsers. Use the download button above and open the saved file in a PDF app.
+
+## ModuleFiles
+Uploading,공유 파일 업로드 중…,Uploading shared file…
