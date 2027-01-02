@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+	<base href="./">
+	<meta charset="utf-8" />
+	<meta name="viewport"
+		content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=0, interactive-widget=resizes-content" />
+	<meta name="text-scale" content="scale" />
+	<meta name="theme-color" media="(prefers-color-scheme: light)" content="#ffffff">
+	<meta name="theme-color" media="(prefers-color-scheme: dark)" content="#000000">
+	<meta name="color-scheme" content="light dark" />
+	<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+	<link href="/ember/_app/immutable/entry/start.DDrhrafV.js" rel="modulepreload">
+		<link href="/ember/_app/immutable/chunks/DaK08jUQ.js" rel="modulepreload">
+		<link href="/ember/_app/immutable/chunks/C7fO4k1u.js" rel="modulepreload">
+		<link href="/ember/_app/immutable/entry/app.C2T0Qbsj.js" rel="modulepreload">
+		<link href="/ember/_app/immutable/chunks/HclGiUj8.js" rel="modulepreload">
+		<link href="/ember/_app/immutable/chunks/xihTtKlq.js" rel="modulepreload">
+		<link href="/ember/_app/immutable/nodes/0.BGaJMF7e.js" rel="modulepreload">
+		<link href="/ember/_app/immutable/chunks/BXtVOxBB.js" rel="modulepreload">
+		<link href="/ember/_app/immutable/chunks/DoUWTDQX.js" rel="modulepreload">
+		<link href="/ember/_app/immutable/nodes/5.Tx7j-IBi.js" rel="modulepreload">
+		<link href="/ember/_app/immutable/chunks/B3e8HjR1.js" rel="modulepreload">
+		
+		<link href="/ember/_app/immutable/assets/0.DyrNPyfl.css" rel="stylesheet">
+		<link href="/ember/_app/immutable/assets/5.C6wrppAD.css" rel="stylesheet">
+</head>
+
+<body data-sveltekit-preload-data="hover">
+	<div style="display: contents">
+			<script>
+				{
+					__sveltekit_1c3nlqy = {
+						base: "/ember",
+						assets: "/ember"
+					};
+
+					const element = document.currentScript.parentElement;
+
+					Promise.all([
+						import("/ember/_app/immutable/entry/start.DDrhrafV.js"),
+						import("/ember/_app/immutable/entry/app.C2T0Qbsj.js")
+					]).then(([kit, app]) => {
+						kit.start(app, element);
+					});
+
+					if ('serviceWorker' in navigator) {
+						const script_url = '/ember/service-worker.js';
+						const policy = globalThis?.window?.trustedTypes?.createPolicy(
+							'sveltekit-trusted-url',
+							{ createScriptURL(url) { return url; } }
+						);
+						const sanitised = policy?.createScriptURL(script_url) ?? script_url;
+						addEventListener('load', function () {
+							navigator.serviceWorker.register(sanitised);
+						});
+					}
+				}
+			</script>
+		</div>
+</body>
+
+</html>

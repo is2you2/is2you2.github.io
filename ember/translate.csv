@@ -877,6 +877,9 @@ DescVideoEditor,이미지와 영상 및 오디오를 트랙에 배치하고 컷�
 TitleModelEditor,간단한 모델 편집기,Simple model editor
 TagModelEditor,큐브와 방 구조,Blocks and room plans
 DescModelEditor,큐브 솔리드와 하나의 방 객체로 묶인 바닥 및 벽을 편집하세요.,Edit cube solids and floors and walls grouped as one room object.
+TitleMotionEditor,모션 편집기,Motion editor
+TagMotionEditor,휴대폰으로 모션 캡처,Motion capture with your phone
+DescMotionEditor,휴대폰 센서로 기본 더미나 직접 불러온 3D 모델의 움직임을 녹화하고 GLB로 저장하세요.,Use your phone to record motion on the default mannequin or your own 3D model and save it as a GLB file.
 ## VideoEditor
 MediaInfoHint,우클릭하여 파일 정보 보기,Right-click for file information
 Untitled,새 비디오 프로젝트,Untitled video project
@@ -1566,3 +1569,50 @@ LocalHint,기기에 저장된 PDF는 브라우저에 따라 새 탭에서 열리
 
 ## ModuleFiles
 Uploading,공유 파일 업로드 중…,Uploading shared file…
+
+## MotionEditor
+Title,모션 편집기,Motion editor
+ShortName,모션,Motion
+Enable,센서 사용 허용,Enable motion sensor
+Active,모션 센서 연결됨,Motion sensor connected
+Unsupported,방향 센서를 지원하는 모바일 기기가 필요합니다,Use a mobile device with an orientation sensor
+Secure,센서 사용에는 HTTPS 또는 localhost가 필요합니다,Sensors require HTTPS or localhost
+Denied,센서 사용 권한이 필요합니다,Sensor permission required
+Closed,센서 연결이 종료되었습니다,Sensor disconnected
+Connecting,센서 연결 중…,Connecting sensor…
+Waiting,녹화 대기 중,Standby
+Recording,녹화 중,Recording
+Local,이 기기,This device
+Open,GLB 열기,Open GLB
+Url,우클릭하여 클립보드 URL 열기,Right-click to open clipboard URL
+NoRig,뼈대가 연결된 모델이 필요합니다,Choose a skinned model
+Failed,GLB 처리 실패,GLB processing failed
+StopFirst,작업 종료 후 저장해주세요,Finish the operation before saving
+Disconnected,센서 연결이 끊어져 담당 뼈를 해제했습니다,Sensor disconnected and bones released
+Server,온라인 서버 연결을 확인해주세요,Check your online server connection
+Assign,녹화할 센서에 뼈를 할당해주세요,Assign bones to an armed sensor
+Connect,센서 연결,Connect sensor
+Options,녹화 설정,Recording settings
+Resize,크기 조절,Resize
+Mode,녹화 방식,Record mode
+Replace,덮어쓰기,Overwrite
+Add,가감,Additive
+Countdown,준비 시간(초),Countdown (s)
+Fade,경계 보간(초),Blend (s)
+Help,센서를 연결하거나 이 기기를 선택한 뒤 녹화할 뼈를 지정하세요,Connect a sensor or use this device and assign bones to record
+Arm,녹화 활성,Arm
+Rotation,회전 기준,Rotation
+World,공간 회전,World
+Relative,상대 회전,Relative
+Smooth,평활화,Smoothing
+Bones,담당 뼈 선택,Select bones
+Calibrate,기준 자세 설정,Calibrate
+Reset,기준 해제,Reset calibration
+Copy,복제,Duplicate
+Rename,이름 변경,Rename
+Delete,삭제,Delete
+Start,시작,Start
+End,종료,End
+Crop,구간 자르기,Crop
+Zoom,확대,Zoom
+RemoveRotation,선택한 뼈 회전 삭제,Delete selected rotation
